@@ -82,4 +82,4 @@
 
 * show pane numbers
 
-  `crtl-b and q`
+  `ctrl-b and q`
