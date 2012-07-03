@@ -29,6 +29,7 @@
 * attach to session
 
   `tmux attach`
+
   `tmux attach -t another_session`
 
 * kill session
