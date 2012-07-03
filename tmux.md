@@ -48,11 +48,11 @@
 
   `ctrl-b and n`
 
-    (n == next)
-    (p == previous)
-    (index == zero-based index of window)
-    (w == display menu of windows)
-    (f == find window by name)
+  (n == next)
+  (p == previous)
+  (index == zero-based index of window)
+  (w == display menu of windows)
+  (f == find window by name)
 
 * close window
   
