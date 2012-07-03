@@ -4,28 +4,26 @@
 
 * create named sessions
 
-  tmux new -s basic
+  `tmux new -s basic`
 
     (basic is name of session)
 
     -d can be added to create new detached session
 
-  tmux new -s windows -n shell
+  `tmux new -s windows -n shell`
 
     -n names the window
 
-
 * detach from session
 
-  ctrl-b followed by d  
+  `ctrl-b and d`  
 
     (d == detach)
 
-
 * list sessions
 
-  tmux list-sessions
-  tmux ls
+  `tmux list-sessions
+  tmux ls`
 
 
 * attach to session
