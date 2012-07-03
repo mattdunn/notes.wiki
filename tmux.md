@@ -78,7 +78,7 @@
 
 * close pane
 
-  `ctrb-b and X`
+  `ctrl-b and X`
 
 * show pane numbers
 
