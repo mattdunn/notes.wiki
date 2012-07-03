@@ -6,9 +6,8 @@
 
   `tmux new -s basic`
 
-    (basic is name of session)
-
-    -d can be added to create new detached session
+    - basic is name of session
+    - -d can be added to create new detached session
 
   `tmux new -s windows -n shell`
 
