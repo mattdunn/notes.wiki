@@ -84,3 +84,7 @@
 * show pane numbers
 
   `ctrl-b and q`
+
+* command mode
+
+  `ctrl-b and :`
