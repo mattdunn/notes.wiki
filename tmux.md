@@ -22,34 +22,29 @@
 
 * list sessions
 
-  `tmux list-sessions
-  tmux ls`
-
+  `tmux list-sessions`
+  `tmux ls`
 
 * attach to session
 
-  tmux attach
-  tmux attach -t another_session
-
+  `tmux attach`
+  `tmux attach -t another_session`
 
 * kill session
 
-  tmux kill-session -t basic
-
+  `tmux kill-session -t basic`
 
 * create window
 
-  ctrl-b and c
-
+  `ctrl-b and c`
 
 * name a window
 
-  ctrl-b and ,
-
+  `ctrl-b and ,`
 
 * navigate between windows
 
-  ctrl-b and n
+  `ctrl-b and n`
 
     (n == next)
     (p == previous)
@@ -57,15 +52,13 @@
     (w == display menu of windows)
     (f == find window by name)
 
-
 * close window
   
-  ctrl-b and &
-
+  `ctrl-b and &`
 
 * working with panes
 
-  ctrl-b and %
+  `ctrl-b and %`
 
     (% == split window vertically, starting new session in new pane)
     (" == split window horizontally, starting new session in new pane)
@@ -73,10 +66,9 @@
     (o == cycle between panes)
     (arrow keys == cycle between panes in direction specified)
 
-
 * pane layouts
 
-  ctrb-b and space cycles through available layouts
+  `ctrl-b and space` cycles through available layouts
 
     - even-horizontal stacks all panes horizontally, left to right. 
     - even-vertical stacks all panes vertically, top to bottom.
@@ -86,10 +78,8 @@
 
 * close pane
 
-  - ctrb-b and X
+  `ctrb-b and X`
 
-up to page 21 in pdf
+* show pane numbers
 
-
-
-* crtl-b and q shows window numbers
+  `crtl-b and q`
