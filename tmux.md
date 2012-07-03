@@ -23,6 +23,7 @@
 * list sessions
 
   `tmux list-sessions`
+
   `tmux ls`
 
 * attach to session
