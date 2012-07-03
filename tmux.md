@@ -1,6 +1,6 @@
 * help
 
-  ctrl-b and ?
+  `ctrl-b and ?`
 
 * create named sessions
 
