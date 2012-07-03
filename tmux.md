@@ -48,11 +48,11 @@
 
   `ctrl-b and n`
 
-  (n == next)
-  (p == previous)
-  (index == zero-based index of window)
-  (w == display menu of windows)
-  (f == find window by name)
+  - (n == next)
+  - (p == previous)
+  - (index == zero-based index of window)
+  - (w == display menu of windows)
+  - (f == find window by name)
 
 * close window
   
@@ -62,11 +62,11 @@
 
   `ctrl-b and %`
 
-    (% == split window vertically, starting new session in new pane)
-    (" == split window horizontally, starting new session in new pane)
+    - (% == split window vertically, starting new session in new pane)
+    - (" == split window horizontally, starting new session in new pane)
 
-    (o == cycle between panes)
-    (arrow keys == cycle between panes in direction specified)
+    - (o == cycle between panes)
+    - (arrow keys == cycle between panes in direction specified)
 
 * pane layouts
 
