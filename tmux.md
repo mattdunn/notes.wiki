@@ -88,3 +88,5 @@
 * command mode
 
   `ctrl-b and :`
+
+* scrollback issue?
