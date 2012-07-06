@@ -1,3 +1,7 @@
+* Switch modes
+  - insert: i
+  - normal: press esc when in insert mode
+
 * Movement
   - left: h
   - down: j
