@@ -7,3 +7,7 @@
 
 * Copy/Paste
   - copy a line: yyp
+
+* vimtutor
+
+  - open link: ctrl-]
