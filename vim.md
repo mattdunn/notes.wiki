@@ -16,6 +16,7 @@
 * Copy/Paste
   - copy a line: yyp
 
+* Editor
+  - switch between windows: ctrl-ww
 * vimtutor
-
   - open link: ctrl-]
