@@ -8,6 +8,8 @@
   - up: k
   - right: l
   
+* Editing
+  - delete character: x
 
 * Copy/Paste
   - copy a line: yyp
