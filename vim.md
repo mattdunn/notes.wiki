@@ -10,6 +10,8 @@
   
 * Editing
   - delete character: x
+  - delete line: dd
+  - join two lines: J
 
 * Copy/Paste
   - copy a line: yyp
