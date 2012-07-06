@@ -12,11 +12,14 @@
   - delete character: x
   - delete line: dd
   - join two lines: J
+  - undo: u
+  - redo: ctrl-r 
 
 * Copy/Paste
   - copy a line: yyp
 
-* Editor
+* Windows
   - switch between windows: ctrl-ww
+
 * vimtutor
   - open link: ctrl-]
