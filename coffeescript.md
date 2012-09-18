@@ -70,48 +70,48 @@
   or			or				||
   true		true, yes, on		true
   false		false, no, off		false
-<pre>
+</pre>
   - examples:
 
   `pour_coffee if pot is on`
 
 - chained comparisons:
 
-  if 2 < newLevel < 5 then doSomething
+  `if 2 < newLevel < 5 then doSomething`
 
 - switch statement:
-
+<pre>
   message = switch cupsOfCoffee
     when 0 then 'asleep'
     else 'Dangerous'
-
+</pre>
 - existential operator: ?
 
-    doSomething if cupsOfCoffee?
+    `doSomething if cupsOfCoffee?`
  
     translates to typeof var not undefined and not null check in js.
 
   assign variable a default value if it isnt set (similar to rubys ||):
 
-    cupsOfCoffee ?= 0
+    `cupsOfCoffee ?= 0`
 
   call a function only if object exists:
 
-   coffeePot?.brew()
+   `coffeePot?.brew()`
 
-   can also be chained, and tested on function existence too(which is an object too):
+  can also be chained, and tested on function existence too(which is an object too):
 
-   coffeePot.brew?().stir?()
+   `coffeePot.brew?().stir?()`
 
    its like try() in ruby.
 
 - ranges: 
-
+<pre>
     range = [1..4]  1 to 4
     range = [1...4] 1 to 3
-
+</pre>
   return subsets of arrays:
-
+<pre>
     start = 5
     end = 10
    
@@ -122,84 +122,84 @@
     to end
 
       range[1...range.length]  6 to 10
-
+</pre>
     wrap around as above alternate syntax
 
-      range[1..-1]
+      `range[1..-1]`
 
 - arrays
 
     can use space instead of commas to delineate elements:
-
+<pre>
       numbers = [
         "one"
         "two"
       ]
-
+</pre>
 - loops
-
+<pre>
     numbers.forEach (number, index) ->
       alert "Heres #{number}"
-
+</pre>
     alternatively:
-
+<pre>
       for number in numbers
         alert "Heres #{number}"
-
+</pre>
     or as a list comprehension:
 
-      alert "Heres #{number}" for number in numbers
+      `alert "Heres #{number}" for number in numbers`
 
     comprehension returning an array:
-
+<pre>
       "#{number} plus this" for number in numbers 
 
      ["one plus this","two plus this"]
-
+</pre>
     to assign to a variable, surround in parentheses (important!):
 
-      newNumbers = "#{number} plus this" for number in numbers 
+      `newNumbers = "#{number} plus this" for number in numbers `
 
     filter to skip elements:
 
-     newNumbers = "#{number} plus this" for number in numbers when number isnt "one"
+     `newNumbers = "#{number} plus this" for number in numbers when number isnt "one"`
 
 - splats
 
     variable number of arguments to a function:
-
+<pre>
       searchLocations = (brand, cities...) -> 
         cities is a collection dude
-
+</pre>
     can also be used to pass arguments to a function:
-
+<pre>
       params = ["first param", "variable second param", "variable third param"]
 
       searchLocations(params...)
-
+</pre>
 - objects:
 
-    coffee = { name:"French" , strength: 1 }
+    `coffee = { name:"French" , strength: 1 }`
 
   curly braces are optional:
  
-    coffee = name:"French" , strength: 1
+    `coffee = name:"French" , strength: 1`
 
   so are commas:
-
+<pre>
     coffee = 
       name:"French" 
       strength: 1
-
+</pre>
   functions can refer to this/@ as needed:
-
+<pre>
     coffee = 
       name:"French" 
       strength: 1
       brew: -> alert("brewing #{@name}")
-
+</pre>
   complex objects: objects within objects
-
+<pre>
    coffees =
      french:
        strength: 1
@@ -207,47 +207,47 @@
      italian:
        strength: 2
        inStock:  25  
-    
+</pre>    
   and can navigate as per normal js object nesting:
 
-    coffees.french.strength
+    `coffees.french.strength`
 
   and even iterate, with the 'of' keyword:
-
+<pre>
     "#{coffee} has #{attrs.inStock}" for coffee, attrs of coffees
                                          key,    value
-
+</pre>
 - object orientation
 
   constructors and properties
-
+<pre>
     class Coffee
       constructor: (name, strength=1) ->
         @name = name
 		@strength = strength
 		
 	@name/@strength are properties
-
+</pre>
     OR
-
+<pre>
     class Coffee
       constructor: (@name, @strength=1) ->
 
       brew: -> alert "brewing #{@name}"
-
+</pre>
     to use the constructor:
 
-      french = new Coffee("French", 2)
+      `french = new Coffee("French", 2)`
 
   inheritance
 
-    class MuddyCoffee extends Coffee
+    `class MuddyCoffee extends Coffee`
 
     the constructor or other methods from the parent can be overridden just by declaring them as normal.
 
     to invoke superclass implementation of method, use the super keyword:
 
-      brew: -> alert "#{super() is muddy}"
+      `brew: -> alert "#{super() is muddy}"`
 
 
 
