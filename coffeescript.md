@@ -14,10 +14,10 @@
   `"yo dawg #{meme}"`
 
 - declaring function expression (anonymous function)
-
+<pre>
   aFunc = ->
     confirm "yo!"
-
+</pre>
   Always has a return value too (last statement evaluation)
 
 - -> vs =>
