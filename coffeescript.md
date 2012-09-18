@@ -236,19 +236,19 @@
       brew: -> alert "brewing #{@name}"
 </pre>
     to use the constructor:
-
-      `french = new Coffee("French", 2)`
-
+<pre>
+      french = new Coffee("French", 2)
+</pre>
   inheritance
-
-    `class MuddyCoffee extends Coffee`
-
+<pre>
+    class MuddyCoffee extends Coffee
+</pre>
     the constructor or other methods from the parent can be overridden just by declaring them as normal.
 
     to invoke superclass implementation of method, use the super keyword:
-
-      `brew: -> alert "#{super() is muddy}"`
-
+<pre>
+      brew: -> alert "#{super() is muddy}"
+</pre>
    class methods (another use of @)
 
 <pre>
