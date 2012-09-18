@@ -250,10 +250,9 @@
       brew: -> alert "#{super() is muddy}"
 </pre>
    class methods (another use of @)
-
 <pre>
     class Coffee
-      @find: -> alert "finding something"
+      @find: -> alert 'finding something'
 </pre>
 
 - destructuring
