@@ -23,24 +23,24 @@
 - -> vs =>
 
   Using the fat arrow instead of the thin arrow ensures that the function context will be bound to the local one. For example:
-
+<pre>
   this.clickHandler = -> alert "clicked"
   element.addEventListener "click", (e) => this.clickHandler(e)
-
+</pre>
   Is useful within event handlers defined in cs classes.
 
 - default values for parameters
-
+<pre>
   aFunc = (message = "yo!") ->
     confirm message
-
+</pre>
 - command line
 
-  coffee -c app.coffee (compiles into js)
+  `coffee -c app.coffee` (compiles into js)
 
    -w  watches a given file and recompiles on change
 
-  coffee -c src -o js
+  `coffee -c src -o js`
  
    compiles coffeescript in a whole folder
 
@@ -48,11 +48,11 @@
 
 - conditionals, like ruby:
 
-  do_something if expression_is_true
+  `do_something if expression_is_true`
 
   and, 'then' form:
 
-  if expression_is_true then do_something
+  `if expression_is_true then do_something`
 
   optional else clause in above form too.
 
@@ -61,7 +61,7 @@
 - no ternary operator
 
 - operators:
-
+<pre>
 				cs		        js
   equals     == or is          ===
   not equal  != or isnt        !==
@@ -70,10 +70,10 @@
   or			or				||
   true		true, yes, on		true
   false		false, no, off		false
-
+<pre>
   - examples:
 
-  pour_coffee if pot is on
+  `pour_coffee if pot is on`
 
 - chained comparisons:
 
