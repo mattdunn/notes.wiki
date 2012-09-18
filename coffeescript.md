@@ -254,8 +254,6 @@
 
 - destructuring
 
-coffeescript textmate plugin
-
-
-cmd + b: display compiled js from cs
-cmd + r: run cs and display output
+- coffeescript textmate plugin
+  - cmd + b: display compiled js from cs
+  - cmd + r: run cs and display output
