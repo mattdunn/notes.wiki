@@ -40,3 +40,13 @@
    - O'Reilly OSCON Java 2011: Martin Odersky, "Working Hard to Keep It Simple"
    - http://www.youtube.com/watch?v=3jg1AheF4n0
    - .par function on colelctions for parallellism
+
+**Functions and Evaluations**
+- scala uses the substitution model for evaluating expressions 
+- call by name and call by value techniques for evaluating operands are possible
+  - call by name: dont evaluate operand, pass through to function
+  - call by value: evaluate operands before passing through to function
+- scala normally uses call by value evaluation, but call by name evaluation can be requested for a parameter if prefixed with the => operator 
+<pre>
+  def constOne(x: Int, y: => Int) = 1
+</pre>
