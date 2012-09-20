@@ -1,5 +1,4 @@
-Getting Started
----------------
+**Getting Started**
 
  - sbt 
 
@@ -17,7 +16,6 @@ Getting Started
      - run
      - styleCheck
      - submit contact@mattonsoftware.com my-password
-
 
  - working on assignment code warning
 
