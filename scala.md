@@ -1,16 +1,20 @@
 **Getting Started**
+ - sbt 
 
-* sbt 
- ** tutorial: https://class.coursera.org/progfun-2012-001/wiki/view?page=SbtTutorial
- ** compiling assignment: change into assignment folder, then issue sbt command
-** starting scala interpreter: console
-** stopping scala interpreter: ctrl-d
-** other commands:
-*** compile
-*** test
-*** run
-*** styleCheck
-*** submit contact@mattonsoftware.com my-password
+   - tutorial: https://class.coursera.org/progfun-2012-001/wiki/view?page=SbtTutorial
+
+   - compiling assignment: change into assignment folder, then issue sbt command
+
+   - starting scala interpreter: console
+
+   - stopping scala interpreter: ctrl-d
+
+   - other commands:
+     - compile
+     - test
+     - run
+     - styleCheck
+     - submit contact@mattonsoftware.com my-password
 
  - working on assignment code warning
 
