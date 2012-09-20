@@ -1,0 +1,57 @@
+Getting Started
+---------------
+
+ - sbt 
+
+   - tutorial: https://class.coursera.org/progfun-2012-001/wiki/view?page=SbtTutorial
+
+   - compiling assignment: change into assignment folder, then issue sbt command
+
+   - starting scala interpreter: console
+
+   - stopping scala interpreter: ctrl-d
+
+   - other commands:
+     - compile
+     - test
+     - run
+     - styleCheck
+     - submit contact@mattonsoftware.com my-password
+
+
+ - working on assignment code warning
+
+   "When working on an assignment, it is important that you don't change any existing method, class or object names or types."
+
+ - scala
+
+   - object keyword vs class: creates singleton object, cannot use new keyword. Alternative to statics in java.
+<pre>
+     object X { 
+       def y() = print("hello") 
+     }
+
+     scala> X.y
+	 hello
+</pre>	
+   - values, variables and methods of an object can be statically imported into a scope. Scala permits you to be as granular as you want with your imports: any block of code has its own scope.
+<pre>
+     scala> import X._
+	 import X._
+
+	 scala> y
+	 hello
+</pre>	
+    
+ - scalatest
+
+   - === is more descriptive for test failures than ==
+
+
+
+
+- O'Reilly OSCON Java 2011: Martin Odersky, "Working Hard to Keep It Simple"
+
+  http://www.youtube.com/watch?v=3jg1AheF4n0
+
+  - .par function on colelctions for parallellism
