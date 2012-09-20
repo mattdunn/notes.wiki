@@ -1,9 +1,8 @@
 **Getting Started**
 
 * sbt 
-
-** tutorial: https://class.coursera.org/progfun-2012-001/wiki/view?page=SbtTutorial
-** compiling assignment: change into assignment folder, then issue sbt command
+ ** tutorial: https://class.coursera.org/progfun-2012-001/wiki/view?page=SbtTutorial
+ ** compiling assignment: change into assignment folder, then issue sbt command
 ** starting scala interpreter: console
 ** stopping scala interpreter: ctrl-d
 ** other commands:
