@@ -44,11 +44,10 @@
 
    - === is more descriptive for test failures than ==
 
+ - other stuff
 
+   - O'Reilly OSCON Java 2011: Martin Odersky, "Working Hard to Keep It Simple"
 
+   - http://www.youtube.com/watch?v=3jg1AheF4n0
 
-- O'Reilly OSCON Java 2011: Martin Odersky, "Working Hard to Keep It Simple"
-
-  http://www.youtube.com/watch?v=3jg1AheF4n0
-
-  - .par function on colelctions for parallellism
+   - .par function on colelctions for parallellism
