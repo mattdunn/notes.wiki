@@ -50,3 +50,6 @@
 <pre>
   def constOne(x: Int, y: => Int) = 1
 </pre>
+
+**Conditions and Value Definitions**
+- if-else is an expression in scala, therefore, it will always return a value
