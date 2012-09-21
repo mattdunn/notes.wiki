@@ -53,3 +53,10 @@
 
 **Conditions and Value Definitions**
 - if-else is an expression in scala, therefore, it will always return a value
+- similar to expression evaluation using the substitution model, so to do definitions.
+  - def is by name
+  - val is by value (and evaluated when defined)
+<pre>
+    val x = 2
+    val y = square(x)  // y is assigned 4 at this point
+</pre>   
