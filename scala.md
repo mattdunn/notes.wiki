@@ -60,3 +60,6 @@
     val x = 2
     val y = square(x)  // y is assigned 4 at this point
 </pre>   
+
+**Recursion**
+- recursive functions need an explicit return type, non-recursive functions don't
