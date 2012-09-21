@@ -77,3 +77,6 @@
 - blocks are also expressions
 - expressions/definitions inside a block are only visible inside the block
 - expressions/definitions inside a block shadow/override the same named expressions/definitions outside the block
+
+**Semicolons**
+- optional, unless more than one statement on a line
