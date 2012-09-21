@@ -54,7 +54,7 @@
 
 **Conditions and Value Definitions**
 - if-else is an expression in scala, therefore, it will always return a value
-- similar to expression evaluation using the substitution model, so to do definitions.
+- similar to expression evaluation using the substitution model, so do definitions.
   - def is by name
   - val is by value (and evaluated when defined)
 <pre>
