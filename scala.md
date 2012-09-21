@@ -65,7 +65,7 @@
 - recursive functions need an explicit return type, non-recursive functions don't
 
 **Blocks and Lexical Scoping**
-- functions can be defined inside other functions
+- functions can be defined inside other functions, using blocks {}
 <pre>
   def something(x: Boolean) = {
     def somethingElse() = true
