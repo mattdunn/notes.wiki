@@ -74,3 +74,5 @@
 - blocks can contain definitions or expressions
 - the last element of the block is an expression that defines its value
 - blocks are also expressions
+- expressions/definitions inside a block are only visible inside the block
+- expressions/definitions inside a block shadow/override the same named expressions/definitions outside the block
