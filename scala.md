@@ -71,3 +71,6 @@
     def somethingElse() = true
   }
 </pre>
+- blocks can contain definitions or expressions
+- the last element of the block is an expression that defines its value
+- blocks are also expressions
