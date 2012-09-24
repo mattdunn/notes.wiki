@@ -89,4 +89,6 @@
 
   `ctrl-b and :`
 
-* scrollback issue?
+* scrollback
+
+  `ctrl-b and [`
