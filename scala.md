@@ -81,3 +81,7 @@
 **Semicolons**
 - optional, unless more than one statement on a line
 - multiline expressions are possible by the use of parentheses, or placing the operator at the end of the first line
+
+**Tail Recursion**
+- in scala, only directly recursivecalls to the current functions are optimised
+- tail recursive function implementations can be required by using the @tailrec annotation
