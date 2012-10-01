@@ -83,8 +83,14 @@
 - multiline expressions are possible by the use of parentheses, or placing the operator at the end of the first line
 
 **Tail Recursion**
-- in scala, only directly recursivecalls to the current functions are optimised
+- in scala, only directly recursive calls to the current functions are optimised
 - tail recursive function implementations can be required by using the @tailrec annotation
 
 **Higher Order Functions**
-- 
+- functions that accept other functions as a parameter, or return them as results
+- input and output types need to be defined for parameters:
+<pre>
+  def something(f: Int => Int, a: Int) = {
+    f(a)
+  }
+</pre>
