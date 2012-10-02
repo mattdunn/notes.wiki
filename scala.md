@@ -94,3 +94,6 @@
     f(a)
   }
 </pre>
+
+**Currying**
+- test
