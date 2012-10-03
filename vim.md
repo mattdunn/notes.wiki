@@ -21,5 +21,8 @@
 * Windows
   - switch between windows: ctrl-ww
 
+* Help
+  - shift-h
+
 * vimtutor
   - open link: ctrl-]
