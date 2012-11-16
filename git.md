@@ -3,3 +3,7 @@
 
 * associate local branch with remote
   git branch --set-upstream dev remotes/origin/dev
+
+* push a local branch to a different remote branch e.g. master
+
+  git push heroku LOCAL_BRANCH:master
