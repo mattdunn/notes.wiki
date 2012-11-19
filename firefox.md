@@ -1,0 +1,1 @@
+* Firefox certificate store on windows does not correspond to the certificate authority active on the current domain. The root ca for the current domain must be manually installed into Firefox for self-signed certificates to be accepted ()
