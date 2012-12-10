@@ -19,7 +19,6 @@
   - copy a line: yyp
   - multiple lines: http://vim.wikia.com/wiki/Copy,_cut_and_paste
 
-
 * Windows
   - switch between windows: ctrl-ww
 
