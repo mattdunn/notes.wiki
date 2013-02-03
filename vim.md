@@ -19,6 +19,10 @@
   - copy a line: yyp
   - multiple lines: http://vim.wikia.com/wiki/Copy,_cut_and_paste
 
+* Move a line
+  - dd (delete current line, copy to buffer)
+  - p (paste below line with cursor)
+
 * Windows
   - switch between windows: ctrl-ww
 
