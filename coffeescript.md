@@ -10,6 +10,7 @@
 - dont need semicolons
 
 - string interpolation
+  - double quotes is required
 
   `"yo dawg #{meme}"`
 
