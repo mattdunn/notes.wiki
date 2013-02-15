@@ -6,3 +6,6 @@
 
 * push a local branch to a different remote branch e.g. master
   `git push heroku LOCAL_BRANCH:master`
+
+* view a stash: 
+  `gitk stash@{0}` or `git stash show -p stash@{0}`
