@@ -24,7 +24,9 @@
   - p (paste below line with cursor)
 
 * Windows
-  - switch between windows: ctrl-ww
+  - switch between windows: ctrl-w
+  - open file: o
+   - split current window horizontal: i
 
 * Help
   - shift-h
