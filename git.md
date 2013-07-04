@@ -9,3 +9,9 @@
 
 * view a stash: 
   `gitk stash@{0}` or `git stash show -p stash@{0}`
+
+* clean unstaged files
+  git clean -f
+  If you want to also remove directories, run git clean -f -d.
+  If you just want to remove ignored files, run git clean -f -X.
+  If you want to remove ignored as well as non-ignored files, run git clean -f -x
