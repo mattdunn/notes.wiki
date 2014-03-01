@@ -33,3 +33,6 @@
 
 * vimtutor
   - open link: ctrl-]
+
+* NERDTree
+  - create a file: press m for filesystem menu, then a to add a child node
