@@ -26,7 +26,10 @@
   - copy a line: yyp
   - multiple lines: http://vim.wikia.com/wiki/Copy,_cut_and_paste
 
-* Find/Replace
+* Find
+  - /foo : press n to cycle through matches
+
+* Replace
   - :%s/foo/bar/g : replace in all lines 
   - :s/foo/bar/g  : replace in current line
 
