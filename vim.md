@@ -26,6 +26,10 @@
   - copy a line: yyp
   - multiple lines: http://vim.wikia.com/wiki/Copy,_cut_and_paste
 
+* Find/Replace
+  - :%s/foo/bar/g : replace in all lines 
+  - :s/foo/bar/g  : replace in current line
+
 * Move a line
   - dd (delete current line, copy to buffer)
   - p (paste below line with cursor)
