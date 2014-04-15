@@ -37,7 +37,7 @@
 * Windows
   - switch between windows: ctrl-w
   - open file: o
-   - split current window horizontal: i
+  - split current window horizontal: i
 
 * Help
   - shift-h
@@ -47,4 +47,3 @@
 
 * NERDTree
   - create a file: press m for filesystem menu, then a to add a child node
-  - split editor horizontally: i on selected file
