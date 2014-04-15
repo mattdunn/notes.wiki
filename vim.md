@@ -27,7 +27,10 @@
   - multiple lines: http://vim.wikia.com/wiki/Copy,_cut_and_paste
 
 * Find
-  - /foo : press n to cycle through matches
+  - /foo : highlights occurrences 
+    - n: cycle through matches
+    - #: cycle backwards
+    - *: cycle forwards 
 
 * Replace
   - :%s/foo/bar/g : replace in all lines 
