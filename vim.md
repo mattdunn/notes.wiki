@@ -7,6 +7,13 @@
   - down: j
   - up: k
   - right: l
+  - ctrl+f: forward one full screen.
+  - ctrl+b: back one full screen
+  - ctrl+d: forward (down) half screen
+  - ctrl+u: back (up) half screen
+  - g: start of file
+  - G: end of file
+  - NG: go to the Nth line
   
 * Editing
   - delete character: x
