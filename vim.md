@@ -21,6 +21,9 @@
   - join two lines: J
   - undo: u
   - redo: ctrl-r 
+  - insert 
+    - below line: o
+    - above line: O
 
 * Copy/Paste
   - copy a line: yyp
