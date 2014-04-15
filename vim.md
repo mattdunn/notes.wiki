@@ -47,3 +47,4 @@
 
 * NERDTree
   - create a file: press m for filesystem menu, then a to add a child node
+  - split editor horizontally: i on selected file
