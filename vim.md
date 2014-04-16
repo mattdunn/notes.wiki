@@ -24,6 +24,9 @@
   - insert 
     - below line: o
     - above line: O
+  - reload file
+    - file has no changes: :edit
+    - file has changes to discard: :edit!
 
 * Copy/Paste
   - copy a line: yyp
