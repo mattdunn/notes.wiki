@@ -32,8 +32,8 @@
   - copy a line: yyp
   - copy multiple lines: 
     - select multiple lines: shift + v
-    - paste: p  
-  - multiple lines: http://vim.wikia.com/wiki/Copy,_cut_and_paste
+    - copy: y
+    - paste: p 
 
 * Find
   - /foo : highlights occurrences 
