@@ -10,7 +10,7 @@
 <pre>
   dog.get('name');
   
-  dog.set('name', 'Rex');
+  dog.set({ name: 'Rex' });
 </pre>  
 - Sync with server:
 <pre>
@@ -40,4 +40,35 @@
   dogView.render();
 
   console.log(dogView.el); #outputs rendered html
+</pre>
+
+## Models and Services
+
+- Simple way of specifying URL to get JSON model data:
+<pre>
+  dog.url = '/dogs';
+</pre>
+
+- Retrieve model data from server
+<pre>
+  dog.fetch();
+</pre>
+
+- More common way of specifying URL to get JSON model data:
+<pre>
+  var Animal = Backbone.Model.extend({ urlRoot: '/dogs' });
+  
+  var dog = new Animal({ id: 1 });
+</pre>
+
+- Retrieve model data from server
+<pre>
+  dog.fetch();  # GET /dogs/1
+</pre>
+
+- Update model data on server: 
+<pre>
+  dog.set({ name: 'Rex' });
+
+  dog.save();
 </pre>
