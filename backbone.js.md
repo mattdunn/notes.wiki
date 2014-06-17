@@ -34,3 +34,8 @@
   });
 </pre>
   Every view has a top-level element (el).
+
+  var dogView = new AnimalView({ model: dog });
+  dogView.render();
+
+  console.log(dogView.el); #outputs rendered html
