@@ -16,6 +16,7 @@
 <pre>
   dog.save();
 </pre>
+
 ## Views
 
 - Creating:
@@ -28,14 +29,15 @@
 <pre>
   var AnimalView = Backbone.View.extend({
     render: function(){
-      var html = '\<h1\>' + this.model.get('name') + '\</h1\>';
+      var html = '<h1>' + this.model.get('name') + '</h1>';
       $(this.el).html(html);
     }
   });
 </pre>
   Every view has a top-level element (el).
-
+<pre>
   var dogView = new AnimalView({ model: dog });
   dogView.render();
 
   console.log(dogView.el); #outputs rendered html
+</pre>
