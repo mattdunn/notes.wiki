@@ -33,6 +33,17 @@
   });
 </pre>
 
+- Listening to events:
+<pre>
+  dog.on('some-event',function(){
+  });
+</pre>
+
+- Raising event:
+<pre>
+  dog.trigger('some-event');
+</pre>
+
 ## Views
 
 - Creating:
