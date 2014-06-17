@@ -24,11 +24,25 @@
   dog.toJSON();
 </pre>
 
-- Set default property values:
+## Models and Default Properties
+
+- Setting:
 <pre>
   var Animal = Backbone.Model.extend({
     defaults: {
       name: 'Spot'
+    }
+  });
+</pre>
+
+- Create default objects each time a new instance is created:
+<pre>
+  var Animal = Backbone.Model.extend({
+    defaults: function(){
+      return {
+        name: 'Spot',
+        age: new Date()
+      };
     }
   });
 </pre>
