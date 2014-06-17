@@ -29,7 +29,7 @@
 <pre>
   var AnimalView = Backbone.View.extend({
     render: function(){
-      var html = '<h1>' + this.model.get('name') + '</h1>';
+      var html = 'some start tag' + this.model.get('name') + 'some end tag';
       $(this.el).html(html);
     }
   });
