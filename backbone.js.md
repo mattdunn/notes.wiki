@@ -16,6 +16,10 @@
 <pre>
   dog.save();
 </pre>
+- Retrieve JSON from model:
+<pre>
+  dog.toJSON();
+</pre>
 
 ## Views
 
@@ -70,5 +74,16 @@
 <pre>
   dog.set({ name: 'Rex' });
 
-  dog.save();
+  dog.save(); # PUT /dogs/1
+</pre>
+
+- Create new model on server:
+<pre>
+  var dog = new Dog();
+  dog.save(); # POST /dogs
+</pre>
+
+- Delete model on server:
+<pre>
+  dog.destroy(); # DELETE /dogs/1
 </pre>
