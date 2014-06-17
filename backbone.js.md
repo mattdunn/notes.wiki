@@ -6,19 +6,31 @@
   
   var dog = new Animal({name:'Mr Ruffington'});
 </pre>
+
 - Updating:
 <pre>
   dog.get('name');
   
   dog.set({ name: 'Rex' });
 </pre>  
+
 - Sync with server:
 <pre>
   dog.save();
 </pre>
+
 - Retrieve JSON from model:
 <pre>
   dog.toJSON();
+</pre>
+
+- Set default property values:
+<pre>
+  var Animal = Backbone.Model.extend({
+    defaults: {
+      name: 'Spot'
+    }
+  });
 </pre>
 
 ## Views
@@ -29,6 +41,7 @@
 
   var dogView = new AnimalView({ model: dog });
 </pre>
+
 - Rendering:
 <pre>
   var AnimalView = Backbone.View.extend({
