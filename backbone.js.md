@@ -33,16 +33,29 @@
   });
 </pre>
 
-- Listening to events:
+## Models and Events
+
+- Listening:
 <pre>
   dog.on('some-event',function(){
   });
 </pre>
 
-- Raising event:
+- Raising:
 <pre>
   dog.trigger('some-event');
 </pre>
+
+- Common events:
+<pre>
+  dog.on('change',function(){
+  }); # triggered by model set function invocations
+</pre>
+
+- Update model without triggering change event:
+<pre>
+  dog.set({ name: 'Rex' }, { silent: true });
+</pre> 
 
 ## Views
 
