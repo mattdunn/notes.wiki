@@ -48,8 +48,12 @@
 
 - Common events:
 <pre>
-  dog.on('change',function(){
-  }); # triggered by model set function invocations
+  'change' # triggered by model set function invocation
+  'change:attr' # triggered by specific atribute model set function invocation
+  'destroy'
+  'sync'
+  'error' # model save or validation fails
+  'all' 
 </pre>
 
 - Update model without triggering change event:
