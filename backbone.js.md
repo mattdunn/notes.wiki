@@ -1,17 +1,25 @@
-- Creating a model:
+# Models
+
+- Creating:
 
   var Animal = Backbone.Model.extend({});
   
   var dog = new Animal({name:"Mr Ruffington"});
 
-- Updating model properties:
+- Updating:
 
   dog.get("name");
   
   dog.set("name", "Rex");
   
-- Sync client model with server:
+- Sync with server:
 
   dog.save();
-  
-  
+
+# Views
+
+- Creating:
+
+  var AnimalView = Backbone.View.extend({});
+
+  var dogView = new AnimalView({ model: dog });
