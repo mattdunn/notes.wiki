@@ -57,6 +57,11 @@
   dog.set({ name: 'Rex' }, { silent: true });
 </pre> 
 
+- Unsubscribe:
+<pre>
+  dog.off('some-event', someFunction);
+</pre>
+
 ## Views
 
 - Creating:
