@@ -135,6 +135,21 @@
     }
   });
 </pre>
+
+## Views and Events
+
+- listening:
+<pre>
+  var AnimalView = Backbone.View.extend({
+    events: {
+      "click h3" : "doSomething"
+    },
+    doSomething: function(e){
+      ...
+    }
+  });
+</pre>
+
 ## Models and Services
 
 - Simple way of specifying URL to get JSON model data:
