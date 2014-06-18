@@ -116,7 +116,15 @@
 
   console.log(dogView.el); #outputs rendered html
 </pre>
-
+  The top-level element can be accessed as a jQuery object using the $el property:
+<pre>
+  var AnimalView = Backbone.View.extend({
+    render: function(){
+      ...
+      this.$el.html(html);
+    }
+  });
+</pre>
 ## Models and Services
 
 - Simple way of specifying URL to get JSON model data:
