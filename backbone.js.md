@@ -131,7 +131,7 @@
   var AnimalView = Backbone.View.extend({
     template: _.template("some start tag <%= name %> some end tag"),
     render: function(){
-      ...
+      this.$el.html(this.template(this.model.toJSON()));
     }
   });
 </pre>
