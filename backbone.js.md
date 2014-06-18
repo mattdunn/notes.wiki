@@ -125,6 +125,16 @@
     }
   });
 </pre>
+
+- Rendering with (underscore) templates:
+<pre>
+  var AnimalView = Backbone.View.extend({
+    template: _.template("some start tag <%= name %> some end tag"),
+    render: function(){
+      ...
+    }
+  });
+</pre>
 ## Models and Services
 
 - Simple way of specifying URL to get JSON model data:
