@@ -89,6 +89,17 @@
   var dogView = new AnimalView({ model: dog });
 </pre>
 
+- Creating with more options:
+<pre>
+  var AnimalView = Backbone.View.extend({
+    tagName: 'someElement',
+    id: 'myId',
+    className: 'myClass'
+  });
+
+  var dogView = new AnimalView({ model: dog });
+</pre>
+
 - Rendering:
 <pre>
   var AnimalView = Backbone.View.extend({
