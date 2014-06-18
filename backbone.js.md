@@ -142,6 +142,7 @@
 <pre>
   var AnimalView = Backbone.View.extend({
     events: {
+      "event selector" : "method",
       "click h3" : "doSomething"
     },
     doSomething: function(e){
