@@ -1,3 +1,5 @@
+## Example spec
+
 <pre>
 describe Car do
   let(:engine) { double('engine') } 
@@ -9,3 +11,7 @@ describe Car do
   end
 end
 </pre>
+
+## Run a tagged set of examples
+
+[Examples can be defined with an optional second parameter used as a tag.](https://www.relishapp.com/rspec/rspec-core/v/2-12/docs/command-line/tag-option)
