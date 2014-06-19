@@ -5,7 +5,7 @@ describe Car do
   	specify { @user.should be_valid }  
 	
     it "sends a welcome message" do 
-      engine.should_receive(:start)
+      expect(engine).to receive(:start)
     end
   end
 end
