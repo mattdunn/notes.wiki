@@ -1,7 +1,7 @@
 <pre>
 describe Car do
   let(:engine) { double('engine') } 
-  subject { new Car(engine) }
+  subject { Car.new(engine) }
 
   describe "#start" do 
     before(:each) { @subject.start }  
