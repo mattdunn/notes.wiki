@@ -5,7 +5,7 @@ describe Car do
     subject { new Car(engine) }
     specify { @subject.start }  
 	
-    it "sends a welcome message" do 
+    it "the engine starts" do 
       expect(engine).to receive(:start)
     end
   end
