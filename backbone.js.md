@@ -151,6 +151,15 @@
   });
 </pre>
 
+- update view on model change:
+<pre>
+  var AnimalView = Backbone.View.extend({
+    initialize: function(){
+        this.model.on('change', this.render, this);
+    }
+  });
+</pre>
+
 ## Models and Services
 
 - Simple way of specifying URL to get JSON model data:
