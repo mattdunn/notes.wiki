@@ -151,7 +151,7 @@
   });
 </pre>
 
-- update view on model change:
+- re-render/update view on model change:
 <pre>
   var AnimalView = Backbone.View.extend({
     initialize: function(){
