@@ -164,6 +164,20 @@
   });
 </pre>
 
+- re-render/update view on model delete:
+<pre>
+  var AnimalView = Backbone.View.extend({
+    ...
+    initialize: function(){
+        ...
+        this.model.on('destroy', this.remove, this);
+    },
+    remove: function(){
+      this.$el.remove();
+    }
+  });
+</pre>
+
 ## Models and Services
 
 - Simple way of specifying URL to get JSON model data:
