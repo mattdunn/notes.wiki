@@ -19,6 +19,16 @@
   dog.save();
 </pre>
 
+- Sync with server after update:
+<pre>
+  var Animal = Backbone.Model.extend({
+    pat: function(){
+      this.set({'patted' : true});
+      this.save();
+    }
+  });
+</pre>
+
 - Retrieve JSON from model:
 <pre>
   dog.toJSON();
