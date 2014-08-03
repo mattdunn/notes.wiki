@@ -90,6 +90,14 @@
   dog.off('some-event', someFunction);
 </pre>
 
+## Collections
+
+- Creating:
+<pre>
+  var AnimalList = Backbone.Collection.extend({
+    model: Animal
+  });
+</pre>
 ## Views
 
 - Creating:
