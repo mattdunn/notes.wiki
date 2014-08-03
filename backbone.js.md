@@ -97,7 +97,23 @@
   var AnimalList = Backbone.Collection.extend({
     model: Animal
   });
+
+  var animalList = new AnimalList();
 </pre>
+
+- Operations:
+<pre>
+  var count = animalList.length;
+
+  animalList.add(animal);
+
+  var animal = animalList.at(0); // retrieve by index
+
+  var animal = animalList.get(1); // retrieve by id
+
+  animalList.remove(animal);
+</pre>
+
 ## Views
 
 - Creating:
