@@ -259,6 +259,10 @@
   var animal = animalList.get(1); // retrieve by id
 
   animalList.remove(animal);
+
+  animalList.forEach(function(animal){ ... })
+
+  animalList.map(function(animal){ return ... })
 </pre>
 
 - Fetching from server:
