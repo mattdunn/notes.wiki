@@ -90,47 +90,6 @@
   dog.off('some-event', someFunction);
 </pre>
 
-## Collections
-
-- Creating:
-<pre>
-  var AnimalList = Backbone.Collection.extend({
-    model: Animal
-  });
-
-  var animalList = new AnimalList();
-</pre>
-
-- Bulk population:
-<pre>
-  var animals = [ { name: 'Pooky' }, { name: 'Sparky' } ];
-
-  animalList.reset(animals);
-</pre>
-
-- Operations:
-<pre>
-  var count = animalList.length;
-
-  animalList.add(animal);
-
-  var animal = animalList.at(0); // retrieve by index
-
-  var animal = animalList.get(1); // retrieve by id
-
-  animalList.remove(animal);
-</pre>
-
-- Fetching from server:
-<pre>
-  var AnimalList = Backbone.Collection.extend({
-    url: '/animals'
-  });
-
-  var animalList = new AnimalList();
-  animalList.fetch();
-</pre>
-
 ## Views
 
 - Creating:
@@ -269,4 +228,45 @@
 - Delete model on server:
 <pre>
   dog.destroy(); # DELETE /dogs/1
+</pre>
+
+## Collections
+
+- Creating:
+<pre>
+  var AnimalList = Backbone.Collection.extend({
+    model: Animal
+  });
+
+  var animalList = new AnimalList();
+</pre>
+
+- Bulk population:
+<pre>
+  var animals = [ { name: 'Pooky' }, { name: 'Sparky' } ];
+
+  animalList.reset(animals);
+</pre>
+
+- Operations:
+<pre>
+  var count = animalList.length;
+
+  animalList.add(animal);
+
+  var animal = animalList.at(0); // retrieve by index
+
+  var animal = animalList.get(1); // retrieve by id
+
+  animalList.remove(animal);
+</pre>
+
+- Fetching from server:
+<pre>
+  var AnimalList = Backbone.Collection.extend({
+    url: '/animals'
+  });
+
+  var animalList = new AnimalList();
+  animalList.fetch();
 </pre>
