@@ -105,12 +105,6 @@
 <pre>
   var animals = [ { name: 'Pooky' }, { name: 'Sparky' } ];
 
-  var AnimalList = Backbone.Collection.extend({
-    model: Animal
-  });
-
-  var animalList = new AnimalList();
-
   animalList.reset(animals);
 </pre>
 
@@ -125,6 +119,16 @@
   var animal = animalList.get(1); // retrieve by id
 
   animalList.remove(animal);
+</pre>
+
+- Fetching from server:
+<pre>
+  var AnimalList = Backbone.Collection.extend({
+    url: '/animals'
+  });
+
+  var animalList = new AnimalList();
+  animalList.fetch();
 </pre>
 
 ## Views
