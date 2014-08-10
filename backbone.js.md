@@ -270,3 +270,29 @@
   var animalList = new AnimalList();
   animalList.fetch();
 </pre>
+
+## Collections and Events
+
+- Listening:
+<pre>
+  animalList.on('event-name', function(){});
+</pre>
+
+- Raising:
+<pre>
+  animalList.trigger('event-name');
+</pre>
+
+- Custom events:
+<pre>
+  'add'    # callback receives added item
+  'remove' # callback receives removed item
+  'reset'  # triggered by fetch and reset
+</pre>
+
+- Remove listener:
+<pre>
+  animalList.off('event-name', function(){});
+</pre>
+
+- Collections can also listen to events triggered on models in the collection
