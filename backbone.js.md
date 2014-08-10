@@ -260,9 +260,9 @@
 
   animalList.remove(animal);
 
-  animalList.forEach(function(animal){ ... })
+  animalList.forEach(function(animal){ ... })  // returns array
 
-  animalList.map(function(animal){ return ... })
+  animalList.map(function(animal){ return ... })  // returns array
 </pre>
 
 - Fetching from server:
