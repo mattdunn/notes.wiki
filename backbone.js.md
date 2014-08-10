@@ -101,6 +101,19 @@
   var animalList = new AnimalList();
 </pre>
 
+- Bulk population:
+<pre>
+  var animals = [ { name: 'Pooky' }, { name: 'Sparky' } ];
+
+  var AnimalList = Backbone.Collection.extend({
+    model: Animal
+  });
+
+  var animalList = new AnimalList();
+
+  animalList.reset(animals);
+</pre>
+
 - Operations:
 <pre>
   var count = animalList.length;
