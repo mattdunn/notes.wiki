@@ -36,5 +36,5 @@ end
 expect(foo).to eq(bar)
 expect(foo).not_to eq(bar)
 </pre>
-- [examples of expectaions](https://github.com/rspec/rspec-expectations)
+- [examples of expectations](https://github.com/rspec/rspec-expectations)
 - Put examples of validation specs here
