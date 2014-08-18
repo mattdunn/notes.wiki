@@ -20,7 +20,8 @@ bundle exec rails generate rspec:install
 - need to run db:test:clone after db:migrate to clone schema to test db
 
 - [new rspec expectation format](http://myronmars.to/n/dev-blog/2012/06/rspecs-new-expectation-syntax)
-
-- Put new expectation format example here
-
+<pre>
+expect(foo).to eq(bar)
+expect(foo).not_to eq(bar)
+</pre>
 - Put examples of validation specs here
