@@ -8,6 +8,16 @@
   git branch --set-upstream dev remotes/origin/dev
   </pre>
 
+* list remote branches
+  <pre>
+  git branch -a
+  </pre>
+
+* checkout remote branches
+  <pre>
+  git checkout REMOTE_BRANCH
+  </pre>
+
 * push a local branch to a different remote branch e.g. master
   <pre>
   git push heroku LOCAL_BRANCH:master
