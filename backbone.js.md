@@ -372,3 +372,9 @@
     ...
   });
 </pre>
+
+- Render top-level element into DOM:
+<pre>
+  var animalListView = new AnimalListView({collection: animals});
+  $('#app').html(animalListView.render().el);
+</pre>
