@@ -319,7 +319,7 @@
   var animalListView = new AnimalListView({collection: animalList});
 </pre>
 
-- Listen to collection events to re-render:
+- Listen to collection add event to re-render:
 <pre>
   var AnimalListView = Backbone.View.extend({
     initialize: function(){
@@ -328,5 +328,25 @@
     ...
   });
 
-  var animalList.add(new Animal());
+  animalList.add(new Animal());
+</pre>
+
+- Listen to collection reset event triggered by fetch from server to re-render:
+
+<pre>
+  var AnimalListView = Backbone.View.extend({
+    initialize: function(){
+      ...
+      this.collection.on('reset', thisAddAll, this);
+    },
+    ...
+    addAll: function(){
+      this.collection.forEach(this.addOne, this);
+    },
+    render: function(){
+      this.addAll();
+    }
+  });
+
+  animalList.fetch();
 </pre>
