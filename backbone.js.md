@@ -350,7 +350,7 @@
   animalList.fetch();
 </pre>
 
-- Listen to custom collection hide event when items are removed from collection:
+- Listen to custom collection hide event when items are removed:
 <pre>
   animalList.remove(animal);
 
