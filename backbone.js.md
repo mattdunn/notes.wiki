@@ -336,7 +336,7 @@
   var AnimalListView = Backbone.View.extend({
     initialize: function(){
       ...
-      this.collection.on('reset', thisAddAll, this);
+      this.collection.on('reset', this.addAll, this);
     },
     ...
     addAll: function(){
@@ -352,6 +352,8 @@
 
 - Listen to custom collection hide event when items are removed from collection:
 <pre>
+  animalList.remove(animal);
+
   var AnimalList = Backbone.Collection.extend({
     initialize: function(){
       this.on('remove', this.hideModel)
@@ -362,19 +364,11 @@
     ...
   });
   
-  var AnimalListView = Backbone.View.extend({
+  var AnimalView = Backbone.View.extend({
     initialize: function(){
       ...
-      this.collection.on('reset', thisAddAll, this);
+      this.model.on('hide', this.remove, this);
     },
     ...
-    addAll: function(){
-      this.collection.forEach(this.addOne, this);
-    },
-    render: function(){
-      this.addAll();
-    }
   });
-
-  animalList.fetch();
 </pre>
