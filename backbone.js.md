@@ -332,8 +332,36 @@
 </pre>
 
 - Listen to collection reset event triggered by fetch from server to re-render:
-
 <pre>
+  var AnimalListView = Backbone.View.extend({
+    initialize: function(){
+      ...
+      this.collection.on('reset', thisAddAll, this);
+    },
+    ...
+    addAll: function(){
+      this.collection.forEach(this.addOne, this);
+    },
+    render: function(){
+      this.addAll();
+    }
+  });
+
+  animalList.fetch();
+</pre>
+
+- Listen to custom collection hide event when items are removed from collection:
+<pre>
+  var AnimalList = Backbone.Collection.extend({
+    initialize: function(){
+      this.on('remove', this.hideModel)
+    },
+    hideModel: function(animal){
+      model.trigger('hide');
+    }
+    ...
+  });
+  
   var AnimalListView = Backbone.View.extend({
     initialize: function(){
       ...
