@@ -336,7 +336,7 @@
   var AnimalListView = Backbone.View.extend({
     initialize: function(){
       ...
-      this.collection.on('reset', this.addAll, this);
+      this.collection.on('reset', this.render, this);
     },
     ...
     addAll: function(){
