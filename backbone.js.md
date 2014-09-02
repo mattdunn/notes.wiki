@@ -300,3 +300,21 @@
 </pre>
 
 - Collections can also listen to events triggered on models in the collection
+
+## Collection Views
+
+- Delegate to the model views for rendering
+
+- Must preserve 'this' context as it changes during iteration
+<pre>
+  var AnimalListView = Backbone.View.extend({
+    render: function(){
+      this.collection.forEach(this.addOne, this);
+    },
+    addOne: function(animal){
+      var animalView = new AnimalView({model: animal});
+      this.$el.append(animalView.render().el);
+    }
+  });
+  var animalListView = new AnimalListView({collection: animalList});
+</pre>
