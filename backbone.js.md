@@ -318,3 +318,15 @@
   });
   var animalListView = new AnimalListView({collection: animalList});
 </pre>
+
+- Listen to collection events to re-render:
+<pre>
+  var AnimalListView = Backbone.View.extend({
+    initialize: function(){
+      this.collection.on('add', this.addOne, this);
+    },
+    ...
+  });
+
+  var animalList.add(new Animal());
+</pre>
