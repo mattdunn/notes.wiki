@@ -1,11 +1,22 @@
 general
 -------
 
-Docker depends on a single process to run and when that process stops the container stops.
+- docker depends on a single process to run and when that process stops the container stops
+
+- build a new container
+<pre>
+docker build -t test-container .
+</pre>
+
 
 osx
 ---
+- create boot2docker vm in virtual box
 <pre>
-boot2docker init  # creates boot2dockervm in virtual box
-boot2docker up    # starts vm
+boot2docker init
+</pre>
+
+- start boot2docker vm
+<pre>
+boot2docker up
 </pre>
