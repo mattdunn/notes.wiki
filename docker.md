@@ -8,6 +8,10 @@ general
 docker build -t test-container .
 </pre>
 
+- run a command inside a container
+<pre>
+docker run test-container do-something
+</pre>
 
 osx
 ---
