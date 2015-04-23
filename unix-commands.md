@@ -7,5 +7,9 @@
   - by default, takes input from stdin and executes /bin/echo over each input
 
 * bash
+  - last exit code: $?
 
-  * last exit code: $?
+* sed
+  - replace a string in a file, and back it up
+
+    `sed -i.bak 's/find-me/replaced/' my-file.json`
