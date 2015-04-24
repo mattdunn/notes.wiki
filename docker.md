@@ -24,3 +24,12 @@ boot2docker init
 <pre>
 boot2docker up
 </pre>
+
+- upgrade boot2docker after docker client upgrade
+<pre>
+boot2docker stop
+boot2docker delete
+boot2docker download
+boot2docker init
+boot2docker up
+</pre>
