@@ -23,7 +23,7 @@ docker-compose run [container name from yaml] bash
 - link host port to container port in yaml
 <pre>
  ports:
-   - "HOST:CONTAINER"
+   \- "HOST:CONTAINER"
 </pre>
 
 osx
