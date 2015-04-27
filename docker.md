@@ -13,6 +13,13 @@ docker build -t test-container .
 docker run test-container do-something
 </pre>
 
+docker-compose
+--------------
+- start interactive session inside container
+<pre>
+docker-compose run [container name from yaml] bash
+</pre>
+
 osx
 ---
 - create boot2docker vm in virtual box
