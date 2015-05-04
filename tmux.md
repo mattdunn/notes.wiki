@@ -92,3 +92,12 @@
 * scrollback
 
   `ctrl-b and [`
+
+* copy/paste
+
+  [When using this configuration](https://robots.thoughtbot.com/tmux-copy-paste-on-os-x-a-better-future)
+
+  1. Move to the text you want to copy using Vim-like key bindings, i.e., k to move up a line, / to search, etc.
+  2. v to start selection
+  3. Move to end of text with Vim key-bindings. The selection will be highlighted
+  4. y to copy the highlighted/selected text
