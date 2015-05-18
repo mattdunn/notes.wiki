@@ -6,3 +6,7 @@
 
 `gradle :myProject:dependencyInsight --dependency myDependency`
 
+* Run tasks in parallel and continue on failure
+
+`gradle assemble --parallel --continue`
+
