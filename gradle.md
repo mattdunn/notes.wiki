@@ -17,3 +17,7 @@
 * Show info; useful for diagnosing why UP-TO-DATE checks fail
 
   `gradle -i ...`
+
+* Profile the build and generate a report into buildDir/reports/profile
+
+ `gradle --profile ...`
