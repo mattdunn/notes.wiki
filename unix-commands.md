@@ -3,6 +3,11 @@
 
     `find . -name "Contr*" -print`
 
+* grep
+  - recursively find expression in files
+
+    `grep -irH 'EXPRESSION' *`
+
 * xargs
   - by default, takes input from stdin and executes /bin/echo over each input
 
