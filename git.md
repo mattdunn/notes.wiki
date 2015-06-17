@@ -8,6 +8,12 @@
   git branch --set-upstream dev remotes/origin/dev
   </pre>
 
+* adding upstream remote to an existing repository
+  <pre>
+  git remote add origin git@github.com:my-repo.git
+  git branch --set-upstream master origin/master
+  </pre>
+
 * list remote branches
   <pre>
   git branch -a
