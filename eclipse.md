@@ -1,10 +1,10 @@
-# Eclipse Keyboard Shortcuts
+##  keyboard shortcuts
+
+Format file: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd>
+
+## MoreUnit keyboard shortcuts
 
 
-
-# MoreUnit Keyboard Shortcuts
-
-
-# How to Configure Static Imports
+## how to configure static imports
 
 http://stackoverflow.com/questions/288861/eclipse-optimize-imports-to-include-static-imports
