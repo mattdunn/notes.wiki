@@ -5,7 +5,7 @@ introduce local variable: <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>L</kbd> <br>
 inline: <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>I</kbd> <br>
 convert local variable to field: <kbd>Alt</kbd> + <kbd>Shift</kbd/> + <kbd>F</kbd> <br>
 
-run tests: <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>X</kbd> + <kbd>T</kbd> <br>
+run tests: (<kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>X</kbd>) + <kbd>T</kbd> <br>
 
 show outline: <kbd>Ctrl</kbd> + <kbd>O</kbd> <br>
 show call hierarchy: <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> <br>
