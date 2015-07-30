@@ -6,6 +6,7 @@ inline: <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>I</kbd> <br>
 convert local variable to field: <kbd>Alt</kbd> + <kbd>Shift</kbd/> + <kbd>F</kbd> <br>
 shift static import to includes: <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>M</kbd> <br>
 duplicate line: <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Down</kbd> <br>
+implement new method: <kbd>Ctrl</kbd> + <kbd>1</kbd> <br>
 
 run tests: ( <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>X</kbd> ) + <kbd>T</kbd> <br>
 
