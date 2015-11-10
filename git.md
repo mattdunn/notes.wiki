@@ -3,6 +3,16 @@
   git checkout -b NEW_BRANCH_NAME origin/REMOTE_BRANCH_NAME
   </pre>
 
+* delete local branch
+  <pre>
+  git branch -D BRANCH_NAME
+  </pre>
+
+* delete remote branch
+  <pre>
+  git push origin --delete BRANCH_NAME
+  </pre>
+
 * associate local branch with remote
   <pre>
   git branch --set-upstream dev remotes/origin/dev
