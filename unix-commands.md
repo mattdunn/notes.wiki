@@ -22,4 +22,4 @@
 * du
   - disk usage
 
-  `du -hd 1`
+    `du -hd 1`
