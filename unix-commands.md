@@ -11,9 +11,6 @@
 * xargs
   - by default, takes input from stdin and executes /bin/echo over each input
 
-* bash
-  - last exit code: $?
-
 * sed
   - replace a string in a file, and back it up
 
@@ -25,6 +22,10 @@
     `du -hd 1`
 
 * history expansion
+  - last exit code 
+
+    `$?`
+
   - e.g. refer to first argument of previous command
 
     `cd !:1`
