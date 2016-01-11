@@ -23,3 +23,12 @@
   - disk usage
 
     `du -hd 1`
+
+* history expansion
+  - e.g. refer to first argument of previous command
+
+    `cd !:1`
+
+  - more options in manual:
+
+    `man  -P 'less -p ^HISTORY\ EXPANSION' bash`
