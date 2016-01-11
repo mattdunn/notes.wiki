@@ -18,3 +18,8 @@
   - replace a string in a file, and back it up
 
     `sed -i.bak 's/find-me/replaced/' my-file.json`
+
+* du
+  - disk usage
+
+  `du -hd 1`
