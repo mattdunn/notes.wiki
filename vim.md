@@ -65,4 +65,4 @@
 
 * CommandT
   - display file list: :CommandT
-  - refresh file list: <kbd>Ctrl</kbd> + <kbd>f</kbd> when CommandT is open
+  - refresh file list: <kbd>ctrl</kbd> + <kbd>f</kbd> when CommandT is open
