@@ -62,3 +62,7 @@
 
 * NERDTree
   - create a file: press m for filesystem menu, then a to add a child node
+
+* CommandT
+  - display file list: :CommandT
+  - refresh file list: <key>Ctrl</key> + <key>F</key> when CommandT is open
