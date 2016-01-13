@@ -1,39 +1,39 @@
 * Switch modes
-  - insert: i
-  - normal: press esc when in insert mode
+  - insert: <kbd>i</kbd>
+  - normal: press <kbd>esc</kbd> when in insert mode
 
 * Movement
-  - left: h
-  - down: j
-  - up: k
-  - right: l
-  - ctrl+f: forward one full screen.
-  - ctrl+b: back one full screen
-  - ctrl+d: forward (down) half screen
-  - ctrl+u: back (up) half screen
-  - g: start of file
-  - G: end of file
-  - NG: go to the Nth line
+  - left: <kbd>h</kbd>
+  - down: <kbd>j</kbd>
+  - up: <kbd>k</kbd>
+  - right: <kbd>l</kbd>
+  - forward one full screen: <kbd>ctrl</kbd> + <kbd>f</kbd>
+  - back one full screen: <kbd>ctrl</kbd> + <kbd>b</kbd> 
+  - forward (down) half screen: <kbd>ctrl</kbd> + <kbd>d</kbd>
+  - back (up) half screen: <kbd>ctrl</kbd> + <kbd>u</kbd>
+  - start of file: <kbd>g</kbd>
+  - end of file: <kbd>G</kbd>
+  - go to the Nth line: <kbd>NG</kbd> 
   
 * Editing
-  - delete character: x
-  - delete line: dd
-  - join two lines: J
-  - undo: u
-  - redo: ctrl-r 
+  - delete character: <kbd>x</kbd>
+  - delete line: <kbd>dd</kbd>
+  - join two lines: <kbd>J</kbd>
+  - undo: <kbd>u</kbd>
+  - redo: <kbd>ctrl</kbd> - <kbd>r</kbd> 
   - insert 
-    - below line: o
-    - above line: O
+    - below line: <kbd>o</kbd>
+    - above line: <kbd>O</kbd>
   - reload file
     - file has no changes: :edit
     - file has changes to discard: :edit!
 
 * Copy/Paste
-  - copy a line: yyp
+  - copy a line: <kbd>y<kbd/> + <kbd>y<kbd/> + <kbd>p<kbd/>
   - copy multiple lines: 
-    - select multiple lines: shift + v
-    - copy: y
-    - paste: p 
+    - select multiple lines: <kbd>shift</kbd> + <kbd>v</kbd>
+    - copy: <kbd>y</kbd>
+    - paste: <kbd>p</kbd>
 
 * Find
   - /foo : highlights occurrences 
