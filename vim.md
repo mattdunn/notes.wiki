@@ -17,7 +17,7 @@
   
 * Editing
   - delete character: <kbd>x</kbd>
-  - delete line: <kbd>d</kbd><kbd>d</kbd>
+  - delete line: <kbd>d</kbd> + <kbd>d</kbd>
   - join two lines: <kbd>J</kbd>
   - undo: <kbd>u</kbd>
   - redo: <kbd>ctrl</kbd> + <kbd>r</kbd> 
