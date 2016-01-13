@@ -20,7 +20,7 @@
   - delete line: <kbd>dd</kbd>
   - join two lines: <kbd>J</kbd>
   - undo: <kbd>u</kbd>
-  - redo: <kbd>ctrl</kbd> - <kbd>r</kbd> 
+  - redo: <kbd>ctrl</kbd> + <kbd>r</kbd> 
   - insert 
     - below line: <kbd>o</kbd>
     - above line: <kbd>O</kbd>
@@ -29,39 +29,39 @@
     - file has changes to discard: :edit!
 
 * Copy/Paste
-  - copy a line: <kbd>y<kbd/> + <kbd>y<kbd/> + <kbd>p<kbd/>
+  - copy a line: <kbd>y</kbd> + <kbd>y</kbd> + <kbd>p</kbd>
   - copy multiple lines: 
     - select multiple lines: <kbd>shift</kbd> + <kbd>v</kbd>
     - copy: <kbd>y</kbd>
     - paste: <kbd>p</kbd>
 
 * Find
-  - /foo : highlights occurrences 
-    - n: cycle through matches
-    - #: cycle backwards
-    - *: cycle forwards 
+  - highlight occurrences: /foo
+    - cycle through matches: <kbd>n</kbd> 
+    - cycle backwards: <kbd>#</kbd> 
+    - cycle forwards: <kbd>*</kbd>
 
 * Replace
-  - :%s/foo/bar/g : replace in all lines 
-  - :s/foo/bar/g  : replace in current line
+  - replace in all lines: :%s/foo/bar/g
+  - replace in current line: :s/foo/bar/g
 
 * Move a line
-  - dd (delete current line, copy to buffer)
-  - p (paste below line with cursor)
+  - delete current line, copy to buffer: <kbd>d</kbd> + <kbd>d</kbd> 
+  - paste below line with cursor: <kbd>p</kbd> 
 
 * Windows
-  - switch between windows: ctrl-w
-  - open file: o
-  - split current window horizontal: i
+  - switch between windows: <kbd>ctrl</kbd> + <kbd>w</kbd>
+  - open file: <kbd>o</kbd>
+  - split current window horizontal: <kbd>i</kbd>
 
 * Help
-  - shift-h
+  - <kbd>shift</kbd> + <kbd>h</kbd>
 
 * vimtutor
-  - open link: ctrl-]
+  - open link: <kbd>ctrl</kbd> + <kbd>]</kbd>
 
 * NERDTree
-  - create a file: press m for filesystem menu, then a to add a child node
+  - create a file: press <kbd>m</kbd> for filesystem menu, then <kbd>a</kbd> to add a child node
 
 * CommandT
   - display file list: :CommandT
