@@ -33,3 +33,9 @@
   - more options in manual:
 
     `man  -P 'less -p ^HISTORY\ EXPANSION' bash`
+
+* ack
+
+  See `ack --help-types` for list of known filetypes
+
+  `ack pattern-to-find --type=ruby`
