@@ -41,6 +41,9 @@
     - cycle backwards: <kbd>#</kbd> 
     - cycle forwards: <kbd>*</kbd>
 
+* Split
+  - split and open new file: :split filename
+
 * Replace
   - replace in all lines: :%s/foo/bar/g
   - replace in current line: :s/foo/bar/g
