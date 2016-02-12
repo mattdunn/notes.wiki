@@ -3,6 +3,11 @@
   git checkout -b NEW_BRANCH_NAME origin/REMOTE_BRANCH_NAME
   </pre>
 
+* push new local branch to remote (and setup tracking)
+  <pre>
+  git push -u origin NEW_BRANCH_NAME
+  </pre>
+
 * delete local branch
   <pre>
   git branch -D BRANCH_NAME
