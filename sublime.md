@@ -7,3 +7,4 @@
 ## package management
 
 - install [package control](https://packagecontrol.io/installation)
+- requires python
