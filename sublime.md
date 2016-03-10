@@ -8,3 +8,8 @@
 
 - install [package control](https://packagecontrol.io/installation)
 - requires python
+
+## useful packages
+
+- auto-save: save file on loss of focus
+- SyncedSideBar: synchronise navigation with currently viewed file
