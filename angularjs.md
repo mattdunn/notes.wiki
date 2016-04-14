@@ -1,4 +1,4 @@
-** How to provide stubs/mocks for dependencies of services when the service under test is resolved via the injector
+## How to provide stubs/mocks for dependencies of services when the service under test is resolved via the injector
 
 $provide.value is the answer, must occur within module loading as $provide is only available before injection occurs.
 
