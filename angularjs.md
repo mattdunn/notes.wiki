@@ -15,13 +15,14 @@ $provide.value is the answer, must occur within module loading as $provide is on
 - promise chaining with functions that don't normally return a promise
 
 <pre>
-this.doSomethingThatReturnsAPromise()
-  .then(function(data){ return doSomethingThatDoesntNormallyReturnPromise(); })
-  .catch(function(err){ ... });
+  this.doSomethingThatReturnsAPromise()
+    .then(function(data){ return doSomethingThatDoesntNormallyReturnPromise(); })
+    .catch(function(err){ ... });
   
-function doSomethingThatDoesntNormallyReturnPromise(){
-  return $q(function(resolve, reject){
+  function doSomethingThatDoesntNormallyReturnPromise(){
+    return $q(function(resolve, reject){
   	...
-  });
+    });
+  }
 }
 </pre>
