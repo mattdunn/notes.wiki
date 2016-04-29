@@ -13,6 +13,11 @@ docker build -t test-container .
 docker run test-container do-something
 </pre>
 
+- list running containers
+<pre>
+docker ps -a
+</pre>
+
 docker-compose
 --------------
 - start interactive session inside container
