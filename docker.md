@@ -18,6 +18,21 @@ docker run test-container do-something
 docker ps -a
 </pre>
 
+- delete container
+<pre>
+docker rm CONTAINER_NAME
+</pre>
+
+- list images
+<pre>
+docker images
+</pre>
+
+- delete image
+<pre>
+docker rmi IMAGE_NAME
+</pre>
+
 docker-compose
 --------------
 - start interactive session inside container
