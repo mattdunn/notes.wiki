@@ -1,3 +1,5 @@
+* [zsh git aliases](https://github.com/robbyrussell/oh-my-zsh/wiki/Plugin:git)
+
 * create new local branch
   <pre>
   git checkout -b NEW_BRANCH_NAME origin/REMOTE_BRANCH_NAME
