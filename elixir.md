@@ -1,5 +1,9 @@
 ## iex
 
-* output function signature
+* output module/function signature
 
 `h function`
+
+* information about a value
+
+`i 123`
