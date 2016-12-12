@@ -4,7 +4,7 @@
   <pre>
   git checkout -b NEW_BRANCH_NAME origin/REMOTE_BRANCH_NAME
   </pre>
-test
+
 * push new local branch to remote (and setup tracking)
   <pre>
   git push -u origin NEW_BRANCH_NAME
@@ -50,6 +50,12 @@ test
   <pre>
   gitk stash@{0} or 
   git stash show -p stash@{0}
+  </pre>
+
+* revert multiple commits in a single commit
+  <pre>
+  git revert sha1 sha2 --no-commit 
+  git commit
   </pre>
 
 * clean unstaged files
