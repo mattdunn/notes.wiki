@@ -92,3 +92,13 @@ git checkout BRANCH_NAME
 git rebase master
 git push --force #force is needed if any commits on branch have previously been pushed
 </pre>
+
+* creating a tag
+  <pre>
+  git tag -a TAG_NAME -m "some message"
+  </pre>
+
+* pushing a tag upstream
+  <pre>
+  git push --tags
+  </pre>
