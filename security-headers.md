@@ -50,6 +50,7 @@ Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
 
     - The period for which insecure requests cannot be made
     - 31536000 is seconds which is a year
+    - The duration is reset on every receipt of the response header (sliding expiration) 
 
 ## HTTP Public Key Pinning (HPKP)
 
