@@ -64,6 +64,8 @@ Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
     - Chrome provides https://hstspreload.appspot.com to do this, but other browsers use the same list
     - If domain appears in Chrome net-internals tool in static section, then its preloaded
 
+  - IE before 11 doesn't support HSTS
+
 ## HTTP Public Key Pinning (HPKP)
 
 ## Content Security Policy (CSP)
