@@ -46,6 +46,11 @@ Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
 
   - After first request successful, subsequent attempts by browser to access insecure HTTP scheme result in a 307 Internal/Temporary Redirect to HTTPS scheme, with a Non-Authorative-Reason: HSTS response header 
 
+  - max-age directive
+
+    - The period for which insecure requests cannot be made
+    - 31536000 is seconds which is a year
+
 ## HTTP Public Key Pinning (HPKP)
 
 ## Content Security Policy (CSP)
