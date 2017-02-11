@@ -1,4 +1,4 @@
-- Things out of servers control:
+## Things out of servers control:
 
   - A client explicitly requests secure content via HTTP
 
@@ -27,8 +27,13 @@
   - https://report-uri.io/
 
 
-HTTP Strict Transport Security (HSTS)
+## HTTP Strict Transport Security (HSTS)
 
-HTTP Public Key Pinning (HPKP)
+  - Response header to instruct browser to only interact with server via HTTPS connections
+```
+Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+```
 
-Content Security Policy (CSP)
+## HTTP Public Key Pinning (HPKP)
+
+## Content Security Policy (CSP)
