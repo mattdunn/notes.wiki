@@ -1,4 +1,4 @@
-## Things out of servers control:
+## Things out of servers control
 
   - A client explicitly requests secure content via HTTP
 
@@ -33,6 +33,12 @@
 ```
 Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
 ```
+
+  - Sites that redirect user from HTTP to HTTPS via 301 redirect are susceptible to:
+    - Man in the middle attack
+    - SSL strip attack
+
+  - All browsers default to insecure HTTP scheme when no scheme provided
 
 ## HTTP Public Key Pinning (HPKP)
 
