@@ -53,6 +53,12 @@ Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
     - The duration is reset on every receipt of the response header (sliding expiration) 
     - Can be reset in Chrome: chrome://net-internals/#hsts
 
+  - includeSubdomains
+
+    - is required for preload
+
+
+
 ## HTTP Public Key Pinning (HPKP)
 
 ## Content Security Policy (CSP)
