@@ -28,8 +28,6 @@
 
 
 ## HTTP Strict Transport Security (HSTS)
-
-  - Response header to instruct browser to only interact with server via HTTPS connections
 ```
 Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
 ```
@@ -39,6 +37,11 @@ Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
     - SSL strip attack
 
   - All browsers default to insecure HTTP scheme when no scheme provided
+
+  - HSTS is a response header to instruct browser to only interact with server via HTTPS connections, including when no scheme provided
+
+  - Protects against downgrade attacks
+
 
 ## HTTP Public Key Pinning (HPKP)
 
