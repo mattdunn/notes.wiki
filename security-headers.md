@@ -62,6 +62,7 @@ Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
     - Preloading hardcodes it into the browser
       - protects against trust on first use issue
     - Chrome provides https://hstspreload.appspot.com to do this, but other browsers use the same list
+    - If domain appears in Chrome net-internals tool in static section, then its preloaded
 
 ## HTTP Public Key Pinning (HPKP)
 
