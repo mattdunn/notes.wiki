@@ -57,7 +57,11 @@ Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
 
     - is required for preload
 
+  - preload
 
+    - Preloading hardcodes it into the browser
+      - protects against trust on first use issue
+    - Chrome provides https://hstspreload.appspot.com to do this
 
 ## HTTP Public Key Pinning (HPKP)
 
