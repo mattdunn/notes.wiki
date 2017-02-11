@@ -44,7 +44,7 @@ Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
 
   - Relies on "trust on first use" (TOFU); first request must successfully reach server for HSTS header to be returned
 
-  - After first request successful, subsequent attempts by browser to access insecure HTTP scheme result in a 307 Internal/Temporary Redirect to HTTPS scheme
+  - After first request successful, subsequent attempts by browser to access insecure HTTP scheme result in a 307 Internal/Temporary Redirect to HTTPS scheme, with a Non-Authorative-Reason: HSTS response header 
 
 ## HTTP Public Key Pinning (HPKP)
 
