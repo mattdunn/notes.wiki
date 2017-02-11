@@ -42,6 +42,7 @@ Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
 
   - Protects against downgrade attacks
 
+  - Relies on "trust on first use" (TOFU); first request must successfully reach server for HSTS header to be returned
 
 ## HTTP Public Key Pinning (HPKP)
 
