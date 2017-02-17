@@ -122,6 +122,9 @@ openssl req -pubkey < my.cert | openssl pkey -pubin -outform der | openssl dgst 
     - Won't block, only report
     - But depends on reporting being implemented
 
+  - Which sites are implementing it?
+
+    - github.com
 
 
 ## Content Security Policy (CSP)
