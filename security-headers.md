@@ -81,4 +81,7 @@ Public-Key-Pins: pin-sha256=[pin1]; pin-sha256=[pin2]; max-age: 2592000; report-
 
   - pin-sha256 directive
 
+    - Must always have two pins specified
+    - 
+
 ## Content Security Policy (CSP)
