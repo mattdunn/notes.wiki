@@ -85,10 +85,14 @@ Public-Key-Pins: pin-sha256=[pin1]; pin-sha256=[pin2]; max-age: 2592000; report-
     - Thumbprint can be from any certificate in the chain e.g. intermediate
     - Can also be the thumbprint of the Certificate Signing Request (CSR)
 
-  - how to generate thumbprint
+  - how to generate thumbprint for a certificate
 ```
 openssl x509 -pubkey < my.cert | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary  | openssl base64 
 ```
 
+  - how to generate thumbprint for a CSR
+```
+openssl req -pubkey < my.cert | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary  | openssl base64 
+```
 
 ## Content Security Policy (CSP)
