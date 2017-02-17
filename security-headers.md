@@ -82,6 +82,8 @@ Public-Key-Pins: pin-sha256=[pin1]; pin-sha256=[pin2]; max-age: 2592000; report-
   - pin-sha256 directive
 
     - Must always have two pins specified
-    - 
+    - Thumbprint can be from any certificate in the chain e.g. intermediate
+    - Can also be the thumbprint of the Certificate Signing Request (CSR)
+
 
 ## Content Security Policy (CSP)
