@@ -103,6 +103,8 @@ openssl req -pubkey < my.cert | openssl pkey -pubin -outform der | openssl dgst 
 
   - max-age directive
 
-    - 
+    - The period for which a pinned certificate must be served
+    - Units are in seconds: 2592000 is about a month
+    - The duration is reset on every receipt of the response header (sliding expiration) 
 
 ## Content Security Policy (CSP)
