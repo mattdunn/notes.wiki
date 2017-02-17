@@ -71,13 +71,13 @@ Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
 Public-Key-Pins: pin-sha256=[pin1]; pin-sha256=[pin2]; max-age: 2592000; report-uri=[uri]; includeSubdomains
 ```
 
-- Website must serve a specific certificate
+  - Website must serve a specific certificate
 
-- Protects against CA being compromised
+  - Protects against CA being compromised
 
-- Allows trusted certificates to be whitelisted 
+  - Allows trusted certificates to be whitelisted 
 
-- Also relies on TOFU
+  - Also relies on TOFU
 
   - pin-sha256 directive
 
