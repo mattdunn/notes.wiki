@@ -68,4 +68,12 @@ Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
 
 ## HTTP Public Key Pinning (HPKP)
 
+- Website must serve a specific certificate
+
+- Protects against CA being compromised
+
+- Allows trusted certificates to be whitelisted 
+
+
+
 ## Content Security Policy (CSP)
