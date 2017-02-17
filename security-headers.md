@@ -67,6 +67,9 @@ Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
   - IE before 11 doesn't support HSTS
 
 ## HTTP Public Key Pinning (HPKP)
+```
+Public-Key-Pins: pin-sha256=[pin1]; pin-sha256=[pin2]; max-age: 2592000; report-uri=[uri]; includeSubdomains
+```
 
 - Website must serve a specific certificate
 
