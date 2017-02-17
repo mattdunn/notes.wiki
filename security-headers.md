@@ -111,5 +111,8 @@ openssl req -pubkey < my.cert | openssl pkey -pubin -outform der | openssl dgst 
 
     - In August 2015, no browser implements this directive
 
+  - includeSubdomains
+
+    - 
 
 ## Content Security Policy (CSP)
