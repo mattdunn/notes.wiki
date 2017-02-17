@@ -113,6 +113,15 @@ openssl req -pubkey < my.cert | openssl pkey -pubin -outform der | openssl dgst 
 
   - includeSubdomains
 
-    - 
+    - All subdomains must also use the same pins
+    - Implies the pinned certificate is a wildcard cert, or multi-domain
+    - Risk of DOSing users if a subdomain acquires a new certificate
+
+  - Public-Key-Pins-Report-Only header
+
+    - Won't block, only report
+    - But depends on reporting being implemented
+
+
 
 ## Content Security Policy (CSP)
