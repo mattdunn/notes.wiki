@@ -109,6 +109,7 @@ openssl req -pubkey < my.cert | openssl pkey -pubin -outform der | openssl dgst 
 
   - report-uri directive
 
+    - In August 2015, no browser implements this directive
 
 
 ## Content Security Policy (CSP)
