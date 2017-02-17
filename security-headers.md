@@ -107,4 +107,8 @@ openssl req -pubkey < my.cert | openssl pkey -pubin -outform der | openssl dgst 
     - Units are in seconds: 2592000 is about a month
     - The duration is reset on every receipt of the response header (sliding expiration) 
 
+  - report-uri directive
+
+
+
 ## Content Security Policy (CSP)
