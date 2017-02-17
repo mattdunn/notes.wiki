@@ -77,6 +77,8 @@ Public-Key-Pins: pin-sha256=[pin1]; pin-sha256=[pin2]; max-age: 2592000; report-
 
 - Allows trusted certificates to be whitelisted 
 
+- Also relies on TOFU
 
+  - pin-sha256 directive
 
 ## Content Security Policy (CSP)
