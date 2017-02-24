@@ -128,3 +128,10 @@ openssl req -pubkey < my.cert | openssl pkey -pubin -outform der | openssl dgst 
 
 
 ## Content Security Policy (CSP)
+
+  - Whitelisting what a site can run
+
+  - What problem does it solve
+
+    - XSS Demonstration: https://www.youtube.com/watch?v=K0noqLisW_c
+    - 
