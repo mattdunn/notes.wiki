@@ -33,6 +33,8 @@
     Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
     ```
 
+  - https://scotthelme.co.uk/hsts-cheat-sheet/
+
   - Sites that redirect user from HTTP to HTTPS via 301 redirect are susceptible to:
     - Man in the middle attack
     - SSL strip attack
@@ -72,6 +74,8 @@
     ```
     Public-Key-Pins: pin-sha256=[pin1]; pin-sha256=[pin2]; max-age: 2592000; report-uri=[uri]; includeSubdomains
     ```
+
+  - https://scotthelme.co.uk/hpkp-cheat-sheet/
 
   - Website must serve a specific certificate
 
@@ -151,5 +155,6 @@
     Content-Security-Policy: script-src 'self' 'unsafe-inline' 'unsafe-eval'[uris]; style-src 'self' 'unsafe-inline'[uris]; img-src 'self' [uris]; frame-src [uris]; font-src 'self' [uris]; report-uri [uri]
     ```
 
+    - https://scotthelme.co.uk/csp-cheat-sheet/
     - Declares approved sources of content that a page can load
     - Also declares how scripts and styles may be embedded in a page
