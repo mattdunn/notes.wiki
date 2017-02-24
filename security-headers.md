@@ -202,3 +202,8 @@
     ```
     Content-Security-Policy: object-src 'none'
     ```
+
+  - media-src directive
+    ```
+    Content-Security-Policy: media-src 'none'
+    ```
