@@ -28,9 +28,9 @@
 
 
 ## HTTP Strict Transport Security (HSTS)
-```
-Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
-```
+    ```
+    Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
+    ```
 
   - Sites that redirect user from HTTP to HTTPS via 301 redirect are susceptible to:
     - Man in the middle attack
@@ -67,9 +67,9 @@ Strict-Transport-Security: max-age=31536000; includeSubdomains; preload
   - IE before 11 doesn't support HSTS
 
 ## HTTP Public Key Pinning (HPKP)
-```
-Public-Key-Pins: pin-sha256=[pin1]; pin-sha256=[pin2]; max-age: 2592000; report-uri=[uri]; includeSubdomains
-```
+    ```
+    Public-Key-Pins: pin-sha256=[pin1]; pin-sha256=[pin2]; max-age: 2592000; report-uri=[uri]; includeSubdomains
+    ```
 
   - Website must serve a specific certificate
 
@@ -86,14 +86,14 @@ Public-Key-Pins: pin-sha256=[pin1]; pin-sha256=[pin2]; max-age: 2592000; report-
     - Can also be the thumbprint of the Certificate Signing Request (CSR)
 
     - How to generate thumbprint for a certificate
-```
-openssl x509 -pubkey < my.cert | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary  | openssl base64 
-```
+    ```
+    openssl x509 -pubkey < my.cert | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary  | openssl base64 
+    ```
 
     - How to generate thumbprint for a CSR
-```
-openssl req -pubkey < my.cert | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary  | openssl base64 
-```
+    ```
+    openssl req -pubkey < my.cert | openssl pkey -pubin -outform der | openssl dgst -sha256 -binary  | openssl base64 
+    ```
 
     - Best practice for pins
 
@@ -146,7 +146,7 @@ openssl req -pubkey < my.cert | openssl pkey -pubin -outform der | openssl dgst 
 
   - CSP directive
     ```
-Content-Security-Policy: script-src 'self' 'unsafe-inline' 'unsafe-eval'[uris]; style-src 'self' 'unsafe-inline'[uris]; img-src 'self' [uris]; frame-src [uris]; font-src 'self' [uris]; report-uri [uri]
+    Content-Security-Policy: script-src 'self' 'unsafe-inline' 'unsafe-eval'[uris]; style-src 'self' 'unsafe-inline'[uris]; img-src 'self' [uris]; frame-src [uris]; font-src 'self' [uris]; report-uri [uri]
     ```
 
     - Declare
