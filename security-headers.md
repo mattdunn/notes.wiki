@@ -187,3 +187,8 @@
     ```
     Content-Security-Policy: style-src 'self' https://cdnjs.cloudflare.com
     ```
+
+  - img-src directive
+    ```
+    Content-Security-Policy: img-src 'self' https://www.google.com
+    ```
