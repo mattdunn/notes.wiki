@@ -175,4 +175,8 @@
     ```
     Content-Security-Policy: default-src 'self'
     ```
-    - 
+
+  - script-src directive
+    ```
+    Content-Security-Policy: script-src 'self' https://js-agent.newrelic.com
+    ```
