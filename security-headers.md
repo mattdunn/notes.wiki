@@ -176,7 +176,14 @@
     Content-Security-Policy: default-src 'self'
     ```
 
+    - The default source for other directives if they aren't explicitly specified
+
   - script-src directive
     ```
     Content-Security-Policy: script-src 'self' https://js-agent.newrelic.com
+    ```
+
+  - style-src directive
+    ```
+    Content-Security-Policy: style-src 'self' https://cdnjs.cloudflare.com
     ```
