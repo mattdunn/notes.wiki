@@ -140,3 +140,6 @@ openssl req -pubkey < my.cert | openssl pkey -pubin -outform der | openssl dgst 
       - Writing script to the page source
       - Modifying the DOM
 
+    - Example hackable site
+     - http://hackyourselffirst.troyhunt.com/
+
