@@ -161,6 +161,9 @@
 
   - Declaring content sources
 
-    - *: anyware
-    - none: nowhere
-    - self: originating site
+    - keywords
+      - *: anywhere
+      - none: nowhere
+      - self: originating site
+
+    - hosts
