@@ -215,4 +215,9 @@
 
     - iframes
 
-  - 
+  - connect-src directive
+    ```
+    Content-Security-Policy: connect-src 'self'
+    ```
+
+    -  XMLHttpRequest, WebSocket and EventSource connections
