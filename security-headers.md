@@ -158,3 +158,6 @@
     - https://scotthelme.co.uk/csp-cheat-sheet/
     - Declares approved sources of content that a page can load
     - Also declares how scripts and styles may be embedded in a page
+
+  - Declaring content sources
+
