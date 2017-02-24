@@ -197,3 +197,8 @@
     ```
     Content-Security-Policy: font-src 'self' https://cdnjs.cloudflare.com
     ```
+
+  - object-src directive
+    ```
+    Content-Security-Policy: object-src 'none'
+    ```
