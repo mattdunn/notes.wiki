@@ -134,4 +134,9 @@ openssl req -pubkey < my.cert | openssl pkey -pubin -outform der | openssl dgst 
   - What problem does it solve
 
     - XSS Demonstration: https://www.youtube.com/watch?v=K0noqLisW_c
-    - 
+
+    - Typical XSS attack vectors:
+      - Embedding external resources in the page
+      - Writing script to the page source
+      - Modifying the DOM
+
