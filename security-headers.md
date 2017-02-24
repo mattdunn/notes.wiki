@@ -151,4 +151,5 @@
     Content-Security-Policy: script-src 'self' 'unsafe-inline' 'unsafe-eval'[uris]; style-src 'self' 'unsafe-inline'[uris]; img-src 'self' [uris]; frame-src [uris]; font-src 'self' [uris]; report-uri [uri]
     ```
 
-    - Declare
+    - Declares approved sources of content that a page can load
+    - Also declares how scripts and styles may be embedded in a page
