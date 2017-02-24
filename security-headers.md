@@ -143,3 +143,10 @@ openssl req -pubkey < my.cert | openssl pkey -pubin -outform der | openssl dgst 
     - Example hackable site
      - http://hackyourselffirst.troyhunt.com/
      - http://troy.hn/harlemshakescript
+
+  - CSP directive
+```
+Content-Security-Policy: script-src 'self' 'unsafe-inline' 'unsafe-eval'[uris]; style-src 'self' 'unsafe-inline'[uris]; img-src 'self' [uris]; frame-src [uris]; font-src 'self' [uris]; report-uri [uri]
+```
+
+    - 
