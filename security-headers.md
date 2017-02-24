@@ -170,3 +170,7 @@
       - Explicit hosts: https://somesite.com
       - Wildcard hosts: https://*.somesite.com
       - Scheme: https:
+
+  - default-src directive
+
+    - 
