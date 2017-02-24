@@ -150,7 +150,7 @@
      - http://hackyourselffirst.troyhunt.com/
      - http://troy.hn/harlemshakescript
 
-  - CSP directive
+  - CSP header
     ```
     Content-Security-Policy: script-src 'self' 'unsafe-inline' 'unsafe-eval'[uris]; style-src 'self' 'unsafe-inline'[uris]; img-src 'self' [uris]; frame-src [uris]; font-src 'self' [uris]; report-uri [uri]
     ```
