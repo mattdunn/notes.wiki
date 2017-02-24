@@ -167,3 +167,6 @@
       - self: originating site
 
     - hosts
+      - Explicit hosts: https://somesite.com
+      - Wildcard hosts: https://*.somesite.com
+      - Scheme: https:
