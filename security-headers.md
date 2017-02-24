@@ -207,3 +207,12 @@
     ```
     Content-Security-Policy: media-src 'none'
     ```
+
+  - child-src directive
+    ```
+    Content-Security-Policy: child-src 'none'
+    ```
+
+    - iframes
+
+  - 
