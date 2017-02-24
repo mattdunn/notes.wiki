@@ -192,3 +192,8 @@
     ```
     Content-Security-Policy: img-src 'self' https://www.google.com
     ```
+
+  - font-src directive
+    ```
+    Content-Security-Policy: font-src 'self' https://cdnjs.cloudflare.com
+    ```
