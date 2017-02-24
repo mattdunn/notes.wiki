@@ -172,5 +172,7 @@
       - Scheme: https:
 
   - default-src directive
-
+    ```
+    Content-Security-Policy: default-src 'self'
+    ```
     - 
