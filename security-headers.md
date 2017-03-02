@@ -221,3 +221,7 @@
     ```
 
     -  XMLHttpRequest, WebSocket and EventSource connections
+
+  - unsafe inline
+
+    - if used with script-src or style-src, allows inline script/styles to be defined
