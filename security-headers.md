@@ -224,10 +224,12 @@
 
   - unsafe-inline
 
-    - if used with script-src or style-src, allows inline script/styles to be defined
+    - If used with script-src or style-src, allows inline script/styles to be defined
 
-    - hashes can be used to permit specific inlined scripts to execute, whilst restricting any other inline scripts not explicitly specified
+    - Hashes can be used to permit specific inlined scripts to execute, whilst restricting any other inline scripts not explicitly specified. They need to be recalculated if the source script is changed. 
+
+    - Nonces can be specified on inline scripts and then the script-src directive to overcome the issue of having to recalculate a script blocks hash if it changes.
 
   - unsafe-eval
 
-    - allows javascript eval to be performed
+    - Allows javascript eval to be performed
