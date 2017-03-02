@@ -226,6 +226,8 @@
 
     - if used with script-src or style-src, allows inline script/styles to be defined
 
+    - hashes can be used to permit specific inlined scripts to execute, whilst restricting any other inline scripts not explicitly specified
+
   - unsafe-eval
 
     - allows javascript eval to be performed
