@@ -257,3 +257,4 @@
 ## Tools
 
 - [CSP Fiddler Extension](https://github.com/david-risney/CSP-Fiddler-Extension)
+- [NWebSec for ASP.NET](https://github.com/NWebsec/NWebsec)
