@@ -241,4 +241,6 @@
 
   - report-uri directive
 
-    - 
+    - Browser posts CSP violations to provided URI
+
+  - report-only
