@@ -237,5 +237,8 @@
   - frame-ancestors directive
 
     - 'none' states that no other site can host the target site in an iFrame
+    - Note that the request for the site is still issued by the browser
+
+  - report-uri directive
 
     - 
