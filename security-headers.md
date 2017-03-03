@@ -245,5 +245,10 @@
 
   - Report Only header
     ```
-    Content-Security-Policy-Report-Only: 
+    Content-Security-Policy-Report-Only: same directives as Content-Security-Policy
     ```
+  - Zero-Risk CSP Setup
+
+    - Use report only header
+    - Start with default-src 'self' and build up based on console errors
+    - 
