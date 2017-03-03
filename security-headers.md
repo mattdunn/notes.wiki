@@ -24,7 +24,7 @@
 
   - https://scotthelme.co.uk/  Analyses worldwide usage of security headers
   - https://securityheaders.io/ Analyse specific site for usage of security headers
-  - https://report-uri.io/ Tools to collect and analyse CSP info
+  - https://report-uri.io/ Tools to collect and analyse CSP info and build a CSP header
 
 
 ## HTTP Strict Transport Security (HSTS)
