@@ -233,3 +233,9 @@
   - unsafe-eval
 
     - Allows javascript eval to be performed
+
+  - frame-ancestors directive
+
+    - 'none' states that no other site can host the target site in an iFrame
+
+    - 
