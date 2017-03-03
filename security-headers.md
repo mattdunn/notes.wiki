@@ -243,4 +243,7 @@
 
     - Browser posts CSP violations to provided URI
 
-  - report-only
+  - Report Only header
+    ```
+    Content-Security-Policy-Report-Only: 
+    ```
