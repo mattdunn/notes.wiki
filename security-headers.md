@@ -253,3 +253,7 @@
     - Start with default-src 'self' and build up based on console errors
     - Build CSP to support site as it is today (e.g. unsafe inline etc)
     - Configure the report-uri directive to report violations
+
+## Tools
+
+- [CSP Fiddler Extension](https://github.com/david-risney/CSP-Fiddler-Extension)
