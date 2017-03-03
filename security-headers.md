@@ -23,7 +23,7 @@
 - Security sites
 
   - https://scotthelme.co.uk/  Analyses worldwide usage of security headers
-  - https://securityheaders.io/
+  - https://securityheaders.io/ Analyse specific site for usage of security headers
   - https://report-uri.io/
 
 
