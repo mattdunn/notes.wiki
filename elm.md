@@ -1,4 +1,5 @@
 ## Installing
+### Via Docker
 
 - [Docker image for Elm development](https://hub.docker.com/r/codesimple/elm/)
 ```
@@ -8,6 +9,13 @@ elm reactor -a 0.0.0.0
 elm repl
 elm test
 ```
+
+### Via NPM
+```
+npm i -g elm
+npm i -g elm-format
+```
+
 ## Compiling
 ```
 elm make Hello-World.elm --output=hello-world.js
