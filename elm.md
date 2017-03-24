@@ -47,3 +47,8 @@ elm make Hello-World.elm --output=hello-world.js
 ```
 elm-live Hello-World.elm --open
 ```
+
+## REPL
+```
+elm-repl
+```
