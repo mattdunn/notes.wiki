@@ -27,3 +27,8 @@ elm make Hello-World.elm --output=hello-world.js
   </body>
 </html>
 ```
+
+## Live reloading
+```
+elm-live Hello-World.elm --open
+```
