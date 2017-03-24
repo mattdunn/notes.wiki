@@ -12,8 +12,7 @@ elm make Hello-World.elm --output=hello-world.js
 ```
 
 ## Referencing from HTML
-
-<pre>
+```
 <!DOCTYPE html>
 <html>
   <head>
@@ -27,4 +26,4 @@ elm make Hello-World.elm --output=hello-world.js
     </script>
   </body>
 </html>
-</pre>
+```
