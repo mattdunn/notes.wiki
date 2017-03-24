@@ -6,3 +6,8 @@
 ```
 elm-make Hello-World.elm --output=hello-world.js
 ```
+or with docker image and alias:
+```
+elm make Hello-World.elm --output=hello-world.js
+```
+
