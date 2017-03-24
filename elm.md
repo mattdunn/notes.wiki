@@ -12,7 +12,8 @@ elm test
 ```
 elm make Hello-World.elm --output=hello-world.js
 ```
-<kbd>Command</kbd>+<kbd>B</kbd>
+- In Sublime: <kbd>Command</kbd> + <kbd>B</kbd>
+
 ## Referencing from HTML
 ```
 <!DOCTYPE html>
