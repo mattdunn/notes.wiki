@@ -58,3 +58,5 @@ elm-repl
 > String.toUpper "test"
 "TEST" : String
 ```
+
+Up to 4.Calling Functions (2:50)
