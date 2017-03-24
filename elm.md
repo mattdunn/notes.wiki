@@ -11,3 +11,20 @@ or with docker image and alias:
 elm make Hello-World.elm --output=hello-world.js
 ```
 
+## Referencing from HTML
+
+<pre>
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="style.css">
+    <script src="bingo.js"></script>
+  </head>
+  <body>
+    <script>
+      Elm.Bingo.fullscreen();
+    </script>
+  </body>
+</html>
+</pre>
