@@ -1,12 +1,14 @@
 ## Installing
 
 - [Docker image for Elm development](https://hub.docker.com/r/codesimple/elm/)
-
+```
+elm make
+elm package
+elm reactor -a 0.0.0.0
+elm repl
+elm test
+```
 ## Compiling
-```
-elm-make Hello-World.elm --output=hello-world.js
-```
-or with docker image and alias:
 ```
 elm make Hello-World.elm --output=hello-world.js
 ```
