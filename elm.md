@@ -52,3 +52,9 @@ elm-live Hello-World.elm --open
 ```
 elm-repl
 ```
+
+## Functions
+```
+> String.toUpper "test"
+"TEST" : String
+```
