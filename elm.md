@@ -97,4 +97,10 @@ main : Html.Html msg
 main =
     playerInfoText "Matt" "3"
 ```
+- anonymous
+are defined with preceding backslash and arrow
+```
+    \x y -> x + y
+```
+
 Up to 4.Calling Functions (2:50)
