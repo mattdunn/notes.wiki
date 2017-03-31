@@ -20,6 +20,9 @@ npm i -g elm-format
 - Install Elm Language Support via Package Control
 - Configure autoformat on save: look for [elm_format_on_save](https://packagecontrol.io/packages/Elm%20Language%20Support) and follow instructions
 
+### Online editor
+http://elm-lang.org/try
+
 ## Compiling
 ```
 elm make Hello-World.elm --output=hello-world.js
