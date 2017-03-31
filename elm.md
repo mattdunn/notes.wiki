@@ -1,3 +1,7 @@
+## Syntax
+
+http://elm-lang.org/docs/syntax
+
 ## Installing
 ### Via Docker
 
