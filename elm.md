@@ -75,4 +75,26 @@ becomes
 ```
 makes it easier to add a new transformation
 
+- defining
+```
+  add x y = x + y
+```
+- rewriting previous rendering function
+```
+playerInfo : String -> String -> String
+playerInfo name gameNumber =
+    name ++ " Game " ++ gameNumber
+
+
+playerInfoText : String -> String -> Html.Html msg
+playerInfoText name gameNumber =
+    playerInfo name gameNumber
+        |> String.toUpper
+        |> Html.text
+
+
+main : Html.Html msg
+main =
+    playerInfoText "Matt" "3"
+```
 Up to 4.Calling Functions (2:50)
