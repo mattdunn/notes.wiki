@@ -106,5 +106,9 @@ are defined with preceding backslash and arrow
 ```
     \x y -> x + y
 ```
+can be assigned to variable
+```
+    adder = \x y -> x + y
+```
 
-Up to 4.Calling Functions (2:50)
+Up to 6.Rendering HTML
