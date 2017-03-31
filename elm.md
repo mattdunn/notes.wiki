@@ -59,4 +59,17 @@ elm-repl
 "TEST" : String
 ```
 
+- chaining with pipe operator
+```
+  Html.text (String.repeat 3 (String.toUpper "Hello")) 
+```
+becomes
+```
+  "Hello" 
+      |> String.toUpper 
+      |> String.repeat 3 
+      |> Html.text
+```
+makes it easier to add a new transformation
+
 Up to 4.Calling Functions (2:50)
