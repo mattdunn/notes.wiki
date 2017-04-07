@@ -110,6 +110,19 @@ can be assigned to variable
 ```
     adder = \x y -> x + y
 ```
+- qualified import
+```
+  import Html
+
+  Html.h2 [] [ Html.text "test" ]
+```
+- import specific functions
+```
+  import Html exposing (text, h2)
+
+  h2 [] [ text "test" ]
+```
+
 
 ## HTML
 
@@ -117,6 +130,6 @@ can be assigned to variable
 ```
   Html.h2 [] [ Html.text "test"]
 ```
-
+- 
 
 Up to 6.Rendering HTML
