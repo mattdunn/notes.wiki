@@ -134,7 +134,7 @@ can be assigned to variable
 
 - Rendering dom elements: the first list is attributes, the second is child elements:
 ```
-  Html.h2 [] [ Html.text "test"]
+ h2 [ id "someId" class "aClass" ] [ text "test"]
 ```
 - 
 
