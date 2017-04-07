@@ -128,7 +128,10 @@ can be assigned to variable
 
   h2 [] [ text "test" ]
 ```
+- let for local scoping
+```
 
+```
 
 ## HTML
 
