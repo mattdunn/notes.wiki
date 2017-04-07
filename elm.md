@@ -116,9 +116,15 @@ can be assigned to variable
 
   Html.h2 [] [ Html.text "test" ]
 ```
-- unqualified import
+- unqualified import of specific functions
 ```
   import Html exposing (text, h2)
+
+  h2 [] [ text "test" ]
+```
+- unqualified import of all functions
+```
+  import Html exposing (..)
 
   h2 [] [ text "test" ]
 ```
