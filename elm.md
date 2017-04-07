@@ -113,4 +113,10 @@ can be assigned to variable
 
 ## HTML
 
+- Rendering dom elements: the first list is attributes, the second is child elements:
+```
+  Html.h2 [] [ Html.text "test"]
+```
+
+
 Up to 6.Rendering HTML
