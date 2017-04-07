@@ -134,7 +134,9 @@ can be assigned to variable
 
 - Rendering dom elements: the first list is attributes, the second is child elements:
 ```
- h2 [ id "someId" class "aClass" ] [ text "test"]
+  import Html exposing (..)
+  import Html.Attributes exposing (..)
+  h2 [ id "someId" class "aClass" ] [ text "test"]
 ```
 - 
 
