@@ -116,7 +116,7 @@ can be assigned to variable
 
   Html.h2 [] [ Html.text "test" ]
 ```
-- import specific functions
+- unqualified import
 ```
   import Html exposing (text, h2)
 
