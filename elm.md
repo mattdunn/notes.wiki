@@ -130,7 +130,16 @@ can be assigned to variable
 ```
 - let for local scoping
 ```
-
+viewPlayer : String -> String -> Html.Html msg
+viewPlayer name gameNumber =
+    let
+        playerInfoText : Html.Html msg
+        playerInfoText =
+            playerInfo name gameNumber
+                |> String.toUpper
+                |> Html.text
+    in
+        h2 [] [ playerInfoText ]
 ```
 
 ## HTML
