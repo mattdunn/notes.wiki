@@ -111,4 +111,6 @@ can be assigned to variable
     adder = \x y -> x + y
 ```
 
+## HTML
+
 Up to 6.Rendering HTML
