@@ -152,4 +152,8 @@ viewPlayer name gameNumber =
 ```
 - 
 
-Up to 6.Rendering HTML
+## Types
+
+- elm make command has a handy --warn option that reports warnings to improve code quality such as adding type annotations
+
+Up to 8.
