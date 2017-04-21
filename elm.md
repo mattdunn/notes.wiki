@@ -148,7 +148,7 @@ viewPlayer name gameNumber =
 ```
   import Html exposing (..)
   import Html.Attributes exposing (..)
-  h2 [ id "someId" class "aClass" ] [ text "test"]
+  h2 [ id "someId", class "aClass" ] [ text "test"]
 ```
 - 
 
