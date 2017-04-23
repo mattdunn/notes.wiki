@@ -17,3 +17,5 @@
   * [badssl.com](https://badssl.com/)
 
 ## Securing the Application
+
+* Understanding mixed content: //some.domain.com is a way of specifying a protocol relative path, and will thus inherit the scheme from the parent resource
