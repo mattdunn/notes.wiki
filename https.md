@@ -21,3 +21,8 @@
 * Understanding mixed content: //some.domain.com is a way of specifying a protocol relative path, and will thus inherit the scheme from the parent resource
 
 * Secure cookies: Only sent over HTTPS
+
+## Overcoming Perceived Barriers to HTTPS
+
+* Performance: https://istlsfastyet.com/
+
