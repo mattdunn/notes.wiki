@@ -260,6 +260,11 @@
     - Upgrades all refs to HTTPS, including to third-party resources
     - https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/upgrade-insecure-requests
 
+  - Block All Mixed Content
+    - Does what it says
+    - Can be specified either as a directive, or a meta tag in the source
+    - https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/block-all-mixed-content
+
 ## Tools
 
 - [CSP Fiddler Extension](https://github.com/david-risney/CSP-Fiddler-Extension)
