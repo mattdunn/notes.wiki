@@ -13,3 +13,5 @@
 
 * Certificate Authorities
   * Firefox has its own list of trusted root CAs, Chrome and IE honor the Windows cert manager list
+* Debugging
+  * [badssl.com](https://badssl.com/)
