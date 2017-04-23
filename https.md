@@ -26,6 +26,9 @@
 
 * Perceived impact on server performance: https://istlsfastyet.com/
 * Perceived impact on client performance: http://www.httpvshttps.com/  vs  https://www.httpvshttps.com/ (https is over http2)
-* Using LetsEncrypt for free:
+* Using LetsEncrypt for free
   * Automatically enable HTTPS on your website with EFF's [Certbot](https://certbot.eff.org/), deploying Let's Encrypt certificates. Supports automatic renewal of certs too (as LetsEncrypt certs are for three months)
   * [Web Hosting who support Lets Encrypt](https://community.letsencrypt.org/t/web-hosting-who-support-lets-encrypt/6920)
+* Using CloudFlare for free
+  * Proxies sites, with certs issued from itself
+  * Can also inject security headers e.g. HSTS
