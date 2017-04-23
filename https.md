@@ -32,3 +32,4 @@
 * Using CloudFlare for free
   * Proxies sites, with certs issued from itself
   * Can also inject security headers e.g. HSTS
+  * Automatic HTTPS rewrites option (negates issues with browser compatibility of CSP-based alternative)
