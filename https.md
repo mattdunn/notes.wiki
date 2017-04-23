@@ -24,5 +24,5 @@
 
 ## Overcoming Perceived Barriers to HTTPS
 
-* Performance: https://istlsfastyet.com/
-
+* Perceived impact on server performance: https://istlsfastyet.com/
+* Perceived impact on client performance: http://www.httpvshttps.com/  vs  https://www.httpvshttps.com/
