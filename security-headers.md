@@ -254,6 +254,12 @@
     - Build CSP to support site as it is today (e.g. unsafe inline etc)
     - Configure the report-uri directive to report violations
 
+  - Upgrade Insecure Requests
+
+    - Can be specified either as a directive, or a meta tag in the source
+    - Upgrades all refs to HTTPS, including to third-party resources
+    - https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/upgrade-insecure-requests
+
 ## Tools
 
 - [CSP Fiddler Extension](https://github.com/david-risney/CSP-Fiddler-Extension)
