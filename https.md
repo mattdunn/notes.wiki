@@ -1,4 +1,5 @@
 # HTTPS Value proposition
+
 * Protection 
   * From [cookie hijacking](https://codebutler.github.io/firesheep/)
 
@@ -7,3 +8,8 @@
     * This is changing a computers DNS settings to resolve to a different DNS
   * Phishing
   * Malicious host file entries
+
+## HTTPS Fundamentals
+
+* Certificate Authorities
+  * Firefox has its own list of trusted root CAs, Chrome and IE honor the Windows cert manager list
