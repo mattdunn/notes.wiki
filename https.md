@@ -26,3 +26,5 @@
 
 * Perceived impact on server performance: https://istlsfastyet.com/
 * Perceived impact on client performance: http://www.httpvshttps.com/  vs  https://www.httpvshttps.com/ (https is over http2)
+* Using LetsEncrypt for free:
+  * https://certbot.eff.org/
