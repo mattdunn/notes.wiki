@@ -40,3 +40,5 @@
 * TLS and HTTPS acronyms
   * SNI: Server Name Indication: Multiple certificates for one IP address
   * SAN: Subject Alternative Name: Combine multiple domain names on one certificate
+  * PFS: Perfect Forward Secrecy: Protects past sessions against future key compromise
+  * DNSSEC: Domain Name System Security Extensions: Protects against forged DNS records
