@@ -34,3 +34,9 @@
   * Can also inject security headers e.g. HSTS
   * Automatic HTTPS rewrites option (negates issues with browser compatibility of CSP-based alternative)
   * Supports HTTP2 for content too, thus fast duplex communication with browser
+
+## Beyond the Basics
+
+* TLS and HTTPS acronyms
+  * SNI: Server Name Indication: Multiple certificates for one IP address
+  * SAN: Subject Alternative Name: Combine multiple domain names on one certificate
