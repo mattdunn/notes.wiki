@@ -47,3 +47,5 @@
   * CRL: Certificate Revocation List: List of revoked certificates maintained by the CA
   * OCSP: Online Certificate Status Protocol: List of revoked certificates maintained by the CA
   * PKP: Public Key Pinning: Ensures a client will only accept predefined certificates
+* https://www.ssllabs.com/
+* 
