@@ -50,3 +50,7 @@
 * https://www.ssllabs.com/
 * Extended Validation Certificates
   * Perception they are becoming less useful for indicating trust to users as, for instance, newer version of Chrome shows secure green indicator for standard certificates
+* Other reasons to adopt HTTPS
+  * Improves SEO: Google consider HTTPS in pagerank
+  * The referrer header is protected on links to non-secure sites
+  * 
