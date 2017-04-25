@@ -54,3 +54,5 @@
   * Improves SEO: Google consider HTTPS in pagerank
   * The referrer header is protected on links to non-secure sites
     * Theres also a [security policy for referrer headers](https://scotthelme.co.uk/a-new-security-header-referrer-policy/) to cover the HTTPS to HTTPS scenario
+  * [Brotli](https://opensource.googleblog.com/2015/09/introducing-brotli-new-compression.html) compression is HTTPS only
+  * 
