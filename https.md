@@ -42,3 +42,5 @@
   * SAN: Subject Alternative Name: Combine multiple domain names on one certificate
   * PFS: Perfect Forward Secrecy: Protects past sessions against future key compromise
   * DNSSEC: Domain Name System Security Extensions: Protects against forged DNS records
+  * DANE: DNS Based Authentication of Named Entities: Specifies the certificate keys at the DNS level
+  * CAA: Certificate Authority Authorization: Specifies allowable CAs for the domain at the DNS level
