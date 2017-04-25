@@ -13,6 +13,7 @@
 
 * Certificate Authorities
   * Firefox has its own list of trusted root CAs, Chrome and IE honor the Windows cert manager list
+
 * Debugging
   * [badssl.com](https://badssl.com/)
 
@@ -47,12 +48,17 @@
   * CRL: Certificate Revocation List: List of revoked certificates maintained by the CA
   * OCSP: Online Certificate Status Protocol: List of revoked certificates maintained by the CA
   * PKP: Public Key Pinning: Ensures a client will only accept predefined certificates
+
 * https://www.ssllabs.com/
+
 * Extended Validation Certificates
   * Perception they are becoming less useful for indicating trust to users as, for instance, newer version of Chrome shows secure green indicator for standard certificates
+
 * Other reasons to adopt HTTPS
   * Improves SEO: Google consider HTTPS in pagerank
   * The referrer header is protected on links to non-secure sites
     * Theres also a [security policy for referrer headers](https://scotthelme.co.uk/a-new-security-header-referrer-policy/) to cover the HTTPS to HTTPS scenario
   * [Brotli](https://opensource.googleblog.com/2015/09/introducing-brotli-new-compression.html) compression is HTTPS only
-  * 
+
+* HTTPS Blind Spots
+  * Parent page HTTP, linking to HTTPS sub-pages e.g. login, user cannot trust parent page even though child link is HTTPS as parent page could have been compromised
