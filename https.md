@@ -49,4 +49,4 @@
   * PKP: Public Key Pinning: Ensures a client will only accept predefined certificates
 * https://www.ssllabs.com/
 * Extended Validation Certificates
-  * Perception they are becoming less useful for indicating trust to users as, for instance, newer version of Chrome doesn't show company name for EV cert, and standard cert shows secure and green indicator
+  * Perception they are becoming less useful for indicating trust to users as, for instance, newer version of Chrome shows secure green indicator for and standard certificates
