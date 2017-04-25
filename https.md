@@ -44,3 +44,6 @@
   * DNSSEC: Domain Name System Security Extensions: Protects against forged DNS records
   * DANE: DNS Based Authentication of Named Entities: Specifies the certificate keys at the DNS level
   * CAA: Certificate Authority Authorization: Specifies allowable CAs for the domain at the DNS level
+  * CRL: Certificate Revocation List: List of revoked certificates maintained by the CA
+  * OCSP: Online Certificate Status Protocol: List of revoked certificates maintained by the CA
+  * PKP: Public Key Pinning: Ensures a client will only accept predefined certificates
