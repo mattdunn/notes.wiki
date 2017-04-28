@@ -170,4 +170,5 @@ viewPlayer name gameNumber =
 "herehere" : String
 ```
 
+- all functions in elm accept one argument, and return either a value or another function, thus all functions are curried
 Up to 8. Currying for the Curious
