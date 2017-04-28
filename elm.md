@@ -169,6 +169,16 @@ viewPlayer name gameNumber =
 > twoTimes "here"
 "herehere" : String
 ```
-
 - all functions in elm accept one argument, and return either a value or another function, thus all functions are curried
 - this is enables the use of the pipe
+- another currying example:
+```
+> names = ["matt", "mary"]
+["matt","mary"] : List String
+> List.map
+<function> : (a -> b) -> List a -> List b
+> starStudded = String.pad 10 '*'
+<function> : String -> String
+> List.map starStudded names
+["***matt***","***mary***"] : List String
+```
