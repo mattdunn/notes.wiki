@@ -171,4 +171,4 @@ viewPlayer name gameNumber =
 ```
 
 - all functions in elm accept one argument, and return either a value or another function, thus all functions are curried
-Up to 8. Currying for the Curious
+- this is enables the use of the pipe
