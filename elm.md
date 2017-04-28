@@ -156,4 +156,18 @@ viewPlayer name gameNumber =
 
 - elm make command has a handy --warn option that reports warnings to improve code quality such as adding type annotations
 
+## Currying
+
+- elm supports concept of partially applied function application, for instance:
+```
+> String.repeat 2 "test"
+"testtest" : String
+> String.repeat 2
+<function> : String -> String
+> twoTimes = String.repeat 2
+<function> : String -> String
+> twoTimes "here"
+"herehere" : String
+```
+
 Up to 8. Currying for the Curious
