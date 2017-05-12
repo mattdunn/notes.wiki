@@ -187,5 +187,10 @@ viewPlayer name gameNumber =
 
 - Are denoted by braces:
 ```
-
+greeting = { hello = "world"}
+```
+- Properties can be accessed via dot notation:
+```
+> greeting.hello
+"world" : String
 ```
