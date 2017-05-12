@@ -194,3 +194,8 @@ greeting = { hello = "world"}
 > greeting.hello
 "world" : String
 ```
+and via anonymous functions:
+```
+> .hello test
+"world" : String
+```
