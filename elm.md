@@ -199,3 +199,4 @@ and via anonymous functions:
 > .hello test
 "world" : String
 ```
+- [more info](http://elm-lang.org/docs/records)
