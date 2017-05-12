@@ -182,3 +182,10 @@ viewPlayer name gameNumber =
 > List.map starStudded names
 ["***matt***","***mary***"] : List String
 ```
+
+## Records
+
+- Are denoted by braces:
+```
+
+```
