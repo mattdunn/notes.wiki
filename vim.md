@@ -47,6 +47,7 @@
 * Replace
   - replace in all lines: :%s/foo/bar/g
   - replace in current line: :s/foo/bar/g
+  - [replace at start and end of line](http://stackoverflow.com/questions/3218789/adding-characters-at-the-start-and-end-of-each-line-in-a-file)
 
 * Move a line
   - delete current line, copy to buffer: <kbd>d</kbd> + <kbd>d</kbd> 
