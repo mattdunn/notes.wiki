@@ -208,3 +208,9 @@ and via anonymous functions:
 > { point2D | y = 1 }
 { x = 0, y = 1 } : { x : number1, y : number }
 ```
+- records can be pattern-matched against:
+```
+> hypotenuse {x,y} = sqrt (x^2 + y^2)
+> hypotenuse { x = 2, y = 2 }
+2.8284271247461903 : Float
+```
