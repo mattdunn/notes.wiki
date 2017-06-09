@@ -200,3 +200,11 @@ and via anonymous functions:
 "world" : String
 ```
 - [more info](http://elm-lang.org/docs/records)
+
+- "updating" a record:
+```
+> point2D = { x = 0, y = 0 }
+{ x = 0, y = 0 } : { x : number, y : number1 }
+> { point2D | y = 1 }
+{ x = 0, y = 1 } : { x : number1, y : number }
+```
