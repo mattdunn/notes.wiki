@@ -3,6 +3,7 @@
 - duplicate line: <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>D</kbd> <br>
 - find file by name: <kbd>Ctrl</kbd> + <kbd>P</kbd> <br>
 - command bar: <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd> <br>
+- vertical select: <kbd>Alt</kbd> + <kbd>Option</kbd> + Click and drag
 
 ## package management
 
