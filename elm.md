@@ -26,6 +26,7 @@ npm i -g elm-format
 
 ### Online editor
 http://elm-lang.org/try
+https://ellie-app.com/
 
 ## Compiling
 ```
@@ -213,4 +214,11 @@ and via anonymous functions:
 > hypotenuse {x,y} = sqrt (x^2 + y^2)
 > hypotenuse { x = 2, y = 2 }
 2.8284271247461903 : Float
+```
+
+## Type Annotations
+
+- Are :
+```
+greeting = { hello = "world"}
 ```
