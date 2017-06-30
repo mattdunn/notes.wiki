@@ -218,7 +218,13 @@ and via anonymous functions:
 
 ## Type Annotations
 
-- Are :
+- Can be applied to records, and introduce clarity where records are referred to multiple times :
 ```
-greeting = { hello = "world"}
+type alias Point =
+    { x : Int
+    , y : Int
+    }
+
+startingPoint : Point
+startingPoint = { x = 10, y = 20}
 ```
