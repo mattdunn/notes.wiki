@@ -216,7 +216,7 @@ and via anonymous functions:
 2.8284271247461903 : Float
 ```
 
-## Type Annotations
+## Type Aliases
 
 - Can be applied to records, and introduce clarity where records are referred to multiple times :
 ```
