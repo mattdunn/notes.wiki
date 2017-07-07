@@ -234,3 +234,6 @@ startingPoint = { x = 10, y = 20}
 > Point 1.1 2.2
 { x = 1.1, y = 2.2 } : Repl.Point
 ```
+
+## Messages
+
