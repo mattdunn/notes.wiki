@@ -254,3 +254,11 @@ update msg model =
         NewGame ->
             { model | gameNumber = model.gameNumber + 1 }
 ```
+
+- make view emit message 
+```
+import Html.Events exposing (onClick)
+...
+        , div [ class "button-group" ]
+              [ button [ onClick NewGame ] [ text "New Game" ] ]
+```
