@@ -237,3 +237,7 @@ startingPoint = { x = 10, y = 20}
 
 ## Messages
 
+- declared using Msg type
+```
+type Msg = NewGame | Mark | ShareScore
+```
