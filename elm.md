@@ -241,3 +241,16 @@ startingPoint = { x = 10, y = 20}
 ```
 type Msg = NewGame | Mark | ShareScore
 ```
+
+- declare update function
+```
+-- UPDATE
+
+type Msg = NewGame
+
+update : Msg -> Model -> Model 
+update msg model =
+    case msg of
+        NewGame ->
+            { model | gameNumber = model.gameNumber + 1 }
+```
