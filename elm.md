@@ -262,3 +262,14 @@ import Html.Events exposing (onClick)
         , div [ class "button-group" ]
               [ button [ onClick NewGame ] [ text "New Game" ] ]
 ```
+
+- ensure main reacts to update events 
+```
+main : Program Never Model Msg
+main =
+    Html.beginnerProgram
+        { model = initialModel
+        , view = view
+        , update = update
+        }
+```
