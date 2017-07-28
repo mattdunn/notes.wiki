@@ -237,7 +237,7 @@ startingPoint = { x = 10, y = 20}
 
 ## Messages
 
-- declared using Msg type
+- declared using Msg union type
 ```
 type Msg = NewGame | Mark | ShareScore
 ```
