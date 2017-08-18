@@ -273,3 +273,10 @@ main =
         , update = update
         }
 ```
+
+## Tuples
+
+- can contain values of different types
+```
+(7, "my lucky number", True)
+```
