@@ -236,7 +236,7 @@ startingPoint = { x = 10, y = 20}
 ```
 
 ## Messages
-
+### Message without arguments
 - declared using Msg union type
 ```
 type Msg = NewGame
@@ -273,6 +273,16 @@ main =
         , update = update
         }
 ```
+
+### Message with arguments
+
+- declared as follows
+```
+type Msg
+    = NewGame
+    | Mark Int
+```
+
 
 ## Tuples
 
