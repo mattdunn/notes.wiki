@@ -102,6 +102,14 @@ sumMarkedPoints entries =
         |> List.filter .marked
         |> List.map .points
         |> List.sum
+
+and using foldl
+
+sumMarkedPoints : List Entry -> Int
+sumMarkedPoints entries =
+    entries
+        |> List.filter .marked
+        |> List.foldl (\e sum -> sum + e.points) 0
 ```
 
 - defining
