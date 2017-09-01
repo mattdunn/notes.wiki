@@ -283,6 +283,34 @@ type Msg
     | Mark Int
 ```
 
+- update actions handled 
+
+```
+-- UPDATE
+
+update : Msg -> Model -> Model 
+update msg model =
+    case msg of
+        ...
+        Mark id ->
+            let
+                markEntry e =
+                    if e.id == id then
+                        { e | marked = (not e.marked) }
+                    else
+                        e
+            in
+                { model | entries = List.map markEntry model.entries }
+```
+- make view emit message 
+```
+import Html.Events exposing (onClick)
+...
+    li [ classList [ ( "marked", entry.marked ) ], onClick (Mark entry.id) ]
+        [ span [ class "phrase" ] [ text entry.phrase ]
+        , span [ class "points" ] [ text (toString entry.points) ]
+        ]
+```
 
 ## Tuples
 
