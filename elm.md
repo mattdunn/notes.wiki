@@ -81,6 +81,29 @@ becomes
 ```
 makes it easier to add a new transformation
 
+- chaining filter/map/sum
+```
+sumMarkedPoints : List Entry -> Int
+sumMarkedPoints entries =
+    let
+        markedEntries =
+            List.filter .marked entries
+
+        pointValues =
+            List.map .points markedEntries
+    in
+        List.sum pointValues
+
+becomes
+
+sumMarkedPoints : List Entry -> Int
+sumMarkedPoints entries =
+    entries
+        |> List.filter .marked
+        |> List.map .points
+        |> List.sum
+```
+
 - defining
 ```
   add x y = x + y
