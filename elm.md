@@ -239,7 +239,7 @@ startingPoint = { x = 10, y = 20}
 
 - declared using Msg union type
 ```
-type Msg = NewGame | Mark | ShareScore
+type Msg = NewGame
 ```
 
 - declare update function
