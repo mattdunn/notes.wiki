@@ -356,7 +356,7 @@ import Html.Events exposing (onClick)
 ```
 
 ## Effects and Commands
-### Update needs to return command to execute
+### Update needs to return command to execute in tuple
 ```
 update : Msg -> Model -> ( Model, Cmd Msg)
 update msg model =
@@ -379,4 +379,16 @@ update msg model =
             in
                 ( { model | entries = List.map markEntry model.entries }, Cmd.none )
     ...
+
+```
+### main signature needs to change
+```
+main : Program Never Model Msg
+main =
+    Html.program
+        { init = ( initialModel, Cmd.none )
+        , view = view
+        , update = update
+        , subscriptions = \_ -> Sub.none
+        }
 ```
