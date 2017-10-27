@@ -354,3 +354,19 @@ import Html.Events exposing (onClick)
 ```
 (7, "my lucky number", True)
 ```
+
+## Effects and Commands
+### Update needs to return command to execute
+```
+update : Msg -> Model -> ( Model, Cmd Msg)
+update msg model =
+    case msg of
+        NewGame ->
+            ( { model
+                | gameNumber = model.gameNumber + 1
+                , entries = initialEntries
+              }
+            , Cmd.None
+            )
+    ...
+```
