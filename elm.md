@@ -394,6 +394,8 @@ main =
 ```
 
 ### Update returns command for runtime to execute
+Which returns result wrapped in another update message that the model is updated with.
+
 ```
 update : Msg -> Model -> ( Model, Cmd Msg )
 update msg model =
