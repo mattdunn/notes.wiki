@@ -366,7 +366,17 @@ update msg model =
                 | gameNumber = model.gameNumber + 1
                 , entries = initialEntries
               }
-            , Cmd.None
+            , Cmd.none
             )
+
+        Mark id ->
+            let
+                markEntry e =
+                    if e.id == id then
+                        { e | marked = (not e.marked) }
+                    else
+                        e
+            in
+                ( { model | entries = List.map markEntry model.entries }, Cmd.none )
     ...
 ```
