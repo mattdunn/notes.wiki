@@ -381,7 +381,7 @@ update msg model =
     ...
 
 ```
-### main signature needs to change
+### Main signature needs to change
 ```
 main : Program Never Model Msg
 main =
@@ -391,4 +391,22 @@ main =
         , update = update
         , subscriptions = \_ -> Sub.none
         }
+```
+
+### Update returns command for runtime to execute
+```
+update : Msg -> Model -> ( Model, Cmd Msg )
+update msg model =
+    case msg of
+        NewGame ->
+            ( { model | entries = initialEntries }, generateRandomNumber )
+
+        ...
+
+        NewRandom randomNumber ->
+            ( { model | gameNumber = randomNumber }, Cmd.none )
+
+generateRandomNumber : Cmd Msg
+generateRandomNumber =
+    Random.generate NewRandom (Random.int 1 100)
 ```
