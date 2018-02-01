@@ -23,5 +23,6 @@ val frank = Person("Frank")
 ```
 
 ## Other
+- [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
 - [Compared to Java](https://kotlinlang.org/docs/reference/comparison-to-java.html)
