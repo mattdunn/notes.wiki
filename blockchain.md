@@ -1,4 +1,4 @@
-## whats a blockchain
+## what's a blockchain?
 
 - Immutable and distributed ledger
 - A blockchain is a specific implementation of a distributed ledger
