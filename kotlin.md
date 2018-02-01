@@ -22,7 +22,22 @@ class Person (var Name: String) {
 val frank = Person("Frank")
 ```
 - members are public by default
+- void is Unit
+- function that accepts function parameter
+```
+class Person (var Name: String) {
+  fun display(func: (s:String) -> Unit){
+    func(Name)
+  }
+}
 
+val frank = Person("Frank")
+frank.display(::printName)
+
+fun printName(name: String){
+  println(name)
+}
+```
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
