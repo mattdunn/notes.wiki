@@ -11,4 +11,6 @@
     - data is shared
     - network is decentralised
     - data is trusted and secure (using consensus)
+  - hybrid
+  - permissioned
 
