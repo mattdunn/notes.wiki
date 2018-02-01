@@ -21,6 +21,8 @@ class Person (var Name: String) {
 
 val frank = Person("Frank")
 ```
+- members are public by default
+
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
