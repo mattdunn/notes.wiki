@@ -21,3 +21,7 @@ class Person (var Name: String) {
 
 val frank = Person("Frank")
 ```
+
+## Other
+- [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
+- [Compared to Java](https://kotlinlang.org/docs/reference/comparison-to-java.html)
