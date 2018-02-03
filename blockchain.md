@@ -33,9 +33,23 @@
     - broadcast new transactions
     - read existing transactions
 
-## full nodes responsibilities
+## participant responsibilities
 
 - verify that 
   - transaction can take place between two parties (e.g. person a has units available to give to person b)
   - units haven't already been allocated to another party (known as a double spend) 
+
+- place transaction into unconfirmed transactions pool which await mining
+
+## what's mining?
+
+- validate transactions and incorporate into blocks
+
+- proof of work model
+  - computing power expended in solving a mathematical puzzle based on cryptography
+  - difficult to solve
+  - quick for others to verify
+
+- other models exist
+
 
