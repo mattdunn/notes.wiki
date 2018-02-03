@@ -52,4 +52,9 @@
 
 - other models exist
 
+- hashing is used for verification
+  - sha256 is common
+  - digest is always same length regardless of input
+    - is deterministic
+  - can be computed quickly and simply
 
