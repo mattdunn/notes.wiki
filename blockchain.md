@@ -25,4 +25,10 @@
 
 - known as nodes
 - full
+  - store entire blockchain history
+  - enforce rules of network
 - lightweight
+  - connect to full node to:
+    - broadcast new transactions
+    - read existing transactions
+  
