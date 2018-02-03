@@ -1,10 +1,10 @@
 ## what's a blockchain?
 
-- Immutable and distributed ledger
-- A blockchain is a specific implementation of a distributed ledger
-- Distributed: Each participant has an identical copy
-- Data is secured using cryptography
-  - Composed of blocks
+- immutable and distributed ledger
+- a blockchain is a specific implementation of a distributed ledger
+- distributed: Each participant has an identical copy
+- data is secured using cryptography
+  - composed of blocks
 
 ## what types of blockchain are there?
 
@@ -14,5 +14,9 @@
   - network is decentralised
   - data is trusted and secure (using consensus)
 - hybrid
-- permissioned
+  - permissioned
+  - private
 
+## creating a blockchain
+
+- list of transactions
