@@ -32,7 +32,10 @@
   - connect to full node to:
     - broadcast new transactions
     - read existing transactions
-  
+
+## full nodes responsibilities
+
 - verify that 
   - transaction can take place between two parties (e.g. person a has units available to give to person b)
   - units haven't already been allocated to another party (known as a double spend) 
+
