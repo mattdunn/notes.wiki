@@ -9,7 +9,7 @@
 ## what types of blockchain are there?
 
 - public
-  - open network: anyone can be a participant
+  - open network: anyone can be a participant (node)
   - data is shared
   - network is decentralised
   - data is trusted and secure (using consensus)
