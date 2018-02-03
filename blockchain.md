@@ -57,4 +57,7 @@
   - digest is always same length regardless of input
     - is deterministic
   - can be computed quickly and simply
-
+  - small change in input results in unpredictable change in output
+    - unable to reverse hash to original input
+    - hard to guess inputs close to  original as each output is significantly different
+  - other properties include [preimage and collision resistance](https://crypto.stackexchange.com/questions/1173/what-are-preimage-resistance-and-collision-resistance-and-how-can-the-lack-ther)
