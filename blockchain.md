@@ -17,10 +17,6 @@
   - permissioned
   - private
 
-## creating a blockchain
-
-- list of transactions
-
 ## types of participants
 
 - known as nodes
