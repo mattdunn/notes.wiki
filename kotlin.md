@@ -8,11 +8,11 @@
 - no new keyword: call constructor function directly
 ```
 class Person {
-  var Name: String = ""
+  var name = ""
 }
 
 val frank = Person()
-frank.Name = "Frank"
+frank.name = "Frank"
 ```
 - constructor parameters
 ```
