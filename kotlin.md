@@ -41,7 +41,7 @@ fun printName(name: String){
 ```
 - if is an expression and returns a value
 ```
-var message = if ("Frank" == frank.Name) {
+val message = if ("Frank" == frank.Name) {
     "Hello Frank"
 } else {
     "Hello Somebody"
