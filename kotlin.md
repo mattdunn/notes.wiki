@@ -39,6 +39,14 @@ fun printName(name: String){
   println(name)
 }
 ```
+- if is an expression and returns a value
+```
+var message = if ("Frank" == frank.Name) {
+    "Hello Frank"
+} else {
+    "Hello Somebody"
+}
+```
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
