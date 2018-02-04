@@ -21,6 +21,7 @@ class Person (var Name: String) {
 
 val frank = Person("Frank")
 ```
+- [constructors, secondary constructors and init blocks](https://kotlinlang.org/docs/reference/classes.html)
 - members are public by default
 - void is Unit
 - function that accepts function parameter
