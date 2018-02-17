@@ -8,14 +8,15 @@
 
 ## what types of blockchain are there?
 
-- public
+- public (permissionless)
   - open network: anyone can be a participant
   - data is shared
   - network is decentralised
   - data is trusted and secure (using consensus)
 - hybrid
-  - permissioned
-  - private
+  - public (permissioned)
+  - private (permissioned)
+- [description of the three types](https://hackernoon.com/3-popular-types-of-blockchains-you-need-to-know-7a5b98ee545a)
 
 ## types of participants
 
