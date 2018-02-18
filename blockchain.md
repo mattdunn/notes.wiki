@@ -66,3 +66,10 @@
     - unable to reverse hash to original input
     - hard to guess inputs close to  original as each output is significantly different
   - other properties include [preimage and collision resistance](https://crypto.stackexchange.com/questions/1173/what-are-preimage-resistance-and-collision-resistance-and-how-can-the-lack-ther)
+
+- mining through proof-of-work
+  - find a solution to a difficult puzzle
+  - to find solution
+    - compile a set of unconfirmed transactions
+    - include a transaction to reward itself for completing the puzzle
+      - new cryptocurrency is introduced (minted) by the mining process
