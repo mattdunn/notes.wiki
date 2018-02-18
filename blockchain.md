@@ -87,3 +87,5 @@
 - hash of current block has to start with a number of zeros (indicating difficulty)
   - difficulty is mechanism to adjust average time to solve the puzzle
   - difficulty changed based on number of miners available in network
+
+- the hash of the previous block being an input into the next block is what forms the chain and means only one problem is being solved by all miners at any one time
