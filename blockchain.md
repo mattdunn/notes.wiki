@@ -95,3 +95,8 @@
 - the hash of the previous block being an input into the next block is what forms the chain and means only one problem is being solved by all miners at any one time
 
 - merkle root of transactions ensures the set of transactions hasn't changed or been reordered 
+
+## what attacks are possible?
+
+- 51% attack
+  - a group containing 51% of mining power could act in a malicious way (e.g. re-write transaction history) 
