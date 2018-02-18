@@ -92,3 +92,5 @@
 - the hash of the previous block being an input into the next block is what forms the chain and means only one problem is being solved by all miners at any one time
 
 - merkle root of transactions ensures the set of transactions hasn't changed or been reordered 
+
+- transaction fees: to ensure transactions are included into blocks as quickly as possible, many transactions include a fee thats paid to the miner that successfully includes the transaction in a block
