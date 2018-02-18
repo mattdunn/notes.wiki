@@ -18,7 +18,7 @@
   - private (permissioned)
 - [description of the three types](https://hackernoon.com/3-popular-types-of-blockchains-you-need-to-know-7a5b98ee545a)
 
-## types of participants
+## what types of participants in the network are there?
 
 - known as nodes
 - full
@@ -30,7 +30,7 @@
     - broadcast new transactions
     - read existing transactions
 
-## participant responsibilities
+## what are the participant's responsibilities?
 
 - verify that 
   - transaction can take place between two parties (e.g. person a has units available to give to person b)
