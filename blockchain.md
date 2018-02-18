@@ -69,13 +69,6 @@
   - hard to guess inputs close to  original as each output is significantly different
 - other properties include [preimage and collision resistance](https://crypto.stackexchange.com/questions/1173/what-are-preimage-resistance-and-collision-resistance-and-how-can-the-lack-ther)
 
-## whats proof of work in detail?
-
-- compile a set of unconfirmed transactions
-- include a transaction for reward for completing the puzzle
-  - new cryptocurrency is introduced (minted) by the mining process
-- continuously manipulate the nonce until the computed hash includes the required number of leading zeroes
-
 ## what does a block contain?
 
 - blocks contain
@@ -94,6 +87,13 @@
 - the hash of the previous block being an input into the next block is what forms the chain and means only one problem is being solved by all miners at any one time
 
 - merkle root of transactions ensures the set of transactions hasn't changed or been reordered 
+
+## whats proof of work in detail?
+
+- compile a set of unconfirmed transactions
+- include a transaction for reward for completing the puzzle
+  - new cryptocurrency is introduced (minted) by the mining process
+- continuously manipulate the nonce until the computed hash includes the required number of leading zeroes
 
 ## what attacks are possible?
 
