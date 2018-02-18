@@ -18,7 +18,7 @@
   - private (permissioned)
 - [description of the three types](https://hackernoon.com/3-popular-types-of-blockchains-you-need-to-know-7a5b98ee545a)
 
-## what types of participants in the network are there?
+## what types of network participants are there?
 
 - known as nodes
 - full
