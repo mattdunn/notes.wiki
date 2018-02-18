@@ -60,7 +60,6 @@
 
 ## why use hashing for verification?
 
-- sha256 is common
 - digest is always same length regardless of input
   - is deterministic
 - can be computed quickly and simply
@@ -68,6 +67,7 @@
   - unable to reverse hash to original input
   - hard to guess inputs close to  original as each output is significantly different
 - other properties include [preimage and collision resistance](https://crypto.stackexchange.com/questions/1173/what-are-preimage-resistance-and-collision-resistance-and-how-can-the-lack-ther)
+- sha256 is common
 
 ## what does a block contain?
 
