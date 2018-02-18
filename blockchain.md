@@ -94,6 +94,9 @@
 - include a transaction for reward for completing the puzzle
   - new cryptocurrency is introduced (minted) by the mining process
 - continuously manipulate the nonce until the computed hash includes the required number of leading zeroes
+```
+  hash(hash of previous block, transactions, nonce) = 00000HASH.....
+```
 
 ## what attacks are possible?
 
