@@ -72,7 +72,7 @@
 ## whats proof of work in detail?
 
 - compile a set of unconfirmed transactions
-- include a transaction to reward itself for completing the puzzle
+- include a transaction for reward for completing the puzzle
   - new cryptocurrency is introduced (minted) by the mining process
 - continuously manipulate the nonce until the computed hash includes the required number of leading zeroes
 
