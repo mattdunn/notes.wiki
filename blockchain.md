@@ -77,9 +77,9 @@
     - hard to guess inputs close to  original as each output is significantly different
   - other properties include [preimage and collision resistance](https://crypto.stackexchange.com/questions/1173/what-are-preimage-resistance-and-collision-resistance-and-how-can-the-lack-ther)
 
-## what does a block actually contain?
+## what does a block contain?
 
-- each block contains
+- blocks contain
   - hash of previous block
   - hash of current block 
   - nonce
