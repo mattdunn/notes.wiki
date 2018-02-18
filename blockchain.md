@@ -23,7 +23,7 @@
 - known as nodes
 - full
   - store entire blockchain history
-  - enforce rules of network
+  - enforce rules of network (e.g total amount of money in the system)
   - are interconnected, and form the network
 - lightweight
   - connect to full node to:
