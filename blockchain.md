@@ -80,9 +80,10 @@
 - each block contains
   - hash of previous block
   - hash of current block 
-  - list of transactions
   - nonce
   - timestamp 
+  - list of transactions
+  - merkle root of transactions
 
 - hash of current block has to start with a number of zeros (indicating difficulty)
   - difficulty is mechanism to adjust average time to solve the puzzle
