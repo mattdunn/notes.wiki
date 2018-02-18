@@ -51,11 +51,11 @@
 
   - proof of stake
 
-    - A set of validators take turns proposing and voting on the next block, and the weight of each validator's vote depends on the size of its deposit (i.e. stake)
+    - a set of validators take turns proposing and voting on the next block, and the weight of each validator's vote depends on the size of its deposit (i.e. stake)
 
-    - Advantages include security, reduced risk of centralization, and energy efficiency.
+    - advantages include security, reduced risk of centralisation, and energy efficiency.
 
-    - Examples: Ethereum creating Casper, Algorand
+    - examples: ethereum creating casper; algorand
 
 - hashing is used for verification
   - sha256 is common
