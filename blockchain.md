@@ -95,7 +95,7 @@
   - new cryptocurrency is introduced (minted) by the mining process
 - continuously manipulate the nonce until the computed hash includes the required number of leading zeroes
 ```
-  hash(hash of previous block, transactions, nonce) = 0000012ED5TRFGRE
+  hash(hash of previous block, transactions, nonce) = 000000000020e8ad9047dd39466b3c8974e592c2fa383d4a3960714caef0c4f2
 ```
 
 ## what attacks are possible?
