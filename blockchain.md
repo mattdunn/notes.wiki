@@ -49,7 +49,7 @@
 
 - other models exist
 
-  - proof of stake
+  - [proof of stake](https://github.com/ethereum/wiki/wiki/Proof-of-Stake-FAQ)
 
     - a set of validators take turns proposing and voting on the next block, and the weight of each validator's vote depends on the size of its deposit (i.e. stake)
 
