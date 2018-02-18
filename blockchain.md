@@ -41,21 +41,31 @@
 ## what's mining?
 
 - validate transactions and incorporate into blocks
+- transactions may include fees that are paid to the miner that successfully includes a transaction in a block
+
+## what validation models are there?
 
 - proof of work model
   - computing power expended in solving a mathematical puzzle based on cryptography
   - difficult to solve
   - quick for others to verify
 
-- other models exist
+- [proof of stake](https://github.com/ethereum/wiki/wiki/Proof-of-Stake-FAQ)
+  - examples: ethereum creating casper; [algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
+- [proof of capacity](https://coincentral.com/what-is-proof-of-capacity/)
+- proof of activity
+- proof of burn
+- proof of elapsed time
+- [taxonomy of consensus algorithms](https://blog.acolyer.org/2018/02/12/sok-consensus-in-the-age-of-blockchains/)
 
-  - [proof of stake](https://github.com/ethereum/wiki/wiki/Proof-of-Stake-FAQ)
-    - examples: ethereum creating casper; [algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
-  - [proof of capacity](https://coincentral.com/what-is-proof-of-capacity/)
-  - proof of activity
-  - proof of burn
-  - proof of elapsed time
-  - [taxonomy of consensus algorithms](https://blog.acolyer.org/2018/02/12/sok-consensus-in-the-age-of-blockchains/)
+## whats proof of work in detail?
+
+- mining through proof of work
+  - find a solution to a difficult puzzle
+  - to find solution
+    - compile a set of unconfirmed transactions
+    - include a transaction to reward itself for completing the puzzle
+      - new cryptocurrency is introduced (minted) by the mining process
 
 - hashing is used for verification
   - sha256 is common
@@ -67,15 +77,7 @@
     - hard to guess inputs close to  original as each output is significantly different
   - other properties include [preimage and collision resistance](https://crypto.stackexchange.com/questions/1173/what-are-preimage-resistance-and-collision-resistance-and-how-can-the-lack-ther)
 
-- mining through proof of work
-  - find a solution to a difficult puzzle
-  - to find solution
-    - compile a set of unconfirmed transactions
-    - include a transaction to reward itself for completing the puzzle
-      - new cryptocurrency is introduced (minted) by the mining process
-
-- blockchain networks have rules around currency generation
-  - including the total amount of money in the system
+## what does a block actually contain?
 
 - each block contains
   - hash of previous block
@@ -85,12 +87,11 @@
   - list of transactions
   - merkle root of transactions
 
-- hash of current block has to start with a number of zeros (indicating difficulty)
-  - difficulty is mechanism to adjust average time to solve the puzzle
-  - difficulty changed based on number of miners available in network
+- difficulty
+  - hash of current block has to start with a number of zeros
+  - is mechanism to adjust average time to solve the puzzle
+  - changed based on number of miners available in network
 
 - the hash of the previous block being an input into the next block is what forms the chain and means only one problem is being solved by all miners at any one time
 
 - merkle root of transactions ensures the set of transactions hasn't changed or been reordered 
-
-- transaction fees: to ensure transactions are included into blocks as quickly as possible, many transactions include a fee thats paid to the miner that successfully includes the transaction in a block
