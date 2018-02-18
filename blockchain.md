@@ -50,12 +50,12 @@
 - other models exist
 
   - [proof of stake](https://github.com/ethereum/wiki/wiki/Proof-of-Stake-FAQ)
-
-    - a set of validators take turns proposing and voting on the next block, and the weight of each validator's vote depends on the size of its deposit (i.e. stake)
-
-    - advantages include security, reduced risk of centralisation, and energy efficiency.
-
     - examples: ethereum creating casper; [algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
+  - [proof of capacity](https://coincentral.com/what-is-proof-of-capacity/)
+  - proof of activity
+  - proof of burn
+  - proof of elapsed time
+  - [taxonomy of consensus algorithms](https://blog.acolyer.org/2018/02/12/sok-consensus-in-the-age-of-blockchains/)
 
 - hashing is used for verification
   - sha256 is common
