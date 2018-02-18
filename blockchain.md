@@ -45,7 +45,7 @@
 
 ## what validation models are there?
 
-- proof of work model
+- proof of work
   - computing power expended in solving a mathematical puzzle based on cryptography
   - difficult to solve
   - quick for others to verify
@@ -100,3 +100,7 @@
 
 - 51% attack
   - a group containing 51% of mining power could act in a malicious way (e.g. re-write transaction history) 
+
+## what's forking? 
+
+- [forking](https://medium.com/@lightcoin/the-differences-between-a-hard-fork-a-soft-fork-and-a-chain-split-and-what-they-mean-for-the-769273f358c9)
