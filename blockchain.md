@@ -55,7 +55,7 @@
 
     - advantages include security, reduced risk of centralisation, and energy efficiency.
 
-    - examples: ethereum creating casper; algorand
+    - examples: ethereum creating casper; [algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
 
 - hashing is used for verification
   - sha256 is common
