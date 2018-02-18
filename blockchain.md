@@ -78,7 +78,12 @@
   - including the total amount of money in the system
 
 - each block contains
-  - the hash of previous block
+  - hash of previous block
+  - hash of current block 
   - list of transactions
-  - solution to puzzle
+  - nonce
   - timestamp 
+
+- hash of current block has to start with a number of zeros (indicating difficulty)
+  - difficulty is mechanism to adjust average time to solve the puzzle
+  - difficulty changed based on number of miners available in network
