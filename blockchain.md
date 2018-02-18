@@ -71,11 +71,10 @@
 
 ## whats proof of work in detail?
 
-- find a solution to a difficult puzzle
-  - compile a set of unconfirmed transactions
-  - include a transaction to reward itself for completing the puzzle
-    - new cryptocurrency is introduced (minted) by the mining process
-  - d
+- compile a set of unconfirmed transactions
+- include a transaction to reward itself for completing the puzzle
+  - new cryptocurrency is introduced (minted) by the mining process
+- continuously manipulate the nonce until the computed hash includes the required number of leading zeroes
 
 ## what does a block contain?
 
