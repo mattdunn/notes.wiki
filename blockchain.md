@@ -48,7 +48,7 @@
 - proof of work
   - computing power expended in solving a mathematical puzzle based on cryptography
   - difficult to solve
-  - quick for others to verify
+  - quick for others to verify (by computing a hash)
 
 - [proof of stake](https://github.com/ethereum/wiki/wiki/Proof-of-Stake-FAQ)
   - examples: ethereum creating casper; [algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
@@ -58,24 +58,24 @@
 - proof of elapsed time
 - [taxonomy of consensus algorithms](https://blog.acolyer.org/2018/02/12/sok-consensus-in-the-age-of-blockchains/)
 
+## why use hashing for verification?
+
+- sha256 is common
+- digest is always same length regardless of input
+  - is deterministic
+- can be computed quickly and simply
+- small change in input results in unpredictable change in output
+  - unable to reverse hash to original input
+  - hard to guess inputs close to  original as each output is significantly different
+- other properties include [preimage and collision resistance](https://crypto.stackexchange.com/questions/1173/what-are-preimage-resistance-and-collision-resistance-and-how-can-the-lack-ther)
+
 ## whats proof of work in detail?
 
-- mining through proof of work
-  - find a solution to a difficult puzzle
-  - to find solution
-    - compile a set of unconfirmed transactions
-    - include a transaction to reward itself for completing the puzzle
-      - new cryptocurrency is introduced (minted) by the mining process
-
-- hashing is used for verification
-  - sha256 is common
-  - digest is always same length regardless of input
-    - is deterministic
-  - can be computed quickly and simply
-  - small change in input results in unpredictable change in output
-    - unable to reverse hash to original input
-    - hard to guess inputs close to  original as each output is significantly different
-  - other properties include [preimage and collision resistance](https://crypto.stackexchange.com/questions/1173/what-are-preimage-resistance-and-collision-resistance-and-how-can-the-lack-ther)
+- find a solution to a difficult puzzle
+- to find solution
+  - compile a set of unconfirmed transactions
+  - include a transaction to reward itself for completing the puzzle
+    - new cryptocurrency is introduced (minted) by the mining process
 
 ## what does a block contain?
 
