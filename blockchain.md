@@ -72,10 +72,10 @@
 ## whats proof of work in detail?
 
 - find a solution to a difficult puzzle
-- to find solution
   - compile a set of unconfirmed transactions
   - include a transaction to reward itself for completing the puzzle
     - new cryptocurrency is introduced (minted) by the mining process
+  - d
 
 ## what does a block contain?
 
