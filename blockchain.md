@@ -56,7 +56,7 @@
 - proof of activity
 - proof of burn
 - proof of elapsed time
-- [taxonomy of consensus algorithms](https://blog.acolyer.org/2018/02/12/sok-consensus-in-the-age-of-blockchains/)
+- [taxonomy of consensus algorithms](https://hackernoon.com/a-hitchhikers-guide-to-consensus-algorithms-d81aae3eb0e3)
 
 ## why use hashing for verification?
 
