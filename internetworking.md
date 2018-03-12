@@ -2,3 +2,4 @@
 - peering occurs between networks
 - [peering db](http://peeringdb.com)
 - Equinix: equal internet exchange
+- postels law
