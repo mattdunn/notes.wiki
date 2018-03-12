@@ -1,0 +1,2 @@
+- a network of networks
+- peering occurs between networks
