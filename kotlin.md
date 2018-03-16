@@ -102,7 +102,7 @@ val intList: List<Int> = nullableList.filterNotNull()
 
 - when statement
   - kotlin alternative to a switch statement
-``
+```
 func processMessage(message: String) {
   val exitMessage = "exit"
   when(message){
@@ -110,7 +110,7 @@ func processMessage(message: String) {
     else -> print("continuing")
   }
 }
-``
+```
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
