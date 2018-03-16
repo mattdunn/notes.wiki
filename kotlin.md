@@ -137,6 +137,13 @@ for (i in 20 downTo 1 step 2){
   println(i)    
 }
 ```
+- ranges have half-closed capability
+```
+
+for (i in 1 until 10){
+  println(i)    
+}
+```
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
