@@ -53,7 +53,11 @@ val message = if ("Frank" == frank.Name) {
 ```
 var message:String? = null
 ```
-
+  - safe operator can be used with nullable types
+```
+var message:String? = null
+message?.length
+```
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
