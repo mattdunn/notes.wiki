@@ -139,7 +139,6 @@ for (i in 20 downTo 1 step 2){
 ```
 - ranges have half-closed capability
 ```
-
 for (i in 1 until 10){
   println(i)    
 }
