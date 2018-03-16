@@ -150,6 +150,18 @@ for ((e,i) in numbers.withIndex()){
   println("$i: $e")
 }
 ```
+## Functions
+``` 
+fun print(numbers: IntRange): Unit {
+    for ((e,i) in numbers.withIndex()){
+      println("$i: $e")
+    }
+}
+
+fun main(args: Array<String>) {
+    print(1..10)
+}
+```
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
