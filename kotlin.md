@@ -51,7 +51,7 @@ val message = if ("Frank" == frank.Name) {
   - types not null by default
   - can make types nullable by using ?
 ```
-var message:String? = 
+var message:String? = null
 ```
 
 ## Other
