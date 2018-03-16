@@ -69,6 +69,10 @@ for (item in listWithNulls) {
 ```
 person?.department?.head = managersPool.getManager()
 ```
+  - elvis operator can also be used where expressions would normally be
+```
+val l = b?.length ?: -1
+```
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
