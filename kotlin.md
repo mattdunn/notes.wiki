@@ -58,11 +58,18 @@ var message:String? = null
 var message:String? = null
 message?.length
 ```
-  - To perform a certain operation only for non-null values, you can use the safe call operator together with let:
+  - let() function: To perform a certain operation only for non-null values, you can use the safe call operator together with let:
 ```
 val listWithNulls: List<String?> = listOf("A", null)
 for (item in listWithNulls) {
   item?.let { println(it) } // prints A and ignores null
+}
+```
+  - also() function: apply some additional operation to non-nullable values, chained with a let():
+```
+val listWithNulls: List<String?> = listOf("A", null)
+for (item in listWithNulls) {
+  item?.let { println(it) }?.also{it -> println("non nullable value: $it")}
 }
 ```
   -  safe call can also be placed on the left side of an assignment
