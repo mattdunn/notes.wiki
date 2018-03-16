@@ -47,6 +47,12 @@ val message = if ("Frank" == frank.Name) {
     "Hello Somebody"
 }
 ```
+- [null handling](https://kotlinlang.org/docs/reference/null-safety.html)
+  - types not null by default
+  - can make types nullable by using ?
+```
+var message:String? = 
+```
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
