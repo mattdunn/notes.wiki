@@ -58,6 +58,14 @@ var message:String? = null
 var message:String? = null
 message?.length
 ```
+  - To perform a certain operation only for non-null values, you can use the safe call operator together with let:
+```
+val listWithNulls: List<String?> = listOf("A", null)
+for (item in listWithNulls) {
+  item?.let { println(it) } // prints A and ignores null
+}
+```
+  
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
