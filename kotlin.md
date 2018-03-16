@@ -114,6 +114,12 @@ func processMessage(message: String) {
 ```
 val a: Int? = try { parseInt(input) } catch (e: NumberFormatException) { null }
 ```
+- for loops are used in conjunction with ranges
+```
+for (i in 1..10){
+  println(i)    
+}
+```
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
