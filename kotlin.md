@@ -143,7 +143,13 @@ for (i in 1 until 10){
   println(i)    
 }
 ```
-
+- ranges have index that can be iterated through also
+```
+val numbers = 1..10
+for ((e,i) in numbers.withIndex()){
+  println("$i: $e")
+}
+```
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
