@@ -131,7 +131,7 @@ for (i in 1..10 step 2){
   println(i)    
 }
 ```
-- for loops also have reverse step capability
+- ranges also have reverse step capability
 ```
 for (i in 20 downTo 1 step 2){
   println(i)    
