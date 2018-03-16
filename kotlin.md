@@ -143,7 +143,7 @@ for (i in 1 until 10){
   println(i)    
 }
 ```
-- ranges have index that can be iterated through also
+- ranges (and other collections) have index that can be iterated through also
 ```
 val numbers = 1..10
 for ((e,i) in numbers.withIndex()){
