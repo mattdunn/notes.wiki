@@ -83,8 +83,8 @@ fun foo(node: Node): String? {
 ```
   - can explicitly throw NPE with !!
 ```
-  var message:String? =  null
-  val l = message!!.length
+var message:String? =  null
+val l = message!!.length
 ```
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
