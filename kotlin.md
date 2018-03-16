@@ -88,16 +88,19 @@ fun foo(node: Node): String? {
     // ...
 }
 ```
+
   - can explicitly throw NPE with !!
 ```
 var message:String? =  null
 val l = message!!.length
 ```
+
   - can filter nulls out of nullable collections
 ```
 val nullableList: List<Int?> = listOf(1, 2, null, 4)
 val intList: List<Int> = nullableList.filterNotNull()
 ```
+
 - [standard functions: run, with, let, also and apply](https://medium.com/@elye.project/mastering-kotlin-standard-functions-run-with-let-also-and-apply-9cd334b0ef84)
 
 - when statement; kotlin alternative to a switch statement
@@ -110,16 +113,26 @@ func processMessage(message: String) {
   }
 }
 ```
+
 - try statement can be an expression
 ```
 val a: Int? = try { parseInt(input) } catch (e: NumberFormatException) { null }
 ```
+
 - for loops are used in conjunction with ranges
 ```
 for (i in 1..10){
   println(i)    
 }
 ```
+- for loops also have step capability
+```
+for (i in 1..10 step 2){
+  println(i)    
+}
+```
+
+
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
