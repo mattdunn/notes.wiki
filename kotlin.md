@@ -86,6 +86,11 @@ fun foo(node: Node): String? {
 var message:String? =  null
 val l = message!!.length
 ```
+  - can filter nulls out of nullable collections
+```
+val nullableList: List<Int?> = listOf(1, 2, null, 4)
+val intList: List<Int> = nullableList.filterNotNull()
+```
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
