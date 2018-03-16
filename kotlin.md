@@ -110,7 +110,10 @@ func processMessage(message: String) {
   }
 }
 ```
-
+- try statement can be an expression
+```
+val a: Int? = try { parseInt(input) } catch (e: NumberFormatException) { null }
+```
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
