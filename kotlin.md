@@ -100,8 +100,7 @@ val intList: List<Int> = nullableList.filterNotNull()
 ```
 - [standard functions: run, with, let, also and apply](https://medium.com/@elye.project/mastering-kotlin-standard-functions-run-with-let-also-and-apply-9cd334b0ef84)
 
-- when statement
-  - kotlin alternative to a switch statement
+- when statement; kotlin alternative to a switch statement
 ```
 func processMessage(message: String) {
   val exitMessage = "exit"
