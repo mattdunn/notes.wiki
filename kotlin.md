@@ -125,7 +125,7 @@ for (i in 1..10){
   println(i)    
 }
 ```
-- for loops also have step capability
+- ranges also have step capability
 ```
 for (i in 1..10 step 2){
   println(i)    
