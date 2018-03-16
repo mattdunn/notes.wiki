@@ -65,7 +65,10 @@ for (item in listWithNulls) {
   item?.let { println(it) } // prints A and ignores null
 }
 ```
-  
+  -  safe call can also be placed on the left side of an assignment
+```
+person?.department?.head = managersPool.getManager()
+```
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
