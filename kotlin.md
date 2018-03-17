@@ -174,6 +174,7 @@ fun print(numbers: IntRange): Unit {
 // alternatively, can use annotation
 @file:JvmName("PrintingFunctions")
 ```
+- default parameters
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
