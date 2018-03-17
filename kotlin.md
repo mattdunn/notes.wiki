@@ -162,6 +162,8 @@ fun main(args: Array<String>) {
     print(1..10)
 }
 ```
+- calling first-class functions from Java
+
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
