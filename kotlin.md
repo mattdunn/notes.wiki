@@ -162,7 +162,7 @@ fun main(args: Array<String>) {
     print(1..10)
 }
 ```
-- calling first-class functions from Java: Creates \*Kt class
+- calling first-class functions from Java: Creates \*Kt class where \* is name of file
 
 ``` 
 //filename: Print.kt
@@ -171,6 +171,7 @@ package printing
 fun print(numbers: IntRange): Unit {
 }
 
+// alternatively, can use annotation
 @file:JvmName("PrintingFunctions")
 ```
 
