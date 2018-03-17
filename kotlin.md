@@ -162,7 +162,17 @@ fun main(args: Array<String>) {
     print(1..10)
 }
 ```
-- calling first-class functions from Java
+- calling first-class functions from Java: Creates \*Kt class
+
+``` 
+//filename: Print.kt
+package printing
+
+fun print(numbers: IntRange): Unit {
+}
+
+@file:JvmName("PrintingFunctions")
+```
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
