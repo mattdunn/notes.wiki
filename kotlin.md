@@ -162,7 +162,7 @@ fun main(args: Array<String>) {
     print(1..10)
 }
 ```
-- calling first-class functions from Java: Creates [filename]Kt class
+- calling first-class functions from Java: Creates [filename]Kt class, where top-level functions are static
 
 ``` 
 //filename: Print.kt
