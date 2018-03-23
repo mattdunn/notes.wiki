@@ -176,7 +176,7 @@ fun print(numbers: IntRange): Unit {
 ```
 - default parameters
 ```
-func processMessage(message: String = "hello") {
+fun processMessage(message: String = "hello") {
    ...
 }
 ```
@@ -188,7 +188,7 @@ processMessage(message = "hello")
 ```
 - extension functions
 ```
-func String.printMessage() {
+fun String.printMessage() {
   printLn(this)
    ...
 }
@@ -214,7 +214,9 @@ val newString = "this" + "that"
 - tail recursive functions
   - tailrec keyword
 ```
-
+tailrec fun fib(n: Int, a: BigInteger, b: BigInteger) : BigInteger {
+  return ...
+}
 ```
 
 ## Other
