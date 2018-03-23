@@ -194,6 +194,8 @@ func String.printMessage() {
 }
 ```
 - infix functions
+  - member or extension function
+  - has single parameter
 ```
 ```
 
