@@ -186,6 +186,9 @@ func processMessage(message: String = "hello") {
 ```
 processMessage(message = "hello") 
 ```
+- extension functions
+```
+```
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
