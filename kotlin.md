@@ -188,6 +188,10 @@ processMessage(message = "hello")
 ```
 - extension functions
 ```
+func String.printMessage() {
+  printLn(this)
+   ...
+}
 ```
 
 ## Other
