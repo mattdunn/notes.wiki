@@ -203,7 +203,14 @@ infix func String.add(another: String): String {
 
 val newString = "this" add "that"
 ```
+- operator overloading with infix functions
+```
+operator infix func String.add(another: String): String {
 
+}
+
+val newString = "this" + "that"
+```
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
