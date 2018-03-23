@@ -200,7 +200,10 @@ func String.printMessage() {
 infix func String.add(another: String): String {
 
 }
+
+val newString = "this" add "that"
 ```
+
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
