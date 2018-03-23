@@ -180,6 +180,7 @@ func processMessage(message: String = "hello") {
    ...
 }
 ```
+- for java interop (which doesn't support default parameters) add the @JvmOverloads annotation to generate methods with default parameters and values set
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
