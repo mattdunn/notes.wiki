@@ -184,6 +184,7 @@ func processMessage(message: String = "hello") {
 
 - named parameters
 ```
+processMessage(message = "hello") 
 ```
 
 ## Other
