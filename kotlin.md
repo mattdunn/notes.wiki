@@ -197,6 +197,9 @@ func String.printMessage() {
   - member or extension function
   - has single parameter
 ```
+infix func String.add(another: String): String {
+
+}
 ```
 
 ## Other
