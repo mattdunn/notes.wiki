@@ -175,6 +175,11 @@ fun print(numbers: IntRange): Unit {
 @file:JvmName("PrintingFunctions")
 ```
 - default parameters
+```
+func processMessage(message: String = "hello") {
+   ...
+}
+```
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
