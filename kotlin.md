@@ -193,6 +193,9 @@ func String.printMessage() {
    ...
 }
 ```
+- infix functions
+```
+```
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
