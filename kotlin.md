@@ -259,6 +259,10 @@ class MyClass : MyInterface, AnotherInterface {
 }
 ```
 
+- classes
+  - final by default
+  - so are methods
+
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
