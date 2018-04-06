@@ -230,6 +230,9 @@ interface MyInterface {
       // optional body
     }
 }
+
+class MyClass : MyInterface {
+}
 ```
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
