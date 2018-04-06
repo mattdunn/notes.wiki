@@ -225,13 +225,15 @@ tailrec fun fib(n: Int, a: BigInteger, b: BigInteger) : BigInteger {
   - can have default methods
 ```
 interface MyInterface {
-    fun bar()
-    fun foo() {
-      // optional body
-    }
+  fun bar()
+  fun foo() {
+    // optional body
+  }
 }
 
 class MyClass : MyInterface {
+  override fun bar(){
+  }
 }
 ```
 ## Other
