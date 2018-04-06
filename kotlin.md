@@ -221,8 +221,16 @@ tailrec fun fib(n: Int, a: BigInteger, b: BigInteger) : BigInteger {
 
 ## Programming with types
 
-- 
-
+- interfaces
+  - can have default methods
+```
+interface MyInterface {
+    fun bar()
+    fun foo() {
+      // optional body
+    }
+}
+```
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
