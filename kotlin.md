@@ -299,6 +299,9 @@ class Person(val firstName: String) {
 }
 ```
 
+- data classes
+  - provide implementations of equals, hashCode and copy
+
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
