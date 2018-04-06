@@ -282,7 +282,16 @@ sealed class Event {
 ```
 class Person(val name: String) {}
 ```
-- 
+- can also provide init method to do work in constructor
+```
+class Person(name: String) {
+  val name: String
+
+  init {
+    this.name = name    
+  }
+}
+```
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
