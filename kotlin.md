@@ -269,7 +269,7 @@ class Student : Person() {}
 ```
 
 - sealed classes
-  - enums on steroids
+  - [enums on steroids](https://antonioleiva.com/sealed-classes-kotlin/)
 ```
 sealed class Event {
   class SendEvent : Event()
