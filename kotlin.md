@@ -277,6 +277,13 @@ sealed class Event {
 }
 ```
 
+- constructors
+  - default is inline with class declaration
+```
+class Person(val name: String) {}
+```
+- 
+
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
