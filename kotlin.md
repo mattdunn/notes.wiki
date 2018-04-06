@@ -278,7 +278,7 @@ sealed class Event {
 ```
 
 - constructors
-  - default is inline with class declaration
+  - primary is inline with class declaration
 ```
 class Person(val name: String) {}
 ```
@@ -290,6 +290,12 @@ class Person(name: String) {
   init {
     this.name = name    
   }
+}
+```
+- secondary is achieved with constructor keyword
+```
+class Person(val firstName: String) {
+  constructor(firstName: String, lastName: String): this(firstName)
 }
 ```
 
