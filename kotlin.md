@@ -262,6 +262,7 @@ class MyClass : MyInterface, AnotherInterface {
 - classes
   - final by default
   - so are methods
+  - open keyword allows classes and functions to be derived/overridden
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
