@@ -267,6 +267,16 @@ class MyClass : MyInterface, AnotherInterface {
 open class Person {}
 class Student : Person() {}
 ```
+
+- sealed classes
+  - enums on steroids
+```
+sealed class Event {
+  class SendEvent : Event()
+  class ReceiveEvent : Event()
+}
+```
+
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
