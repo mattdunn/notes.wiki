@@ -236,6 +236,29 @@ class MyClass : MyInterface {
   }
 }
 ```
+
+- when a class implements interfaces that have the same default method, the class must explicitly specify which implementation to use
+```
+interface MyInterface {
+  fun foo() {
+    // body
+  }
+}
+
+interface AnotherInterface {
+  fun foo() {
+    //  body
+  }
+}
+
+
+class MyClass : MyInterface, AnotherInterface {
+  override fun foo(){
+    super<MyInterface>.foo()
+  }
+}
+```
+
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
