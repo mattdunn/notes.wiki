@@ -295,7 +295,7 @@ class Person(name: String) {
 - secondary is achieved with constructor keyword
 ```
 class Person(val firstName: String) {
-  constructor(firstName: String, lastName: String): this(firstName)
+  constructor(firstName: String, lastName: String) : this(firstName)
 }
 ```
 
