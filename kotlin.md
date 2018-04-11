@@ -301,6 +301,7 @@ class Person(val firstName: String) {
 
 - data classes
   - provide implementations of equals, hashCode and copy
+  - copy can accept fields to modify at time of copy
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
