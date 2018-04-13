@@ -320,6 +320,8 @@ class Person {
 }
 ```
 
+- JvmStatic annotation can be used for interop for other jvm consumers to see companion object functions as static
+
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
