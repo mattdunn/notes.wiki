@@ -311,6 +311,14 @@ object Desks {
   var allDesks = arrayListOf<Int>()
 }
 ```
+- companion objects are useful for factory objects and statics
+```
+class Person {
+  companion object {
+    fun retrieveAllPeople...
+  }
+}
+```
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
