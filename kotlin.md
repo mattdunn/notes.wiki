@@ -322,6 +322,18 @@ class Person {
 
 - JvmStatic annotation can be used for interop for other jvm consumers to see companion object functions as static
 
+- the object keyword is also used to create instances of anonymous classes:
+```
+interface Process {
+  fun execute()
+}
+
+fun calculateResult(a: Int, b:Int, object : Process {
+  override fun execute() {
+  }
+})
+```
+
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
