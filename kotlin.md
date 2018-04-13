@@ -333,6 +333,13 @@ fun calculateResult(a: Int, b:Int, object : Process {
   }
 })
 ```
+## Higher Order Functions
+
+- If the last parameter to a function is a lambda, there are syntax variations for how it can be invoked:
+```
+calculateResult(1, 2, { s -> println(s) })
+calculateResult(1, 2) { s -> println(s) }
+```
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
