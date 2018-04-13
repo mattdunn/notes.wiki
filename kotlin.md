@@ -303,6 +303,15 @@ class Person(val firstName: String) {
   - provide implementations of equals, hashCode and copy
   - copy can accept fields to modify at time of copy
 
+## Companion Objects
+
+- object keyword
+```
+object Desks {
+  var allDesks = arrayListOf<Int>()
+}
+```
+
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
