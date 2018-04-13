@@ -315,7 +315,7 @@ object Desks {
 ```
 class Person {
   companion object {
-    fun retrieveAllPeople...
+    fun createPostgrad() {}
   }
 }
 ```
