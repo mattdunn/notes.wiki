@@ -222,7 +222,7 @@ tailrec fun fib(n: Int, a: BigInteger, b: BigInteger) : BigInteger {
 - function names can be literal strings
 ```
 fun main(args: Array<String>) {
-	`function names can be literal strings`()
+  `function names can be literal strings`()
 }
 
 fun `function names can be literal strings`() {
