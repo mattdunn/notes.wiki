@@ -350,6 +350,7 @@ fun calculateResult(a: Int, b:Int, object : Process {
 ```
 calculateResult(1, 2, { s -> println(s) })
 calculateResult(1, 2) { s -> println(s) }
+calculateResult(1, 2) ::println
 ```
 
 ## Other
