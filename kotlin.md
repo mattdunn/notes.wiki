@@ -366,6 +366,12 @@ val squaredInts = ints.map{ it * it }
 val lessThanFour = { i:Int -> i < 4 }
 val allLessThanFour = ints.all(lessThanFour)
 ```
+- FlatMap and distinct:
+```
+val people = meetings
+  .flatMap(Meeting::people)
+  .distinct()
+```
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
