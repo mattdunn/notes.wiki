@@ -352,6 +352,15 @@ calculateResult(1, 2, { s -> println(s) })
 calculateResult(1, 2) { s -> println(s) }
 calculateResult(1, 2, ::println)
 ```
+## Filtering and Sorting Functions
+- Filter:
+```
+val intsLessThanFour = ints.filter{ it < 4 }
+```
+- Map:
+```
+val squaredInts = ints.map{ it * it }
+```
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
