@@ -361,6 +361,11 @@ val intsLessThanFour = ints.filter{ it < 4 }
 ```
 val squaredInts = ints.map{ it * it }
 ```
+- Predicates; all, any, count, find
+```
+val lessThanFour = { i:Int -> i < 4 }
+val allLessThanFour = ints.all(lessThanFour)
+```
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
