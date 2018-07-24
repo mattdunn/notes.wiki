@@ -33,6 +33,16 @@ docker images
 docker rmi IMAGE_NAME
 </pre>
 
+- delete all containers
+<pre>
+docker rm $(docker ps -a -q)
+</pre>
+
+- delete all images
+<pre>
+docker rmi $(docker images -q)
+</pre>
+
 docker-compose
 --------------
 - start interactive session inside container
