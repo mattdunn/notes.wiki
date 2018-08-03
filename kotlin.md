@@ -373,6 +373,21 @@ val people = meetings
   .distinct()
 ```
 
+## Sequences
+
+- lazily evaluated
+```
+val todaysMeetings = meetings
+  .asSequence()
+  .filter { it.title.startsWith("Monday") }
+  .map { it.title } 
+
+```
+- one item at a time is processed through chain
+
+- can be terminated
+
+
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
