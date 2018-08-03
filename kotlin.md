@@ -377,11 +377,12 @@ val people = meetings
 
 - lazily evaluated
 ```
-val todaysMeetings = meetings
+val mondaysMeetingTitles = meetings
   .asSequence()
   .filter { it.title.startsWith("Monday") }
   .map { it.title } 
 
+mondaysMeetingTitles.each { ...} // Above is not evaluated until here
 ```
 - one item at a time is processed through chain
 
