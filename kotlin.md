@@ -394,6 +394,10 @@ val firstMondaysMeetingTitles = meetings
   .find { it.startsWith("Monday") }
 ```
 
+## SAM Conversions
+
+Kotlin automatically converts lambdas to [Java Single Abstract Methods](https://code.tutsplus.com/tutorials/quick-tip-write-cleaner-code-with-kotlin-sam-conversions--cms-29304)
+
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
