@@ -382,12 +382,17 @@ val mondaysMeetingTitles = meetings
   .filter { it.title.startsWith("Monday") }
   .map { it.title } 
 
-mondaysMeetingTitles.each { ...} // Above is not evaluated until here
+mondaysMeetingTitles.forEach { ...} // Above is not evaluated until here
 ```
 - one item at a time is processed through chain
 
 - can be terminated
-
+```
+val mondaysMeetingTitles = meetings
+  .asSequence()
+  .map { it.title } 
+  .find { it.startsWith("Monday") }
+```
 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
