@@ -388,7 +388,7 @@ mondaysMeetingTitles.forEach { ...} // Above is not evaluated until here
 
 - can be terminated
 ```
-val mondaysMeetingTitles = meetings
+val firstMondaysMeetingTitles = meetings
   .asSequence()
   .map { it.title } 
   .find { it.startsWith("Monday") }
