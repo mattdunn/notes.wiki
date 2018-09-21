@@ -415,10 +415,10 @@ Kotlin automatically converts lambdas to [Java Single Abstract Methods](https://
 
 ## Collections
 
-- listOf, setOf, mapOf
-- arrayListOf, hashSetOf, hashMapOf
-- mutableListOf 
-
+- Immutable: listOf, setOf, mapOf
+- Mutable: mutableListOf
+- Specific Type: arrayListOf, hashSetOf, hashMapOf
+ 
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
 - [Idioms](https://kotlinlang.org/docs/reference/idioms.html)
