@@ -243,6 +243,11 @@ fun `function names can be literal strings`() {
 ```
 val calc = { x: Int, y: Int -> x * y }
 ```
+alternatively
+```
+val calc: (Int, Int) -> Int = { x, y -> x * y }
+```
+
 
 ## Programming with types
 
