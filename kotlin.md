@@ -95,12 +95,6 @@ var message:String? =  null
 val l = message!!.length
 ```
 
-  - can filter nulls out of nullable collections
-```
-val nullableList: List<Int?> = listOf(1, 2, null, 4)
-val intList: List<Int> = nullableList.filterNotNull()
-```
-
   - lateinit can be used to initialise an non-null objects value after its declared
 ```
 lateinit var address: Address
@@ -415,9 +409,14 @@ Kotlin automatically converts lambdas to [Java Single Abstract Methods](https://
 
 ## Collections
 
-- Immutable: listOf, setOf, mapOf
-- Mutable: mutableListOf
-- Specific Type: arrayListOf, hashSetOf, hashMapOf
+- immutable: listOf, setOf, mapOf
+- mutable: mutableListOf
+- specific type: arrayListOf, hashSetOf, hashMapOf
+- can filter nulls out of nullable collections
+```
+val nullableList: List<Int?> = listOf(1, 2, null, 4)
+val intList: List<Int> = nullableList.filterNotNull()
+```
  
 ## Other
 - [Basic Syntax](https://kotlinlang.org/docs/reference/basic-syntax.html)
