@@ -409,7 +409,7 @@ Kotlin automatically converts lambdas to [Java Single Abstract Methods](https://
 
 ## Collections
 
-- immutable: listOf, setOf, mapOf
+- immutable: listOf, setOf, mapOf, arrayOf
 - mutable: mutableListOf
 - specific type: arrayListOf, hashSetOf, hashMapOf
 - can filter nulls out of nullable collections
