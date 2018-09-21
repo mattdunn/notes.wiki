@@ -105,11 +105,16 @@ val intList: List<Int> = nullableList.filterNotNull()
 ```
 lateinit var address: Address
 
-
 fun init(addr: Address){
   address = addr
 }
 ```
+
+  - kotlin also understands annotations that can be used in java
+    - @Nullable, @NotNull
+    - javax.annotation
+    - android.support.annotation
+    - org.jetbrains.annotation
 
 - [standard functions: run, with, let, also and apply](https://medium.com/@elye.project/mastering-kotlin-standard-functions-run-with-let-also-and-apply-9cd334b0ef84)
 
