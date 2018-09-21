@@ -101,6 +101,16 @@ val nullableList: List<Int?> = listOf(1, 2, null, 4)
 val intList: List<Int> = nullableList.filterNotNull()
 ```
 
+  - lateinit can be used to initialise an non-null objects value after its declared
+```
+lateinit var address: Address
+
+
+fun init(addr: Address){
+  address = addr
+}
+```
+
 - [standard functions: run, with, let, also and apply](https://medium.com/@elye.project/mastering-kotlin-standard-functions-run-with-let-also-and-apply-9cd334b0ef84)
 
 - when statement; kotlin alternative to a switch statement
