@@ -239,6 +239,11 @@ fun `function names can be literal strings`() {
 }
 ```
 
+- anonymous functions
+```
+val calc = { x: Int, y: Int -> x * y }
+```
+
 ## Programming with types
 
 - interfaces
