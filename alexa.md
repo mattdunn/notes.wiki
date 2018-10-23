@@ -6,3 +6,7 @@ Alexa, ask History Buff what happened on May 5th
 - Starting phrase: ask
 - Skill Invocation Name: History Buff
 - Utterance: what happened on May 5th
+
+## Intents
+
+- Behavior of skill
