@@ -38,6 +38,7 @@ exports.handler = function(event, context, callback){
 ## Testing
 
 - https://echosim.io/
+- The test tab on the alexa developer console allows typing commands and seeing request/response structures
 
 ## How it works
 
