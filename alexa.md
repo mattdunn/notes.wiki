@@ -11,13 +11,13 @@ Alexa, ask History Buff what happened on May 5th
 
 - ask
   - ask <invocation name>
-  - to, about, for, if, whether
-  - <blank>
+    - to, about, for, if, whether
+    - blank
 
 - tell
   - tell <invocation name>
-  - to, that
-  - <blank>
+    - to, that
+    - blank
 
 ## Intents
 
