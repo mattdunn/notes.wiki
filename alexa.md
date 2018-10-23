@@ -38,3 +38,11 @@ exports.handler = function(event, context, callback){
 ## Testing
 
 - https://echosim.io/
+
+## How it works
+
+- When we said hello, our speech audio was sent to Alexa in the cloud.
+- Alexa used Automatic Speech Recognition (ASR), and Natural Language Understanding (NLU) technologies to parse our request and figured out that we want to talk to the Codecademy skill.
+- It then sent a request (in the form of a JSON object), as shown in the Lambda Request and Lambda Response boxes to the right. The requests include the intent (in red) to our Lambda function. In our case, the JSON request included the "HelloIntent".
+- Our Lambda function received the request and responded to Alexa with another JSON object, which included the output speech in text format.
+- Alexa converted this output speech from text to speech and returned the audio to the device where it is played back.
