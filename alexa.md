@@ -1,4 +1,4 @@
-** Structure of sentence
+## Structure of sentence
 ```
 Alexa, ask History Buff what happened on May 5th
 ```
