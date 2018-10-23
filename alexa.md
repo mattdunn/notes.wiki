@@ -10,12 +10,12 @@ Alexa, ask History Buff what happened on May 5th
 ## Supported phrases
 
 - ask
-  - ask <invocation name>
+  - ask invocation_name
     - to, about, for, if, whether
     - blank
 
 - tell
-  - tell <invocation name>
+  - tell invocation_name
     - to, that
     - blank
 
