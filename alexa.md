@@ -34,3 +34,7 @@ exports.handler = function(event, context, callback){
     alexa.execute();
 };
 ```
+
+## Testing
+
+- https://echosim.io/
