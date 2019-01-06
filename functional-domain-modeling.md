@@ -27,3 +27,11 @@
 
 - context maps
   - show relationships between bounded contexts
+
+## Understanding the domain
+
+- Example workflow: Place Order
+  - Input: Order Form
+  - Input: Product Catalog
+  - Output: Order Placed event (to notify billing and shipping)
+  - Side effects: Send order acknowledgement to customer
