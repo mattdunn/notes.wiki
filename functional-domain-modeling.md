@@ -45,3 +45,6 @@
 
 - anti-corruption layer (ACL)
   - typically used when communicating with external system
+
+- context map with relationships
+  - draw a domain context map illustrating the contracts between contexts
