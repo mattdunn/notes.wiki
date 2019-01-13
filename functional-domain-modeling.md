@@ -35,3 +35,13 @@
   - Input: Product Catalog
   - Output: Order Placed event (to notify billing and shipping)
   - Side effects: Send order acknowledgement to customer
+
+## A functional architecture
+
+- contracts between bounded contexts
+  - shared kernel: two contexts share the same domain: up to all of the teams involved to collaborate
+  - consumer driven contract: consumer specifies expectations of providing context, which can evolve independently
+  - conformist: the providing context dictates what the consumer will receive
+
+- anti-corruption layer (ACL)
+  - typically used when communicating with external system
