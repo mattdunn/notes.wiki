@@ -54,4 +54,4 @@
 ## Modeling workflows as pipelines
 
 - Sometimes referred to as Transformation-Oriented Programming
-- Long running workflows sometimes called Sagas (require user input, multiple stages)
+- Long running workflows sometimes called Sagas (require user input, multiple stages, can be undone (compensatory transaction model))
