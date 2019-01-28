@@ -50,3 +50,7 @@
   - draw a domain context map illustrating the contracts between contexts
 
 # Part 2: Modeling the domain
+
+## Modeling workflows as pipelines
+
+- Sometimes referred to as Transformation-Oriented Programming
