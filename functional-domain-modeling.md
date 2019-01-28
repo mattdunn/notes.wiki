@@ -54,3 +54,4 @@
 ## Modeling workflows as pipelines
 
 - Sometimes referred to as Transformation-Oriented Programming
+- Long running workflows sometimes called Sagas
