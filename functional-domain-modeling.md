@@ -55,3 +55,4 @@
 
 - Sometimes referred to as Transformation-Oriented Programming
 - Long running workflows sometimes called Sagas (require user input, multiple stages, can be undone (compensatory transaction model), failure management pattern)
+- Specify function dependencies early in parameter order so dependencies can be partially applied
