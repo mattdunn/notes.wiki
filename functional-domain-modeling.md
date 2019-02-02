@@ -62,3 +62,8 @@
 - Use adapter functions to transform a function from one shape to another (in terms of the types/number of parameters it requires, and what it returns)
 - Lift disparate types into a common type e.g. a common event type consisting of all possible events
 - Use partial application to supply dependencies to a function
+
+## Handling Errors
+
+- Functions which have both a success and error flow are known as switch (monadic) functions
+- 
