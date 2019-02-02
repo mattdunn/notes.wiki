@@ -65,5 +65,5 @@
 
 ## Handling Errors
 
-- Functions which have both a success and error flow are known as switch (monadic) functions
-- 
+- Functions which have both a success and error flow are known as switch (monadic) functions\
+- [Railway-oriented programming](https://www.slideshare.net/ScottWlaschin/railway-oriented-programming)
