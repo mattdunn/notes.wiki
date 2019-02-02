@@ -69,3 +69,14 @@
 - [Railway-oriented programming](https://www.slideshare.net/ScottWlaschin/railway-oriented-programming)
 - To combine multiple functions that have success and failure flows, use an adapter function to convert a function that only accepts success-related input to also accepting failure input
 - Depends on having the same error/exception type for all combined functions
+- Can be achieved with bind:
+```
+let bind swithFn twoTrackInput = 
+match twoTrackInput with
+| Ok success -> switchFn success
+| Error failure -> Error failure
+```
+  or map:
+```
+
+```
