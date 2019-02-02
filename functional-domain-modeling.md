@@ -56,3 +56,9 @@
 - Sometimes referred to as Transformation-Oriented Programming
 - Long running workflows sometimes called Sagas (require user input, multiple stages, can be undone (compensatory transaction model), failure management pattern)
 - Specify function dependencies early in parameter order so dependencies can be partially applied
+
+# Part 3: Implementing the pipeline
+
+- Use adapter functions to transform a function from one shape to another (in terms of the types/number of parameters it requires, and what it returns)
+- Lift disparate types into a common type e.g. a common event type consisting of all possible events
+- Use partial application to supply dependencies to a function
