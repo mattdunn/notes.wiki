@@ -65,9 +65,10 @@
 
 ## Handling Errors
 
-- Functions which have both a success and failure flow are known as switch (monadic) functions\
+- Functions which have both a success and failure flow are known as switch (monadic) functions
 - [Railway-oriented programming](https://www.slideshare.net/ScottWlaschin/railway-oriented-programming)
 - To combine multiple functions that have success and failure flows, use an adapter function to convert a function that only accepts success-related input to also accepting failure input
+  - In a failure is encountered, further evaluation of success case functions in the pipeline are skipped
 - Depends on having the same error/exception type for all combined functions
 - Can be achieved with bind:
 ```
