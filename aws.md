@@ -1,0 +1,39 @@
+# Intro
+
+## Other AWS Certs
+
+- AWS Certified Security
+
+# High Level
+
+- Global Services
+  - Regions
+    - A geographic area
+    - Has two or more AZs
+  - Availability Zones
+    - One or more data centres with redundant power, networking and connectivity in different facilities
+  - Edge locations
+    - For caching content e.g CloudFront (Amazons CDN)
+    - Many more than regions
+- Compute
+- Storage
+- Databases  
+- Network & content delivery
+- Security, Identity and Compliance
+
+## Account Creation
+
+- Plans
+  - Basic
+  - Developer
+  - Business
+
+# Tips from others
+
+- [My Path to Solutions Architect Associate](https://acloud.guru/forums/aws-certified-solutions-architect-associate/discussion/-KKr5HCv2bzH3EOBSUAt/my_path_to_solutions_architect)
+
+  - https://www.qwiklabs.com/#quests
+
+- [My take on the aws solution architect associate exam](https://ryan-yuanqing-jiang.github.io/My-take-on-the-AWS-Solution-Architect-Associate-Exam/)
+
+- [Passed the exam (again). My thoughts](https://acloud.guru/forums/aws-certified-solutions-architect-associate/discussion/-JymxnlNfs5fzy796kEd/passed_the_exam_(again)._my_th)
