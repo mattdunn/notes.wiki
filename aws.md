@@ -8,7 +8,7 @@
 
 - AWS Certified Security
 
-# High Level
+## High Level
 
 - Global Services
   - Regions
@@ -23,6 +23,7 @@
 - Storage
 - Databases  
 - Network & content delivery
+  - [Virtual Private Clouds (VPC)](https://aws.amazon.com/vpc/)
 - Security, Identity and Compliance
 
 ## Account Creation
