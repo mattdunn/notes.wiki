@@ -4,6 +4,7 @@
 
 - [Overview](https://d1.awsstatic.com/whitepapers/aws-overview.pdf)
 - [Advantages of cloud computing](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html)
+- [Well architected framework](https://d1.awsstatic.com/whitepapers/architecture/AWS_Well-Architected_Framework.pdf)
 
 ## Other AWS Certs
 
