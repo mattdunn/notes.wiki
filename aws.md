@@ -43,6 +43,11 @@
 - Shared access to account
 - Granular permissions
 - Identity federation (AD, Facebook)
+- Multi-factor authentication
+- Provide temporary access for users devices/services where necessary
+- Password rotation policy
+- Integrates with many AWS services
+- Supports PCI DSS Compliance
 
 # Tips from others
 
