@@ -37,7 +37,7 @@
 
 # IAM
 
-## Offers
+## Overview
 
 - Centralised account control
 - Shared access to account
@@ -48,6 +48,13 @@
 - Password rotation policy
 - Integrates with many AWS services
 - Supports PCI DSS Compliance
+
+## Concepts
+
+- Users
+- Groups
+- Policies
+- Roles
 
 # Tips from others
 
