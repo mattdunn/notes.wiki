@@ -37,7 +37,12 @@
 
 # IAM
 
+## Offers
 
+- Centralised account control
+- Shared access to account
+- Granular permissions
+- Identity federation (AD, Facebook)
 
 # Tips from others
 
