@@ -62,6 +62,7 @@
   - can create alias
 - Configuration is global, not region-specific
 - Can require MFA on root account
+- Can set password policy
 - [Best practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
 
 ### Users
