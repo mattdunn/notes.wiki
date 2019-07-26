@@ -63,6 +63,10 @@
 - Configuration is global, not region-specific
 - Can require MFA on root account
 
+### Users
+
+- Can be given only programmatic access (e.g. cli, api, sdk) via access key id and secret access key and/or console access
+
 # Tips from others
 
 - [My Path to Solutions Architect Associate](https://acloud.guru/forums/aws-certified-solutions-architect-associate/discussion/-KKr5HCv2bzH3EOBSUAt/my_path_to_solutions_architect)
