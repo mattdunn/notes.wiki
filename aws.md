@@ -68,6 +68,7 @@
 ### Users
 
 - Can be given only programmatic access (e.g. cli, api, sdk) via access key id and secret access key and/or console access
+- Have no permissions when first created
 
 ### Groups
 
