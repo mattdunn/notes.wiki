@@ -56,10 +56,11 @@
 - Policies
 - Roles
 
-### Users
+### Account Configuration
 
-- Can be given access via account-based url
+- Users can be given access via account-based url
   - can create alias
+- Configuration is global, not region-specific
 - Can require MFA on root account
 
 # Tips from others
