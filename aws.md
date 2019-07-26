@@ -62,10 +62,15 @@
   - can create alias
 - Configuration is global, not region-specific
 - Can require MFA on root account
+- [Best practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
 
 ### Users
 
 - Can be given only programmatic access (e.g. cli, api, sdk) via access key id and secret access key and/or console access
+
+### Groups
+
+- Have a type e.g. Job Function 
 
 # Tips from others
 
