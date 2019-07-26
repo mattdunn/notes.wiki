@@ -56,6 +56,12 @@
 - Policies
 - Roles
 
+### Users
+
+- Can be given access via account-based url
+  - can create alias
+- Can require MFA on root account
+
 # Tips from others
 
 - [My Path to Solutions Architect Associate](https://acloud.guru/forums/aws-certified-solutions-architect-associate/discussion/-KKr5HCv2bzH3EOBSUAt/my_path_to_solutions_architect)
