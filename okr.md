@@ -1,0 +1,9 @@
+- References
+  - The Bible
+    - [Measure What Matters](https://www.amazon.com/Measure-What-Matters-Google-Foundation/dp/0525536221/ref=sr_1_1?dchild=1&keywords=measure+what+matters&qid=1586659769&sr=8-1) by John Doerr
+  - [Focus KRs on outcomes, not output](https://philcalcado.com/2020/01/31/how_i_like_to_use_okrs.html)
+  - [Jason Yip's thoughts on OKRs](https://medium.com/@jchyip/some-thoughts-on-okrs-objectives-and-key-results-7b576cedd90e)
+- Notes
+  - OKRs vs KPIs
+    - OKR: what we want to change
+    - KPI: for business as usual
