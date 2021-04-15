@@ -5,12 +5,17 @@ general
 
 - build a new container
 <pre>
-docker build -t test-container .
+docker build -t test-image .
 </pre>
 
 - run a command inside a container
 <pre>
-docker run test-container do-something
+docker run test-image do-something
+</pre>
+
+- run a command inside a container, terminate container on exit, mount volumes
+<pre>
+docker run --rm -i -t -v $(pwd):/app -v ~/.aws:/home/ubuntu/.aws test-image bash
 </pre>
 
 - list running containers
