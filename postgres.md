@@ -13,6 +13,6 @@ SELECT reltuples AS estimate FROM pg_class WHERE relname = 'table_name';
 </pre>
 - table size
 <pre>
-SELECT pg_size_pretty (pg_relation_size('actor'));
+SELECT pg_size_pretty (pg_relation_size('table_name'));
 </pre>
 [other sizes e.g. index](https://www.postgresqltutorial.com/postgresql-database-indexes-table-size/)
