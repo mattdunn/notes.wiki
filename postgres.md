@@ -16,3 +16,15 @@ SELECT reltuples AS estimate FROM pg_class WHERE relname = 'table_name';
 SELECT pg_size_pretty (pg_relation_size('table_name'));
 </pre>
 [other sizes e.g. index](https://www.postgresqltutorial.com/postgresql-database-indexes-table-size/)
+- CSV
+  - export
+  <pre>
+  \copy (select id from accounts) To '/tmp/accounts.csv' WITH CSV
+  </pre>
+  - import
+  <pre>
+  CREATE TABLE more_accounts (
+    id       uuid
+  );
+  \copy more_accounts FROM '/tmp/accounts.csv'
+  </pre>
