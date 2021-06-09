@@ -12,6 +12,7 @@
 
 # Tradeoffs
 
+- Every request is a HTTP POST to a single resource, thus HTTP caching cannot be used
 - https://phil.tech/2017/graphql-vs-rest-overview/
 - [A no nonsense GraphQL and REST comparison by Phil Sturgeon](https://www.youtube.com/watch?v=vgm_uGmspMI)
 
