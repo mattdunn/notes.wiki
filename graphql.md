@@ -1,0 +1,105 @@
+# What is it?
+
+- A query language for APIs, and a server-side runtime for executing queries using a type system defined for data
+- Not a replacement for REST (see tradeoffs)
+
+# Benefits
+
+- More efficient retrieval of data by enabling fetching of multiple (potentially nested) resources in a single request
+  - Only data requested by client is returned 
+  - Avoids (n+1 requests issue)
+- No need to adjust API when product requirements/design change
+
+# Tradeoffs
+
+- https://phil.tech/2017/graphql-vs-rest-overview/
+
+# Concepts
+
+## Schema Definition Language (SDL)
+
+```
+type Person {
+  name: String!
+  age: Int!
+  posts: [Post!]!
+}
+
+type Post {
+  title: String!
+  author: Person!
+}
+```
+- The exclamation mark denotes a field is mandatory
+- Relationships are expressed by referencing type names
+
+## Queries
+
+- 'allPersons' is the root field of the following query
+    ```
+    {
+      allPersons {
+        name
+      }
+    }
+
+    {
+      "allPersons": [
+        { "name": "Johnny" },
+        { "name": "Sarah" },
+        { "name": "Alice" }
+      ]
+    }
+    ```
+
+- Queries can specify arguments
+    ```
+    {
+      allPersons(last: 2) {
+        name
+      }
+    }
+    ```
+
+## Mutations
+
+- Can be defined for:
+  - Creating
+  - Updating
+  - Deleting
+
+- Creation example
+    ```
+    mutation {
+      createPerson(name: "Bob", age: 36) {
+        name
+        age
+      }
+    }
+
+    "createPerson": {
+      "name": "Bob",
+      "age": 36,
+    }
+    ```
+  - Note that the creation mutation also specifies the fields to return in response
+
+- Identity is a first class concept and can be specified in types and queries
+    ```
+    type Person {
+      id: ID!
+      name: String!
+      age: Int!
+    }
+
+    mutation {
+      createPerson(name: "Alice", age: 36) {
+        id
+      }
+    }
+    ```
+
+# Example Implementations
+
+- [Buildkite](https://buildkite.com/docs/apis/graphql-api)
+- [GitHub](https://docs.github.com/en/graphql)
