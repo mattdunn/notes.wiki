@@ -61,6 +61,14 @@ type Post {
     }
     ```
 
+- Schema for the query
+
+    ```
+    type Query {
+      allPersons(last: Int): [Person!]!
+    }
+    ```
+
 ## Mutations
 
 - Can be defined for:
@@ -99,7 +107,41 @@ type Post {
     }
     ```
 
+- Schema for the mutation
+    ```
+    type Mutation {
+      createPerson(name: String!, age: Int!): Person!
+      updatePerson(id: ID!, name: String!, age: Int!): Person!
+      deletePerson(id: ID!): Person!
+    }
+    ```
+
+## Subscriptions
+
+- Subscribing to new object creation example
+    ```
+    subscription {
+      newPerson {
+        name
+        age
+      }
+    }
+    ```
+
+- Schema for the subscription
+    ```
+    type Subscription {
+      newPerson: Person!
+      updatedPerson: Person!
+      deletedPerson: Person!
+    }
+    ```
+
 # Example Implementations
 
 - [Buildkite](https://buildkite.com/docs/apis/graphql-api)
 - [GitHub](https://docs.github.com/en/graphql)
+
+# Up to
+
+https://www.howtographql.com/basics/3-big-picture/
