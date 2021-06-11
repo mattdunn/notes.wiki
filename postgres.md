@@ -29,6 +29,11 @@ SELECT pg_size_pretty (pg_relation_size('table_name'));
   \copy more_accounts FROM '/tmp/accounts.csv'
   </pre>
 - analysing query plan
-<pre>
-EXPLAIN ANALYZE ...
-</pre>
+  - simple method
+  <pre>
+  EXPLAIN ANALYZE ...
+  </pre>
+  - for visualising, [paste results of the following here](https://tatiyants.com/pev/#/plans/new)
+  <pre>
+  EXPLAIN (ANALYZE, COSTS, VERBOSE, BUFFERS, FORMAT JSON) ...
+  </pre>
