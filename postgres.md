@@ -28,3 +28,7 @@ SELECT pg_size_pretty (pg_relation_size('table_name'));
   );
   \copy more_accounts FROM '/tmp/accounts.csv'
   </pre>
+- analysing query plan
+<pre>
+EXPLAIN ANALYZE ...
+</pre>
