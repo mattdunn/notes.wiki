@@ -69,7 +69,7 @@
 * disable gc prompt in git gui
   <pre>
   git config --global gui.gcwarning false
-  </pr>
+  </pre>
 
 * update submodules
   <pre>
