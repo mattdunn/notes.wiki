@@ -36,3 +36,16 @@
       <pre>
       EXPLAIN (ANALYZE, COSTS, VERBOSE, BUFFERS, FORMAT JSON) ...
       </pre>
+-  variables
+    - setting
+      <pre>
+      \set column_name 'a_column' 
+      </pre>
+    - using unquoted
+      <pre>
+      select :column_name variable from table
+      </pre>
+    - using quoted
+      <pre>
+      select :'column_name' variable from table
+      </pre>
