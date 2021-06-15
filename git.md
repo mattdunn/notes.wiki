@@ -102,3 +102,8 @@ git push --force #force is needed if any commits on branch have previously been 
   <pre>
   git push --tags
   </pre>
+
+* delete the last commit
+  <pre>
+  git reset --hard HEAD~1
+  </pre>
