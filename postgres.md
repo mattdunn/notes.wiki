@@ -11,7 +11,7 @@
   <pre>
   SELECT reltuples AS estimate FROM pg_class WHERE relname = 'table_name';
   </pre>
-- table size [snf other sizes e.g. index](https://www.postgresqltutorial.com/postgresql-database-indexes-table-size/)
+- table size [and other sizes e.g. index](https://www.postgresqltutorial.com/postgresql-database-indexes-table-size/)
   <pre>
   SELECT pg_size_pretty (pg_relation_size('table_name'));
   </pre>
