@@ -79,19 +79,19 @@
 * Before submitting pull requests from forked repositories, its a good practice to update the forked repository with any commits from the upstream repository.
 
     * Updating master branch in forked repository from upstream repository
-<pre>
-git remote add upstream  URI_FOR_UPSTREAM_REPO  # the upstream repository is the repository that the fork was originally created from
-git fetch upstream
-git checkout master
-git merge upstream/master
-git push origin master
-</pre>
+      <pre>
+      git remote add upstream  URI_FOR_UPSTREAM_REPO  # the upstream repository is the repository that the fork was originally created from
+      git fetch upstream
+      git checkout master
+      git merge upstream/master
+      git push origin master
+      </pre>
     * Updating a branch in a forked repository
-<pre>
-git checkout BRANCH_NAME
-git rebase master
-git push --force #force is needed if any commits on branch have previously been pushed
-</pre>
+      <pre>
+      git checkout BRANCH_NAME
+      git rebase master
+      git push --force #force is needed if any commits on branch have previously been pushed
+      </pre>
 
 * creating a tag
   <pre>
