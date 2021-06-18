@@ -60,27 +60,3 @@ docker-compose run [container name from yaml] bash
  ports:
    \- "HOST:CONTAINER"
 </pre>
-
-osx
----
-- create boot2docker vm in virtual box
-<pre>
-boot2docker init
-</pre>
-
-- start boot2docker vm
-<pre>
-boot2docker up
-</pre>
-
-- upgrade boot2docker after docker client upgrade
-<pre>
-boot2docker stop
-boot2docker delete
-boot2docker download
-boot2docker init
-boot2docker up
-</pre>
-
-- accessing mapped container port on host
-  - must be done using ip returned from `boot2docker ip` not localhost or equivalent
