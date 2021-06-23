@@ -220,6 +220,17 @@ type Post {
       }
     }
     ```
+- Introspection
+  - Clients can query details of the schema
+    ```
+    query {
+      __schema {
+        types {
+          name
+        }
+      }
+    }
+    ```
 
 # Servers
 
@@ -257,9 +268,17 @@ type Post {
       name: String!
       school: String!
     }
-    
+
     union Person = Adult | Child
     ```
+- Security: Maximum Query Depth
+  - Prevent clients from issuing complicated/expensive queries by limiting graph depth
+
+# Tools
+
+- [graphiql](https://github.com/graphql/graphiql)
+- [graphql-playground](https://github.com/graphql/graphql-playground)
+- [graphql-config](https://github.com/kamilkisiela/graphql-config)
 
 # Specification
 
@@ -270,6 +289,6 @@ https://spec.graphql.org/
 - [Buildkite](https://buildkite.com/docs/apis/graphql-api)
 - [GitHub](https://docs.github.com/en/graphql)
 
-# Up to
+# Tutorials
 
-https://www.howtographql.com/basics/3-big-picture/
+- https://www.howtographql.com/
