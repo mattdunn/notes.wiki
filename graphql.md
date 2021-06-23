@@ -2,6 +2,7 @@
 
 - A query language for APIs, and a server-side runtime for executing queries using a type system defined for data
 - Not a replacement for REST (see tradeoffs)
+- Is transport layer agnostic
 
 # Benefits
 
@@ -138,6 +139,131 @@ type Post {
       deletedPerson: Person!
     }
     ```
+
+# Use Cases
+
+## Options
+
+1. GraphQL server with a connected database
+2. GraphQL server to integrate existing system
+3. GraphQL server hybrid approach with a connected database and integrate existing system
+
+## Resolver functions
+
+- Queries/mutations consist of fields
+- The server has one resolver function per field
+- These functions fetch the data for the field
+- Most server implementations provide default resolvers so that resolver functions don't need to be provided for every field
+- An example query:
+    ```
+    query {
+      User(id: "123") {
+        name
+        friends(first: 5)
+          name
+          age
+      }
+    }
+    ```
+- Resolvers for example:
+    ```
+    User(id: String!): User
+    name(user: User!): String
+    age(user: User!): Int
+    friends(first: Int, user: User!): [User!]!
+    ```
+
+# Clients
+
+## Overview
+
+- Declarative data fetching approach
+  - Describe data requirements
+  - Display info
+- Transport layer details handled by client 
+- Intention is to more closely use client with UI
+- Examples of clients: 
+  - [Relay](https://relay.dev/)
+    - Opinionated
+    - Has the concept of fragments (reusable field declarations), to DRY up queries and mutations
+    - Generates types from schema (in TypeScript), rather than depending on literal string declaration for queries and mutations
+    - Its not React-specific, but has React bindings
+    - The [sample app](https://codesandbox.io/s/relay-sandbox-nxl7i?from-embed=&file=/src/index.tsx) is most insightful
+    - [More details](https://hasura.io/blog/deep-dive-into-relay-graphql-client/)
+  - [Apollo](https://github.com/apollographql/apollo-client)
+    - Also has native clients for iOS and Android
+    - Supports fragments
+- Clients support caching
+  - Data is normalized before caching
+    - Potentially nested query results get flattened and the store will only contain individual records that can be referenced with a globally unique ID
+- Aliases to avoid naming clashes
+  - GraphQL allows multiple queries in a single request
+  - Naming issues can be encountered if multiple queries ask for the same fields
+    ```
+    query {
+      User(id: "1") {
+        name
+      }
+      User(id: "2") {
+        name
+      }
+    }
+    ```
+  - Aliases can be specified to avoid this issue:
+    ```
+    query {
+      first: User(id: "1") {
+        name
+      }
+      second: User(id: "2") {
+        name
+      }
+    }
+    ```
+
+# Servers
+
+## Overview
+
+- Batched resolving 
+  - Optimises fetching such that the same item is retrieved only once to satisfy a query
+  - Libraries such as [DataLoader](https://github.com/facebook/dataloader) make this possible
+- Default arguments
+  - Each field can accept zero or more arguments
+  - Arguments can have default values, typically used with optional arguments
+    ```
+    type Query {
+      allUsers(olderThan: Int = -1): [User!]!
+    }
+
+    query {
+      allUsers(olderThan: 30) {
+        name
+        age
+      }
+    }
+    ```
+- Advanced schema types
+  - Enums
+  - Interfaces
+  - Union Types
+    ```
+    type Adult {
+      name: String!
+      work: String!
+    }
+
+    type Child {
+      name: String!
+      school: String!
+    }
+    
+    union Person = Adult | Child
+    ```
+
+# Specification
+
+https://spec.graphql.org/
 
 # Example Implementations
 
