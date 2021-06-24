@@ -7,6 +7,8 @@
   - down: <kbd>j</kbd>
   - up: <kbd>k</kbd>
   - right: <kbd>l</kbd>
+  - forward one word: <kbd>w</kbd>
+  - back one word: <kbd>b</kbd>
   - forward one full screen: <kbd>ctrl</kbd> + <kbd>f</kbd>
   - back one full screen: <kbd>ctrl</kbd> + <kbd>b</kbd> 
   - forward (down) half screen: <kbd>ctrl</kbd> + <kbd>d</kbd>
