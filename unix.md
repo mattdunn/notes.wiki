@@ -36,6 +36,13 @@
 
 * ack
 
-  See `ack --help-types` for list of known filetypes
+  - See `ack --help-types` for list of known filetypes
 
-  `ack pattern-to-find --type=ruby`
+    `ack pattern-to-find --type=ruby`
+
+* nslookup
+  - recursively resolve name records for a given domain 
+
+    `nslookup domain-name 8.8.8.8`
+
+  - [more options](https://activedirectorypro.com/use-nslookup-check-dns-records/)
