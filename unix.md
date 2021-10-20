@@ -1,5 +1,5 @@
 * find
-  -  files by name: 
+  - files by name
 
     `find . -name "Contr*" -print`
 
