@@ -55,6 +55,11 @@ docker-compose
 docker-compose run [container name from yaml] bash
 </pre>
 
+- start interactive session inside container that maps ports
+<pre>
+docker-compose run --service-ports [container name from yaml] bash
+</pre>
+
 - link host port to container port in yaml
 <pre>
  ports:
