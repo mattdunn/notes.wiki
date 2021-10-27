@@ -268,18 +268,18 @@
 - Forms
 
 - create and update form 
-<pre>
+```
   <%= form_for(@zombie) do |f| %>
 
   <%= end %>
-</pre>
+```
 - outputting fields and rendering submit button
-<pre>
+```
   <%= form_for(@zombie) do |f| %>
     <%= f.text_field :name %>
     <%= f.submit %>
   <%= end %>
-</pre>
+```
 
 - form_for(@zombie): if @zombie isn’t saved to the database:
 
@@ -303,7 +303,7 @@
 ```
 
 - more input helpers
-<pre>
+```
   <%= f.text_area :name %>
 
   <%= f.check_box :rotting %>
@@ -326,7 +326,7 @@
   <%= f.url_field :website %>
 
   <%= f.telephone_field :phone %>
-</pre>
+```
 
 ## Debugging
 
