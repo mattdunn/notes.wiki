@@ -46,3 +46,12 @@
     `nslookup domain-name 8.8.8.8`
 
   - [more options](https://activedirectorypro.com/use-nslookup-check-dns-records/)
+
+* openssl
+  - view certificates directly from server
+
+    `openssl s_client -showcerts -servername google.com.au -connect google.com.au:443`
+
+  - convert CER to CRT
+
+    `openssl x509 -inform DER -in NEW_CERT_FILE.cer -out NEW_CERT_FILE.crt`
