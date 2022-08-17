@@ -3,7 +3,7 @@
 - Opinions outside software
   - [A Quick Primer on Robert "Uncle Bob" Martin](https://blog.wesleyac.com/posts/robert-martin)
     - See The Politics for Presidential Politics, Gender and Race views
-  - [LGBTQIA+ views](https://twitter.com/jurgenappelo/status/1545369373229080576)
+  - [More on gender](https://twitter.com/jurgenappelo/status/1545369373229080576)
   - [Uncle Bob, Deplatforming, and Polarization](https://medium.com/@floyd.may/uncle-bob-deplatforming-and-polarization-56078dadb57)
 
 - Opinions on his books
