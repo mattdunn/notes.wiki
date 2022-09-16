@@ -49,3 +49,5 @@
       <pre>
       select :'column_name' variable from table
       </pre>
+- query across databases
+    - using [db_link](https://stackoverflow.com/questions/46324/possible-to-perform-cross-database-queries-with-postgresql#answer-27054140)
