@@ -48,6 +48,15 @@
 
     `openssl x509 -inform DER -in NEW_CERT_FILE.cer -out NEW_CERT_FILE.crt`
 
+* scp
+  - copy file from local to remote host
+
+    `scp -i ~/.ssh/KEYFILE.pem -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null a-file.txt ec2-user@IP_ADDRESS: a-file.txt`
+
+  - copy directory from local to remote host
+
+    `scp -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -r $(pwd) ec2-user@IP_ADDRESS:/home/ubuntu/`
+
 * sed
   - replace a string in a file, and back it up
 
