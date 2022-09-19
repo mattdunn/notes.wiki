@@ -53,5 +53,25 @@
 
     `sed -i.bak 's/find-me/replaced/' my-file.json`
 
+* ssh
+  - using PEM file
+
+    `ssh -i .ssh/KEYFILE.pem ec2-user@IP_ADDRESS`
+
+  - execute same commands on multiple machines
+
+  ```
+    bash
+      export LOTS_OF_IP_ADDRESSES="IP_ADDRESSS_1 IP_ADDRESSS_2 ..."
+      for x in $LOTS_OF_IP_ADDRESSES; do
+        ssh -i ~/.ssh/KEYFILE.pem -T ec2-user@$x<<'EOL'
+          sudo bash
+          whoami
+          exit
+          exit
+        EOL
+      done
+  ```
+
 * xargs
   - by default, takes input from stdin and executes /bin/echo over each input
