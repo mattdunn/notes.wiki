@@ -1,0 +1,1 @@
+- [difference between `let` and `var`](https://stackoverflow.com/questions/762011/what-is-the-difference-between-let-and-var)
