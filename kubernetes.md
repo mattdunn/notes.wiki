@@ -4,20 +4,20 @@
 
 * List pods
   <pre>
-  kubectl get pods 
+  kubectl get pods -n NAMESPACE
   </pre>
 
 * View pod logs
   <pre>
-  kubectl logs POD_NAME
+  kubectl logs POD_NAME -n NAMESPACE
   </pre>
   
 * Start shell in a pod
   <pre>
-  kubectl exec --stdin --tty POD_NAME -- /bin/sh
+  kubectl exec --namespace=NAMESPACE --stdin --tty POD_NAME -- /bin/sh
   </pre>
 
 * Create secret
   <pre>
-  kubectl create secret generic SECRET_NAME --from-literal='ENVIRONMENT_VARIABLE_NAME=VALUE'
+  kubectl create secret generic SECRET_NAME -n NAMESPACE --from-literal='ENVIRONMENT_VARIABLE_NAME=VALUE'
   </pre>
