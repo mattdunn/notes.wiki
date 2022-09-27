@@ -107,3 +107,8 @@
   <pre>
   git reset --hard HEAD~1
   </pre>
+
+* search history for a string (more [here](https://stackoverflow.com/questions/4468361/search-all-of-git-history-for-a-string#4472267))
+  <pre>
+  git log -S SEARCH_STRING
+  </pre>
