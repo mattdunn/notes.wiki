@@ -44,9 +44,21 @@
 
     `openssl s_client -showcerts -servername google.com.au -connect google.com.au:443`
 
+  - view certificate from files
+
+    `openssl x509 -in CERT_FILE.pem -noout -text`
+
+  - verify certificate against signing authority
+
+    `openssl verify -verbose -untrusted  [ROOT CA CHAIN CERT] [CERT FILE]`
+
   - convert CER to CRT
 
     `openssl x509 -inform DER -in NEW_CERT_FILE.cer -out NEW_CERT_FILE.crt`
+
+  - unpack PFX
+
+    `openssl pkcs12 -info -in {CERT_PATH}`
 
 * scp
   - copy file from local to remote host
