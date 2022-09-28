@@ -13,3 +13,19 @@
 
   "type error: Type 'number' is not assignable to type 'string'"
   ```
+## Functions
+
+- functions accept parameters that have types, and can return a value that has a type
+
+  ```ts
+  function double(x: number): number {
+    return 2 * x;
+  }
+  ```
+
+- types can also be used with lambda functions 
+
+  ```ts
+  const double = (x: number): number => 2 * x;
+  ```
+
