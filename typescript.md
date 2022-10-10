@@ -29,3 +29,34 @@
   const double = (x: number): number => 2 * x;
   ```
 
+## Types
+
+- the `type` keyword allows declaring user-defined types, naming is pascal-cased
+
+  ```ts
+  type MyStringType = string;
+  let s: MyStringType = 'hello';
+  ```
+
+  a string can be assigned to a MyStringType and vice-versa.
+
+- types are only used at compilation time, thus not available at runtime
+
+## Function Types
+
+- functions can also be used with user-defined types
+
+  ```ts
+  function five(): number {
+    return 5;
+  }
+
+  type TakesNothingReturnsNumber = () => number;
+
+  const myFive: TakesNothingReturnsNumber = five;
+  myFive();
+  ```
+
+- if the user-defined type signature doesn't match the function signature, then a type error is raised
+
+- only arrow functions can be used with user-defined types, not functions declared with the `function` keyword
