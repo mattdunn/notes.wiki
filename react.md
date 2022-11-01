@@ -68,7 +68,29 @@
 
   - Returned from an arrow function
     ```js
-      const getTitle = () => {
-        <h1>Hello World</h1>
-      };
+    const getTitle = () => {
+      <h1>Hello World</h1>
+    };
     ```
+
+## JSX Expressions
+
+- Are a javascript expression that can be included using braces
+
+  ```js
+  const title = <h1>You have {2 + 3} notifications</h1>;
+  ```
+
+- Can also be used with attributes
+
+  ```js
+  const limit = 5;
+  const element = <input type="number" max={limit} />;
+  ```
+
+- Template strings are useful when part of a value is dynamic
+
+  ```js
+  const count = 8;
+  const listItem = <li id={`item-${count}`}></li>
+  ```
