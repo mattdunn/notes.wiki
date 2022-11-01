@@ -1,15 +1,74 @@
-- every component inherits from React.Component and implements a render method:
-<pre>
-  class HelloWorld extends React.Component {
-    render() {
-      return (<div>hello world</div>);
-    }
-  }
-</pre>
+## React DOM
 
-- React.DOM is used to render the component:
-<pre>
-  ReactDOM.render(
-    <HelloWorld />, document.getElementById('hello-world')
+- Reconciliation
+  - When ReactDOM synchronises the UI to changes in the DOM
+
+- Simplest React app
+
+  ```html
+  <!DOCTYPE html>
+  <html lang="en">
+    <head>
+      <script defer src="index.js"></script>
+    </head>
+    <body>
+      <div id="root"></div>
+    </body>
+  </html>
+  ```
+
+  ```js
+  import { createRoot } from "react-dom/client";
+
+  const rootElement = document.getElementById("root");
+  const root = createRoot(rootElement);
+
+  root.render(
+    <p>Hello</p>
   );
-</pre>
+  ```
+
+- StrictMode
+  - [Highlights potential problems](https://reactjs.org/docs/strict-mode.html) in an app, in development mode
+
+  ```js
+  import { StrictMode } from "react";
+
+  <StrictMode>
+    <App />
+  </StrictMode>
+  ```
+
+## JSX
+
+- Syntactic sugar for React.createElement
+
+  ```js
+  // Note that React no longer needs to be imported (since React 17)
+
+  const title = <h1>Hello World</h1>
+  ```
+
+  which is equivalent to:
+
+  ```js
+  import React from "react";
+
+  const title = React.createElement("h1", {}, "Hello World");
+  ```
+
+  Babel is typically used to perform this conversion
+
+- JSX can appear anywhere `React.createElement()` can be used
+
+  - Assigned to a variable
+    ```js
+    const title = <h1>Hello World</h1>
+    ```
+
+  - Returned from an arrow function
+    ```js
+      const getTitle = () => {
+        <h1>Hello World</h1>
+      };
+    ```
