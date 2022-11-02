@@ -95,6 +95,14 @@
   const listItem = <li id={`item-${count}`}></li>
   ```
 
+- Template strings are also useful when referencing multiple values:
+
+  ```js
+  const firstName = "Fred";
+  const lastName = "Jones";
+  const listItem = <li>{`${firstName} ${lastName}`}</li>
+  ```
+
 - Always wrap JSX elements with parentheses when written after a return to avoid issues from automatic semicolon insertion
 
   ```js
@@ -184,3 +192,18 @@
   createRoot(root).render(<App />);
   ```
 
+## Props
+
+- Attributes set on a component are passed as properties:
+  ```js
+  //GreetUser.js
+  export default function GreetUser(props) {
+      return <div>Welcome {props.user}</div>;
+  }
+  ```
+    ```js
+  //index.js
+  ...
+  <GreetUser user="Fred" />
+  ...
+  ```
