@@ -130,3 +130,57 @@
 
   Older syntax is using `<React.Fragment>`. A div could be used instead, however, it will be included in markup whereas fragments are not
 
+## Components
+
+- A React component is a function that returns one React Element (result of React.createElement). That returned Element can have many children
+
+- Components can be defined with functions:
+
+  ```js
+  import {createRoot} from "react-dom/client";
+
+  function Footer() {
+      return (
+          <>
+              <h3>Company name</h3>
+              <p>All rights reserved</p>
+          </>
+      );
+  }
+
+  const root = document.querySelector("#root");
+
+  createRoot(root).render(<Footer></Footer>);
+  ```
+
+- Components must be pascal-cased, if they are defined with functions then the function name must follow this convention
+
+- Define components in their own files, exporting the named component:
+
+  ```js
+  //Footer.js
+  export default function Footer() {
+      return (
+          <>
+              <h3>Footer</h3>
+              <p>All rights reserved</p>
+          </>
+      );
+  }
+  ```
+  ```js
+  //index.js
+  import {createRoot} from "react-dom/client";
+  import Footer from "./Footer.js";
+
+  function App() {
+      return (<>
+          <Footer />
+      </>);
+  }
+
+  const root = document.querySelector("#root");
+
+  createRoot(root).render(<App />);
+  ```
+
