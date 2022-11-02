@@ -94,3 +94,39 @@
   const count = 8;
   const listItem = <li id={`item-${count}`}></li>
   ```
+
+- Always wrap JSX elements with parentheses when written after a return to avoid issues from automatic semicolon insertion
+
+  ```js
+  function getList() {
+    return (
+        <ul>
+            <li>First Item</li>
+            <li>Second Item</li>
+        </ul>
+    );
+  }
+  ```
+
+- Self-closing tags: In JSX, you cannot open an element without closing it, thus it's recommended that you use the self-closing tag syntax:
+
+  ```js
+  const image = <img src="image.png" />
+  ```
+
+- Fragments: Return multiple elements from a function (without fragments, only one can be returned)
+
+  ```js
+  function getBanner() {
+    return (
+        <>
+            <h1>Grocery delivered to your door</h1>
+            <h2>Free delivery</h2>
+            <p>Get started now!</p>
+        </>
+    );
+  }
+  ```
+
+  Older syntax is using `<React.Fragment>`. A div could be used instead, however, it will be included in markup whereas fragments are not
+
