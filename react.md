@@ -207,3 +207,40 @@
   <GreetUser user="Fred" />
   ...
   ```
+
+- `props.children` is content between the tags of a component which can be an array or single item
+  ```js
+  //GreetUser.js
+  export default function GreetUser(props) {
+      return <div>{props.children}</div>;
+  }
+  ```
+    ```js
+  //index.js
+  ...
+  <GreetUser>Fred</GreetUser>
+  ...
+  ```
+
+- Destructuring can be used with props
+  ```js
+  //GreetUser.js
+  export default function GreetUser(props) {
+      const {userName, notifications} = props
+      return <div>Welcome {props.userName} with {notifications} notifications!</div>;
+  }
+  ```
+    ```js
+  //index.js
+  ...
+  <GreetUser userName="Fred" notifications={4} />
+  ...
+  ```
+
+- Destructuring can also be used in the function parameters
+  ```js
+  //GreetUser.js
+  export default function GreetUser({userName, notifications}) {
+      return <div>Welcome {props.userName} with {notifications} notifications!</div>;
+  }
+  ```
