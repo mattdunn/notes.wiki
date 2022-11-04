@@ -138,6 +138,14 @@
 
   Older syntax is using `<React.Fragment>`. A div could be used instead, however, it will be included in markup whereas fragments are not
 
+- Comments in JSX need to be wrapped in an expression
+
+  ```js
+  function Navbar() {
+      return <div>{/*this is a comment*/}hi</div>;
+  }
+  ```
+
 ## Components
 
 - A React component is a function that returns one React Element (result of React.createElement). That returned Element can have many children
@@ -243,4 +251,45 @@
   export default function GreetUser({userName, notifications}) {
       return <div>Welcome {props.userName} with {notifications} notifications!</div>;
   }
+  ```
+
+- JSX spread attributes: pass props to another element
+  ```js
+  function Navbar(props) {
+    const {children, ...rest} = props;
+    return <h1 {...rest}>{children}</h1>;
+  }
+  ```
+
+## Pure functions
+
+- Pure functions:
+  - Props should not be modified, consider them read-only
+  - Components shouldn't modify variables outside of the component
+
+- Purity is needed to allow identification of which components need to be re-rendered when props update 
+
+## Conditional classes with clsx
+
+- clsx simplifies deriving classes
+  ```js
+  import clsx from "clsx";
+
+  const result = clsx({
+      "link": true,
+      "link-primary": false
+  });
+
+  console.log(result); //"link"
+  ```
+  ```js
+  import clsx from "clsx";
+
+  function MyComponent(props) {
+      const className = clsx({"title": props.loggedIn});
+      return <h1 className={className}></h1>
+  }
+
+  const example1 = <MyComponent loggedIn={true} />; // className="title"
+  const example2 = <MyComponent loggedIn={false} />; // className=""
   ```
