@@ -15,3 +15,41 @@
   ```js
   const {firstName, lastName, religion = 'none'} = person;
   ```
+
+- spread
+
+  ```js
+  const person = {
+    id: 1,
+    name: "Sam"
+  };
+
+  const details = {
+    age: 23,
+    loggedIn: true
+  };
+
+  const person_details = {...person, ...details};
+  /*
+  {
+    id: 1,
+    name: "Sam",
+    age: 23,
+    loggedIn: true
+  }
+  */
+  ```
+
+  can be combined with destructuring (the rest property):
+
+  ```js
+  const person = {
+    id: 1,
+    name: "Sam"
+  };
+
+  const {id, ...rest} = person;
+
+  console.log(id); //1
+  console.log(rest); //{name: "Sam", age: 23}
+  ```
