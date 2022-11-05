@@ -16,6 +16,12 @@
   const {firstName, lastName, religion = 'none'} = person;
   ```
 
+- array destructuring
+  ```js
+    const dimensions = [20, 5]
+    const [width, height] = dimensions;
+  ```
+
 - spread
 
   ```js
