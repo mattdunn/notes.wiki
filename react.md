@@ -293,3 +293,42 @@
   const example1 = <MyComponent loggedIn={true} />; // className="title"
   const example2 = <MyComponent loggedIn={false} />; // className=""
   ```
+
+## State with Hooks
+
+- State:
+  - refers to any variable defined inside a Component with the intent to update later
+  - variables can be updated from inside the component
+  - when a state variable is updated, the component automatically re-renders
+
+- useState
+  ```js
+  import {useState} from "react";
+
+  function Stopwatch() {
+    const [seconds, setSeconds] = useState(0);
+
+    return <div>{seconds}</div>
+  }
+  ```
+  - `seconds` is the name of the state variable
+  - `setSeconds` is the function name used to update the state
+  - `0` is the default value
+
+- events and state
+  ```js
+  import {useState} from "react";
+
+  function Counter() {
+      const [count, setCount] = useState(0);
+
+      function handleIncrementClick() {
+          setCount(count + 1);
+      }
+
+      return (<>
+          <div>{count} times clicked</div>
+          <button onClick={handleIncrementClick}>Add 1</button>
+      </>);
+  }
+  ```
