@@ -59,3 +59,10 @@
   console.log(id); //1
   console.log(rest); //{name: "Sam", age: 23}
   ```
+
+- imports
+  ```js
+    import React, {useState} from "react";
+  ```
+  React is the default export, hence no curly braces needed
+  useState is a named export
