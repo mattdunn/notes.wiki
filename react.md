@@ -322,13 +322,35 @@
   function Counter() {
       const [count, setCount] = useState(0);
 
-      function handleIncrementClick() {
+      function handleButtonClick() {
           setCount(count + 1);
       }
 
       return (<>
           <div>{count} times clicked</div>
-          <button onClick={handleIncrementClick}>Add 1</button>
+          <button onClick={handleButtonClick}>Add 1</button>
       </>);
   }
   ```
+
+## Events
+
+- Common event handlers:
+  - "click" => onClick
+  - "keyup" => onKeyUp
+  - "keydown" => onKeyDown
+  - "change" => onChange
+
+## Conditional rendering
+
+- && can be used for conditional rendering in JSX
+  ```js
+  function Counter(props) {
+      return <>
+          <h1>You have {props.count} items</h1>
+          {props.count > 99 && <p>That is a lot of items.</p>}
+      </>;
+  }
+  ```
+
+- 
