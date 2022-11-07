@@ -353,4 +353,32 @@
   }
   ```
 
-- 
+## Rules of Hooks
+
+-  React needs to have the same order of hooks with every function call so that state can be managed correctly
+
+## Immutability
+
+- Is required for state so that react can detect when values change and re-rendering is required (this is reconciliation)
+
+- Array immutability
+  - Shallow copy
+    ```js
+    const numbers = [1, 2, 3];
+    const grades = [...numbers];
+    console.log(grades); // [1, 2, 3]
+    ```
+  - Concatenate arrays
+    ```js
+    const winners = ["Jane", "Bob"];
+    const losers = ["Ronald", "Kevin"];
+
+    const players = [...winners, ...losers];
+    console.log(players); // ['Jane', 'Bob', 'Ronald', 'Kevin']
+    ```
+  - Add item
+    ```js
+    const numbers = [1, 2, 3];
+    const result = [...numbers, 4];
+    console.log(result); //[1, 2 ,3 ,4]
+    ```
