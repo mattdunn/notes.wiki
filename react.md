@@ -428,3 +428,28 @@
     const subset = grades.filter((grade, index) => index !== 1);
     console.log(subset); // [10, 9, 4, 16];
     ```
+
+## State with Arrays
+
+- Arrays in JSX
+  ```js
+  function Grades(){
+      const grades = [8, 18, 10, 7, 14];
+
+      // this will generate a warning to provide a key
+      return <ul>
+          { grades.map(grade => <li>{grade}</li>) }
+      </ul>;
+  }
+  ```
+- Arrays in JSX without warning for key
+  ```js
+  function Grades() {
+      const grades = [8, 18, 10, 10];
+
+      return <ul>{
+          grades.map((grade, index) => <li key={index}>{grade}</li>)
+      }</ul>;
+  }
+  ```
+  The key is required so React knows which specific item to update, otherwise it regenerates the whole list
