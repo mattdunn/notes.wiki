@@ -428,6 +428,40 @@
     const subset = grades.filter((grade, index) => index !== 1);
     console.log(subset); // [10, 9, 4, 16];
     ```
+- Object immutability
+  - Add key/value
+    ```js
+    const data = {
+      id: 1,
+      name: "Sam"
+    }
+
+    const newObj = {...data, age: 18}
+    console.log(newObj); // {id: 1, name: "Sam", age: 18}
+    ```
+  - Replace key/value
+    ```js
+    const data = {
+        id: 1,
+        age: 19
+    }
+
+    const newObj = {...data, age: 20};
+    console.log(newObj); // {id: 1, age: 20}
+    console.log(data); // original object did not change {id: 1, age: 19}
+    ```
+  - Remove key/value
+    ```js
+    const obj = {
+        id: 1,
+        title: "Harry potter",
+        year: 2017,
+        rating: 4.5
+    }
+
+    const {year, ...rest} = obj; // destructure the year
+    console.log(rest); // { id: 1, title: "Harry potter", rating: 4.5}
+    ```
 
 ## State with Arrays
 
