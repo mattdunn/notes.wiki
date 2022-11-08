@@ -487,3 +487,21 @@
   }
   ```
   The key is required so React knows which specific item to update, otherwise it regenerates the whole list
+
+## State with Objects
+
+- Objects in JSX
+  ```js
+  function App() {
+      const settings = {
+          title: "Blog",
+          theme: "dark"
+      }
+
+      return <ul>{
+          Object.entries(settings).map(item => {
+              return <li key={item[0]}>{item[0]} with value {item[1]}</li>
+          })
+      }</ul>;
+  }
+  ```
