@@ -505,3 +505,43 @@
       }</ul>;
   }
   ```
+
+## Basic Forms
+
+- The `defaultValue` attribute is used to set a default (as opposed to `value` in HTML)
+  ```js
+  <input type="text" name="address" defaultValue="Amsterdam" />
+  ```
+
+- Accessing input value via `onChange` handler (same for `<select />` or `<textarea />`)
+  ```js
+  <input type="text" name="address" onChange={event => console.log(event.target.value)} />
+  ```
+
+- Controlled components: a component that synchronises an input's value as state and update it whenever it changes
+  ```js
+  import {useState} from "react";
+
+  function Address() {
+      const [address, setAddress] = useState("");
+
+      return <input type="text" value={address} onChange={event => setAddress(event.target.value)} />;
+  }
+  ```
+
+- Submitting forms: have to prevent submit to send data with fetch or similar
+  ```js
+  function App() {
+
+      function handleFormSubmit(event) {
+          event.preventDefault();
+      }
+
+      return <form onSubmit={handleFormSubmit}>
+          <input type="text" name="name" />
+          <input type="submit" value="Add" />
+      </form>;
+  }
+  ```
+
+- Form libraries : [formik](https://formik.org/) and [react hook form](https://react-hook-form.com/)
