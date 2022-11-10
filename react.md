@@ -545,3 +545,20 @@
   ```
 
 - Form libraries : [formik](https://formik.org/) and [react hook form](https://react-hook-form.com/)
+
+## Accessibility
+
+- Form-specific accessibility
+  - Implement onSubmit to allow users to control form with keyboard (enter)
+  - Label inputs (every input (except buttons), textarea, and select), this allows:
+    - Mouse users & users with a motor impairment will be able to click on the label tag to access the associated form control. This means there will be a larger clickable area for the input/textarea/select since clicking on the label or the control will activate the element.
+    - Visually impaired users use screen-readers that read the associated label tag whenever a form element is focused. This allows them to hear the label that describes the input/textarea/select element.
+
+- Labels in React: The `htmlFor` attribute links the label and input (via input `id` attribute)
+  ```js
+  <form>
+      <label htmlFor="login-email">Email: </label>
+      <input type="email" id="login-email" placeholder="alex@email.com" />
+      <input type="submit" />
+  </form>
+  ```
