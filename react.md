@@ -341,6 +341,24 @@
   - "keydown" => onKeyDown
   - "change" => onChange
 
+- onClick with reference to clicked element
+  ```js
+  function List() {
+      const items = [1, 2, 3];
+
+      function handleButtonClick(item) {
+          console.log(item);
+      }
+
+      return <ul>
+          {items.map(item => <li key={item}>
+              {item}
+              <button onClick={() => handleButtonClick(item)}>Log me</button>
+          </li>)}
+      </ul>
+  }
+  ```
+
 ## Conditional rendering
 
 - && can be used for conditional rendering in JSX
@@ -428,6 +446,7 @@
     const subset = grades.filter((grade, index) => index !== 1);
     console.log(subset); // [10, 9, 4, 16];
     ```
+
 - Object immutability
   - Add key/value
     ```js
@@ -476,6 +495,13 @@
       </ul>;
   }
   ```
+  ```js
+  <ul className="store-front">
+    {products.map(product => <li key={product.id}>
+        <Product details={product} />
+    </li>)}
+  </ul>
+  ```
 - Arrays in JSX without warning for key
   ```js
   function Grades() {
@@ -505,6 +531,29 @@
       }</ul>;
   }
   ```
+
+## Arrays of objects & immutability
+
+- Spread when applied to an array creates a shallow copy of the elements
+  ```js
+  const users = [{
+    id: 1,
+    name: "Alex"
+  }];
+
+  // create a (shallow) copy
+  const usersCopy = [...users];
+  usersCopy[0].name = "Sam";
+  console.log(usersCopy[0].name); // "Sam"
+  console.log(users[0].name); // Also changed! "Sam"
+  ```
+  This is enough for React to detect a change to trigger re-render.
+
+- Functions and libraries exist to perform deep copy of an array of objects
+  - [structuredClone](https://web.dev/structured-clone/)
+  - [Lodash](https://lodash.com/)
+  - [immutable-js](https://immutable-js.com/)
+  - [immer](https://immerjs.github.io/immer/)
 
 ## Basic Forms
 
