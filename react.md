@@ -611,3 +611,99 @@
       <input type="submit" />
   </form>
   ```
+
+## Passing Functions
+
+- When passing functions, follow the below naming conventions:
+  - Functions are still called using our handleSubjectEvent
+  - For props that are functions, start them with onSubjectEvent. This makes it easier to distinguish prop items that are functions
+  ```js
+  function App() {
+      function handleStoreOpen() {
+
+      }
+
+      function handleItemClick() {
+
+      }
+
+      return <StoreFront
+              onStoreOpen={handleStoreOpen}
+              onItemClick={handleItemClick}
+          />
+  }
+  ```
+
+## Lifting Up State
+
+- Passing state from parent to child
+  ```js
+  import NameForm from "./NameForm.js";
+
+  function App() {
+      const [name, setName] = useState("");
+
+      function handleNameChange(event) {
+          setName(event.target.value);
+      }
+
+      return <div>
+          <h2>Hello {name}</h2>
+          <NameForm name={name} onNameChange={handleNameChange} />
+      </div>
+  }
+  ```
+  ```js
+  export default function NameForm(props) {
+
+    return <form>
+        <label htmlFor="name">Name: </label>
+        <input type="text" id="name" value={props.name} onChange={props.onNameChange} />
+    </form>
+  }
+  ```
+
+- To share a state between two components, you can move the state up to their closest common ancestor
+  ```js
+  // TodoApp.js
+  import {useState} from "react";
+  import TodoForm from "./TodoForm.js";
+  import TodoList from "./TodoList.js";
+
+  function TodoApp() {
+      const [todos, setTodos] = useState([]);
+      const [entry, setEntry] = useState("");
+
+      function handleEntryChange(event) {
+          setEntry(event.target.value);
+      }
+
+      function handleFormSubmit(event) {
+          event.preventDefault();
+          setTodos([...todos, entry]);
+          setEntry("");
+      }
+
+      return <>
+          <TodoForm entry={entry} onEntryChange={handleEntryChange} onFormSubmit={handleFormSubmit} />
+          <TodoList todos={todos} />
+      </>;
+  }
+  ```
+  ```js
+  // TodoForm.js
+  function TodoForm(props) {
+      return <form onSubmit={props.onFormSubmit}>
+          <label htmlFor="todo">Enter To do: </label>
+          <input type="text" id="todo" value={props.entry} onChange={props.onEntryChange} />
+      </form>;
+  }
+  ```
+  ```js
+  // TodoList.js
+  function TodoList(props) {
+      return <ul>
+          {props.todos.map((todo, index) => <li key={index}>{todo}</li>)}
+      </ul>;
+  }
+  ```
