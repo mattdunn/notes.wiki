@@ -1,3 +1,5 @@
+From [React Tutorial](https://react-tutorial.app/)
+
 ## React DOM
 
 - Reconciliation
@@ -707,3 +709,49 @@
       </ul>;
   }
   ```
+
+## React Dev Tools
+
+- [Browser extension](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en) to inspect components, and profile their rendering
+
+## State updates are asynchronous
+
+- State updates in React are asynchronous which means that the state does not necessarily update instantly.
+
+- As of React 18, React now [batches state updates](https://blog.bitsrc.io/automatic-batching-in-react-18-what-you-should-know-d50141dc096e) even if they were inside an event handler or a promise callback.
+
+## Functional state update 
+
+- Due to state batching and asynchronous state updates, if the same state is updated several times during one action, if it depends on computing new value based on previous value, it may result in incorrect results
+  ```js
+  import {useState} from "react";
+
+  function App() {
+      const [counter, setCounter] = useState(0);
+
+      function handleButtonClick() {
+          setCounter(counter + 1);
+          setCounter(counter + 1);
+      }
+
+      return <button onClick={handleButtonClick}>Click me {counter}</button>
+  }
+  ```
+  This results in the counter being 1, not 2 as expected. These 2 state updates will be batched together, and having counter = 0, the first setCounter() call set the counter to 0 + 1 = 1, but not immediately because it's asynchronous. Then we have the following call setCounter(counter + 1), but the value of counter is still 0 because the component did not re-render yet. So the second call will also set the state to 1.
+
+- Functional state updates overcome this issue
+  ```js
+  import {useState} from "react";
+
+  function App() {
+      const [counter, setCounter] = useState(0);
+
+      function handleButtonClick() {
+          setCounter(prevCounter => prevCounter + 1);
+          setCounter(prevCounter => prevCounter + 1);
+      }
+
+      return <button onClick={handleButtonClick}>Click me {counter}</button>
+  }
+  ```
+  This is the recommended form of applying state updates when new state is computed from previous state
