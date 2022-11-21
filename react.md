@@ -41,6 +41,8 @@ From [React Tutorial](https://react-tutorial.app/)
   </StrictMode>
   ```
 
+- When running in strict mode and development mode, React will seem to run effects twice. React is actually rendering your component once, removing it, and then adding it one more time.
+
 ## JSX
 
 - Syntactic sugar for React.createElement
@@ -755,3 +757,118 @@ From [React Tutorial](https://react-tutorial.app/)
   }
   ```
   This is the recommended form of applying state updates when new state is computed from previous state
+
+## Effect hook
+
+- Effects are instructions running outside your component or as a result of your component. Effects are needed when you need to synchronize React with any external API. Heres an exampel updating the window title
+  ```js
+  import {useState, useEffect} from "react";
+
+  function Counter() {
+      const [counter, setCounter] = useState(0);
+
+      useEffect(() => {
+          document.title = `Counter is ${counter}`;
+      });
+
+      function handleButtonClick() {
+          setCounter(prevCounter => prevCounter + 1);
+      }
+      
+      return <button onClick={handleButtonClick}>Click me {counter}</button>
+  }
+  ```
+  Effects are called after every re-render of the component
+
+- In order to clean up an effect, you have to return a (clean up) function from inside the useEffect call.
+  ```js
+  import {useEffect, useState} from "react";
+
+  function App() {
+    const [counter, setCounter] = useState(0);
+
+    useEffect(() => {
+      console.log("effect running");
+      return () => {
+        console.log("effect cleaning up");
+      }
+    })
+
+    return (
+      <>
+        <h2>{counter}</h2>
+        <button onClick={() => setCounter(prevCounter => prevCounter + 1)}>Add</button>
+      </>
+    );
+  }
+  ```
+- The cleanup function could also be named to make it more explicit
+  ```js
+  useEffect(() => {
+    console.log("effect running");
+    return function cleanup() {
+      console.log("effect cleaning up");
+    }
+  })
+  ```
+- Whenever addEventListener is called inside useEffect, you need to clean up afterward by calling removeEventListener.
+  ```js
+  import React, {useEffect} from "react";
+
+  function App() {
+
+    function handleWindowScroll(event) {
+      console.log("page scrolled");
+    }
+
+    useEffect(() => {
+      window.addEventListener("scroll", handleWindowScroll, {passive: true});
+
+      // cleanup event listener
+      return () => {
+          window.removeEventListener("scroll", handleWindowScroll, {passive: true});
+      }
+    });
+
+    return (<>
+      <h2>List of products</h2>
+      <p>Lorem ipsum...</p>
+    </>);
+  }
+  ```
+
+## Effect dependencies
+
+- The dependencies second parameter in useEffect is an array that will dictate when to re-run the effect. When the items specified in the array determine when the effect is re-run. By default, the dependencies argument is null, which means it will re-run on every update.
+  ```js
+  import {useState, useEffect} from "react";
+
+  function App() {
+      const [counter, setCounter] = useState(0);
+
+      useEffect(() => {
+          console.log("effect is running");
+      }, [counter]);
+
+      return <button onClick={() => setCounter(prev => prev + 1)}>Click me</button>;
+  }
+  ```
+
+- Run only once: Pass an empty array. Because it's an empty array, the comparison between the previous render and the next render will always be the same. This means that passing an [] will only run the effect once after the first render.
+
+- In general, it's best to avoid setting state inside useEffect. Calling setState inside a useEffect will most likely lead to an infinite loop. You will have to pass a dependency to useEffect.
+  ```js
+  import {useState, useEffect} from "react";
+
+  // THIS IS INCORRECT
+  function App() {
+      const [count, setCount] = useState(0);
+
+      useEffect(() => {
+          // this will end up creating an infinite loop
+          setCount(previousCount => previousCount + 1);
+      });
+
+      return null;
+  }
+  ```
