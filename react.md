@@ -872,3 +872,53 @@ From [React Tutorial](https://react-tutorial.app/)
       return null;
   }
   ```
+
+- Update a clock every second; ensuring the interval is cleaned up
+  ```js
+  import {useState, useEffect} from "react";
+
+  function Clock() {
+      const [date, setDate] = useState(new Date());
+
+      useEffect(() => {
+          const intervalId = setInterval(() => {
+              // set a new instance of date every second
+              setDate(new Date()); 
+          }, 1000);
+          return () => {
+              clearInterval(intervalId);
+          }
+      }, []);
+
+      return <h2>{date.toLocaleTimeString()}</h2>
+  }
+  ```
+
+- Flag for running an effect; use a boolean state variable thats queried inside the effect
+  ```js
+  function Stopwatch() {
+    const [counter, setCounter] = useState(0);
+    const [running, setRunning] = useState(false);
+
+    useEffect(() => {
+      if (running) { 
+        let timerId = setTimeout(() => {
+            setCounter(prevCounter => prevCounter + 1);
+        }, 1000);
+        return () => {
+            clearTimeout(timerId)
+        }
+      }
+    });
+
+    function handleButtonClick() {
+      // Inverts the boolean
+      setRunning(prevValue => !prevValue);
+    }
+
+    return <>
+        <h2>{counter}</h2>
+        <button onClick={handleButtonClick}>Start / Pause</button>
+    </>
+  }
+  ```
