@@ -760,7 +760,7 @@ From [React Tutorial](https://react-tutorial.app/)
 
 ## Effect hook
 
-- Effects are instructions running outside your component or as a result of your component. Effects are needed when you need to synchronize React with any external API. Heres an exampel updating the window title
+- Effects are instructions running outside your component or as a result of your component. Effects are needed when you need to synchronize React with any external API. The effect you schedule with useEffect will run after the component has rendered to the DOM. Heres an example updating the window title
   ```js
   import {useState, useEffect} from "react";
 
@@ -920,5 +920,160 @@ From [React Tutorial](https://react-tutorial.app/)
         <h2>{counter}</h2>
         <button onClick={handleButtonClick}>Start / Pause</button>
     </>
+  }
+  ```
+
+- State for effects can be stored via useState if needed 
+  ```js
+  import React, {useState, useEffect} from "react";
+  import {createRoot} from "react-dom/client";
+
+  function App() {
+      const [marker, setMarker] = useState(); 
+      mapboxgl.accessToken = "some token;
+
+      useEffect(() => {
+          const map = new mapboxgl.Map({
+              container: 'map',
+              style: 'mapbox://styles/mapbox/dark-v10',
+              center:  [ 12.567898, 55.67583 ],
+              zoom: 9
+          });
+          const mapMarker = new mapboxgl.Marker()
+              .setLngLat([12.567898, 55.67583]) //longitude and latitude
+              .addTo(map);
+          setMarker(mapMarker);
+      }, []);
+
+      const stores = {
+          central: [12.567898, 55.67583],
+          norrebro: [12.553806, 55.699299],
+          airport: [12.650784, 55.618042]
+      }
+
+      function handleOnChange(event){
+          const store = stores[event.target.value];
+          marker.setLngLat([store[0], store[1]]);
+      }
+
+      return <>
+          <div className="map-overlay">
+              <h3>Choose store: </h3>
+              <select onChange={handleOnChange}>
+                  <option value="central">Central station</option>
+                  <option value="norrebro">Norrebro street</option>
+                  <option value="airport">CPH Airport</option>
+              </select>
+          </div>
+          <div id="map"></div>
+      </>;
+  }
+  ```
+
+## Effect, State & Events
+
+- As state updates are asynchronous, the following console.log will print old value of 0 after button has been clicked/counter incremented
+  ```js
+  import {useState} from "react";
+
+  function App() {
+      const [count, setCount] = useState(0);
+
+      function handleButtonClick() {
+          setCount(prevCount => prevCount + 1);
+          console.log(count);
+      }
+
+      return <>
+        <h1>{count}</h1>
+        <button onClick={handleButtonClick}>Add 1</button>
+      </>;
+  }
+  ```
+  The fix in this example is to make the counter a dependency
+  ```js
+  import {useState, useEffect} from "react";
+
+  function App() {
+      const [count, setCount] = useState(0);
+
+      useEffect(() => {
+          console.log(count)
+      }, [count]);
+
+      function handleButtonClick() {
+          setCount(prevCount => prevCount + 1)
+      }
+
+      return <>
+        <h1>{count}</h1>
+        <button onClick={handleButtonClick}>Click me</button>
+      </>;
+  }
+  ```
+
+##  Storing and retrieving from localStorage
+
+- LocalStorage stores key-value pairs in the browser (both can only be strings). It is limited to approximately 5MB and the API is synchronous
+  ```js
+  let age = 20
+  localStorage.setItem("age", age);
+  let age = localStorage.getItem("age");
+  age = Number.parseInt(age, 10);
+  ```
+
+- Storing and retrieving arrays & objects can be done with JSON.stringify() and JSON.parse()
+  ```js
+  const person = {
+    id: 1,
+    name: "Sam"
+  };
+  localStorage.setItem("person", JSON.stringify(person));
+  let person = localStorage.getItem("person");
+  person = JSON.parse(person);
+  console.log(person); // {id: 1, name: "Sam"}
+
+  // arrays
+  const [products, setProducts] = useState(() => {
+    return JSON.parse(localStorage.getItem("products"))  ?? [];
+  });
+
+  useEffect(() => {
+    localStorage.setItem("products", JSON.stringify(products));
+  }, [products]);
+  ```
+
+- Booleans need to be explicitly tested
+  ```js
+  localStorage.getItem("dark_theme") === "true"
+  ```
+
+- If items don't exist at a given key, null is returned, which can be dealt with in several ways
+  ```js
+  // using an if condition
+  let value = []; // default value
+  if (localStorage.getItem("key-here")) {
+      value = localStorage.getItem("key-here");
+  }
+
+  // OR: using the ternary operator
+  const value = localStorage.getItem("key-here") !== null ? localStorage.getItem("key-here") : [];
+
+  // OR: using the nullish coalescing operator
+  const value = localStorage.getItem("key-here") ?? [];
+  ```
+
+## Lazy initial state
+
+- Pass a function definition rather than an expression that will allow React to only call it on the initial render
+  ```js
+  import {useState} from "react";
+
+  function App() {
+      const [state, setState] = useState(() => {
+        return localStorage.getItem("some-state")
+      });
+
+      return null;
   }
   ```
