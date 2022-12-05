@@ -1077,3 +1077,48 @@ From [React Tutorial](https://react-tutorial.app/)
       return null;
   }
   ```
+
+## Fetch API
+
+- Promises: resolving and catching errors
+  ```js
+  functionThatReturnsPromise()
+  .then(result => {
+    console.log(result); // when successful
+  })
+  .catch(error => {
+    console.error(error); // when there's an error
+  })
+  ```
+
+- Simple fetch
+  ```js
+  fetch("https://react-tutorial-demo.firebaseio.com/users.json")
+  .then(response => response.json())
+  .then(data => {
+    console.log(data);
+  });
+  ```
+
+- As of React 18, it's not recommended to perform fetch operations inside useEffect as useEffect is now called after the component has rendered, which is a little bit too late for a fetch call that initializes the component with the data it needs.
+
+- While it's still technically possible to perform fetch in a React component using useEffect, React recommends using a library such as [useSWR](https://swr.vercel.app/), [react-query](https://tanstack.com/query/v4/), or React Router 6.4+'s data API.
+
+- Using fetch inside useEffect
+  ```js
+  import {useEffect, useState} from "react";
+
+  function App() {
+      const [users, setUsers] = useState();
+
+      useEffect(() => {
+        fetch("https://react-tutorial-demo.firebaseio.com/users.json")
+        .then(response => response.json())
+        .then(data => {
+          setUsers(data);
+        });
+      }, []); // speficy to only run once
+
+      return null;
+  }
+  ```
