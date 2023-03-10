@@ -1,3 +1,5 @@
+From [Execute Program](https://www.executeprogram.com/courses/typescript-basics)
+
 ## Basic types
 
 - variables have static types. types come after a :
