@@ -1122,3 +1122,90 @@ From [React Tutorial](https://react-tutorial.app/)
       return null;
   }
   ```
+
+- Common fetch error: Cannot read property X of undefined
+  ```js
+  import {useState, useEffect} from "react";
+
+  function App() {
+      const [users, setUsers] = useState();
+
+      useEffect(() => {
+          fetch("https://react-tutorial-demo.firebaseio.com/users.json")
+          .then(response => response.json())
+          .then(data => {
+              console.log(data);
+              setUsers(data);
+          });
+      }, []);
+
+      // ❌ This will throw an error
+      return <h1>There are {users.length} users</h1>
+  }
+  ```
+  This occurs because users is undefined for the first render (when the users state is initialised). The logical && operator can be used to avoid rendering a specific part of JSX that could break
+  ```js
+  import {useState, useEffect} from "react";
+
+  function App() {
+      const [users, setUsers] = useState();
+
+      useEffect(() => {
+          fetch("https://react-tutorial-demo.firebaseio.com/users.json")
+          .then(response => response.json())
+          .then(data => {
+              if (!response.ok) console.log("not ok")
+              console.log(data);
+              setUsers(data);
+          });
+      }, []);
+
+      return {users && <h1> There are {users.length} users</h1>}
+  }
+  ```
+- Handling fetch HTTP errors: Non-200 status code: inspect response status code
+  ```js
+  import {useState, useEffect} from "react";
+
+  function App() {
+      const [users, setUsers] = useState();
+
+      useEffect(() => {
+          fetch("https://react-tutorial-demo.firebaseio.com/users.json")
+          .then(response => {
+            if(!response.ok)
+              throw 'bad response';
+            return response.json()})
+          .then(data => {
+              if (!response.ok) console.log("not ok")
+              console.log(data);
+              setUsers(data);
+          });
+      }, []);
+
+      return {users && <h1> There are {users.length} users</h1>}
+  }
+  ```
+- Handling fetch HTTP errors: Network errors: Catch errors
+  ```js
+  import {useState, useEffect} from "react";
+
+  function App() {
+      const [users, setUsers] = useState();
+
+      useEffect(() => {
+          fetch("https://react-tutorial-demo.firebaseio.com/users.json")
+          .then(response => response.json())
+          .then(data => {
+              if (!response.ok) console.log("not ok")
+              console.log(data);
+              setUsers(data);
+          })
+          .catch(error => {
+            console.log(error);
+          });
+      }, []);
+
+      return {users && <h1> There are {users.length} users</h1>}
+  }
+  ```
