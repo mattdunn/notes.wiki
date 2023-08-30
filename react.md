@@ -930,7 +930,7 @@ From [React Tutorial](https://react-tutorial.app/)
 
   function App() {
       const [marker, setMarker] = useState(); 
-      mapboxgl.accessToken = "some token;
+      mapboxgl.accessToken = "some token";
 
       useEffect(() => {
           const map = new mapboxgl.Map({
