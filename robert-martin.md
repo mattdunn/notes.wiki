@@ -1,4 +1,4 @@
-- [Tech Bullshit Explained: Uncle Bob](https://www.getrevue.co/profile/tech-bullshit/issues/tech-bullshit-explained-uncle-bob-830918)
+- [Tech Bullshit Explained: Uncle Bob](https://web.archive.org/web/20220810223511/https://www.getrevue.co/profile/tech-bullshit/issues/tech-bullshit-explained-uncle-bob-830918)
 
 - [Why is Uncle Bob so hated in programming community?](https://www.reddit.com/r/AskProgramming/comments/stc0hf/why_is_uncle_bob_so_hated_in_programming_community/)
 
