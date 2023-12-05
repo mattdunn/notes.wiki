@@ -1,3 +1,13 @@
+- debug using the debug package
+
+  ```js
+  export DEBUG=my-key
+  ...
+  const logger = require('debug')('my-key');
+  ...
+  logger('Log this message')
+  ```
+
 - [difference between `let` and `var`](https://stackoverflow.com/questions/762011/what-is-the-difference-between-let-and-var)
 
 - destructuring
