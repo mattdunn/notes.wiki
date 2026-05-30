@@ -16,3 +16,10 @@
   <pre>
   https://github.com/GITHUB_HANDLE.keys
   </pre>
+
+* How to search within a folder
+
+  * Use the path qualifier
+  <pre>
+  path:/^extensions\/typescript-language-features\/src\/tsServer/
+  </pre>
